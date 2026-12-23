@@ -5,9 +5,9 @@
 ![PRs Welcome](https://img.shields.io/badge/Đóng_góp-PRs_Welcome-orange)
 
 **FIT Documents** là kho lưu trữ mở tổng hợp tài liệu học tập (đề cương chi tiết, bài giảng, bài tập, đề thi, giáo trình tham khảo) dành cho sinh viên thuộc **3 ngành đào tạo**:
-- **Công nghệ Thông tin** (`K527480201`)
-- **Sư phạm Tin học**
-- **Công nghệ Giáo dục**
+- **Công nghệ Thông tin** (`7480201`)
+- **Sư phạm Tin học** (`7140210`)
+- **Công nghệ Giáo dục** (`7140103`)
 
 Mục tiêu của dự án là xây dựng một nguồn tài liệu có cấu trúc thống nhất, dễ tra cứu, dễ đóng góp và **không trùng lặp** giữa các học phần học chung của nhiều ngành.
 
@@ -29,11 +29,11 @@ Mục tiêu của dự án là xây dựng một nguồn tài liệu có cấu t
 
 Nhấn vào tên ngành bên dưới để xem danh sách đầy đủ học phần theo từng học kỳ (**Học kỳ 1 → Học kỳ 8**), bao gồm loại học phần (Bắt buộc / Tự chọn), số tín chỉ và đường dẫn trực tiếp đến thư mục tài liệu:
 
-| STT | Ngành đào tạo | Mã CTĐT | Số học phần | Mục lục chi tiết |
+| STT | Ngành đào tạo | Mã ngành | Số học phần | Mục lục chi tiết |
 |---:|---|---|---:|---|
-| 1 | **Công nghệ Thông tin** | `K527480201` | 76 | [curricula/cong-nghe-thong-tin.md](./curricula/cong-nghe-thong-tin.md) |
-| 2 | **Sư phạm Tin học** | — | 51 | [curricula/su-pham-tin-hoc.md](./curricula/su-pham-tin-hoc.md) |
-| 3 | **Công nghệ Giáo dục** | — | 63 | [curricula/cong-nghe-giao-duc.md](./curricula/cong-nghe-giao-duc.md) |
+| 1 | **Công nghệ Thông tin** | `7480201` | 76 | [curricula/cong-nghe-thong-tin.md](./curricula/cong-nghe-thong-tin.md) |
+| 2 | **Sư phạm Tin học** | `7140210` | 51 | [curricula/su-pham-tin-hoc.md](./curricula/su-pham-tin-hoc.md) |
+| 3 | **Công nghệ Giáo dục** | `7140103` | 63 | [curricula/cong-nghe-giao-duc.md](./curricula/cong-nghe-giao-duc.md) |
 
 > **Tổng cộng:** **148 học phần duy nhất** (đã loại bỏ các học phần Giáo dục thể chất `PHYL*` và Giáo dục đời sống `DOMS*`). Các học phần học chung giữa 2 hoặc 3 ngành (ví dụ: `COMP1800`, `POLI2001`, `PSYC1001`, `COMP1010`,...) dùng chung một thư mục duy nhất trong `courses/`.
 

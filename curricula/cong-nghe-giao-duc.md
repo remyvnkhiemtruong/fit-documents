@@ -1,4 +1,4 @@
-# Công nghệ Giáo dục
+# Công nghệ Giáo dục (7140103)
 
 Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học phần để mở thư mục tài liệu tương ứng.
 

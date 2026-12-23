@@ -1,4 +1,4 @@
-# Sư phạm Tin học
+# Sư phạm Tin học (7140210)
 
 Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học phần để mở thư mục tài liệu tương ứng.
 

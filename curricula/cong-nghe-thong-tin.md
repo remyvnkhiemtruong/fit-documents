@@ -1,4 +1,4 @@
-# Công nghệ Thông tin (K527480201)
+# Công nghệ Thông tin (7480201)
 
 Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học phần để mở thư mục tài liệu tương ứng.
 
