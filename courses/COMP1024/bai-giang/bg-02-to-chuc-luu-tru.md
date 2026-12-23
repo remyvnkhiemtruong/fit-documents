@@ -1,28 +1,20 @@
 # Chương 2: Tổ chức lưu trữ
 
-## Trang 1
-
 HỆ QUẢN TRỊ CSDL
 ĐẠI HỌC SƯ PHẠM TP.HCM
 KHOA CÔNG NGHỆ THÔNG TIN
 Phiên bản 2019
 
-## Trang 2
-
 Nội dung học phần
-Chương 1. TỔNG QUAN 
+Chương 1. TỔNG QUAN
 Chương 2. TỔ CHỨC LƯU TRỮ
-Chương 3. TỐI ƯU TRUY VẤN 
-Chương 4. LẬP TRÌNH VỚI CURSORS 
+Chương 3. TỐI ƯU TRUY VẤN
+Chương 4. LẬP TRÌNH VỚI CURSORS
 Chương 5. XỬ LÝ TRUY XUẤT ĐỒNG THỜI
 
-## Trang 3
-
 HỆ QUẢN TRỊ CSDL
-CHƯƠNG 2: 
+CHƯƠNG 2:
 CHƯƠNG 2: TỔ CHỨC LƯU TRỮ
-
-## Trang 4
 
 Chương 2. TỔ CHỨC LƯU TRỮ
 1
@@ -42,10 +34,8 @@ mục(Index)
 .Triggers
 Triggers
 
-## Trang 5
-
-1. Tổ chức CSDL 
-1. Tổ chức CSDL 
+1. Tổ chức CSDL
+1. Tổ chức CSDL
 1
 1.
 .1
@@ -110,8 +100,6 @@ AreaNetwork)
 Network)
 1 1. .6 6RAID RAID(Redundant (RedundantArrays Arraysof ofIndependent IndependentDisks) Disks)
 
-## Trang 6
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
 
@@ -122,19 +110,17 @@ lưutrữ
 trữ:
 :
 
-Primary 
+Primary
 Primary storage
 storage
 
-Secondary 
+Secondary
 Secondary storage
 storage
 
-## Trang 7
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
-Primary 
+Primary
 Primary storage
 storage
 o Là dạng lưu trữmà CPU có thểthao tác trực
@@ -144,8 +130,6 @@ o bộnhớchính của máy tính,
 o bộnhớđuợc sửdụng cho cache
 o Tốc dộtruy cập nhanh nhưng có giới hạn về
 khảnăng lưu trữ, giá thành cao
-
-## Trang 8
 
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
@@ -160,12 +144,10 @@ o Tốc độtruy cập chậm hơn so với primary
 storage
 o Khảnăng lưu trữcao hơn, giá thành thấp hơn
 
-## Trang 9
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
-Các dạng tổ chức bộ 
-Các dạng tổ chức bộ nhớ 
+Các dạng tổ chức bộ
+Các dạng tổ chức bộ nhớ
 nhớ -
 -Primary storage
 Primary storage
@@ -177,47 +159,41 @@ o Bộnhớcho phép đọc ghi (các dữliệu bịthay
 đổi hay đang sửdụng)
 o Dữliệu trên RAM sẽbịmất khi mất điện.
 
-## Trang 10
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
-Các dạng tổ chức bộ 
-Các dạng tổ chức bộ nhớ 
+Các dạng tổ chức bộ
+Các dạng tổ chức bộ nhớ
 nhớ -
 -Primary storage
 Primary storage
 Cache memory
 Cache memory
-o Chính là RAM nhưng lưu dữ liệu của những 
+o Chính là RAM nhưng lưu dữ liệu của những
 lần đọc truớc đó
-o Khi chương trình cần đọc dữ liệu thì có thể 
-đọc trong cache => việc thực thi chương trình 
+o Khi chương trình cần đọc dữ liệu thì có thể
+đọc trong cache => việc thực thi chương trình
 sẽ nhanh.
 
-## Trang 11
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
-Các 
-Các dạng tổ chức bộ 
-dạng tổ chức bộ nhớ 
+Các
+Các dạng tổ chức bộ
+dạng tổ chức bộ nhớ
 nhớ -
 -Primary storage
 Primary storage
 DRAM (dynamic RAM)
 DRAM (dynamic RAM)
-o Là vùng làm việc chính cho CPU 
+o Là vùng làm việc chính cho CPU
 (main memory)
 o Lưu trữ các chương trình và dữ liệu
-o Tốc dộ truy cập chậm hon so với RAM nhưng 
+o Tốc dộ truy cập chậm hon so với RAM nhưng
 giá thành lại rẻ hon
 
-## Trang 12
-
 1.1 Tổ chức tập tin
 1.1 Tổ chức tập tin
-Các 
-Các dạng tổ 
+Các
+Các dạng tổ
 dạng tổ chức đĩa
 chức đĩa(Secondary storage)
 (Secondary storage)
@@ -227,9 +203,7 @@ o Ðĩa quang (optical disk)
 o Ðĩa từ (magnetic disk)
 o Băng từ (magnetic tape)
 
-## Trang 13
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Người thiết kế, cài đặt và quản trị:
 o Phải nắm được các kỹthuật tổchức lưu trữ
 o Biết được ưu và khuyết điểm của các kỹthuật này
@@ -239,10 +213,8 @@ o Mỗi mẩu tin được xem là một thực thể
 o Ví dụ: mỗi mẫu tin là một sinh viên, có các thuộc
 tính như mã số, họtên, địa chỉ…
 
-## Trang 14
-
-1.2  Tổ chức mẩu tin
-Mẩu tin và kiểu mẩu tin là gì ?
+1.2 Tổ chức mẩu tin
+Mẩu tin và kiểu mẩu tin là gì?
 o Mẩu tin là 1 thực thểvà có các truờng dữliệu (field)
 o Mỗi truờng đều có kiểu dữliệu
 o Các kiểu dữliệu cơ sởnhư chuỗi, số, ngày, luận lý
@@ -251,48 +223,42 @@ phim, …
 o Tập hợp tất cảcác tên truờng cùng với kiểu dữliệu
 của nó đuợc gọi là kiểu mẩu tin.
 
-## Trang 15
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụmột mẩu tin
 sinh viên Trần Sơn Hải
-Mã số 
+Mã số
 A001
-Họ và Tên 
+Họ và Tên
 Trần Sơn Hải
-Ngày sinh 
+Ngày sinh
 09/04/1981
-Giới tính 
+Giới tính
 Nam
-Ðịa chỉ 
+Ðịa chỉ
 46 Tân Hải
-Số diện thoại 
+Số diện thoại
 0903080808
-Học bổng 
+Học bổng
 8.400.000
 
-## Trang 16
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụmột kiểu mẩu tin
 structure SINH_VIEN
 {
 string ma_so;
 string ho_ten;
-date 
+date
 ngay_sinh;
 boolean gioi_tinh;
-date 
+date
 ngay_sinh;
 string dia_chi;
 string dien_thoai;
-real 
+real
 hoc_bong;
 }
 
-## Trang 17
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 
 Trong
 Trongmột
@@ -339,21 +305,15 @@ thay
 thayđổi
 đổi
 
-## Trang 18
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụ mẩu tin có chiều dài cố dịnh
 
-## Trang 19
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụ mẩu tin có chiều dài thay dổi
 
-## Trang 20
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 LƯU TRỮ CÁC MẨU TIN TRONG CÁC KHỐI
-Khối  (Block)
+Khối (Block)
 o Là đơn vịdữliệu đuợc sửdụng đểchuyển đổi dữliệu giữa
 đĩa và bộnhớ. Ví dụ: khối có kích thuớc 8 Kbyte
 o Các mẩu tin trong tập tin sẽđược luu trữtrong các khối của
@@ -362,9 +322,7 @@ o
 Một khối có thểlưu trữđược nhiều mẩu tin (khi kích thuớc
 của khối lớn hơn kích thuớc của mẩu tin)
 
-## Trang 21
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 LƯU TRỮ CÁC MẨU TIN TRONG CÁC KHỐI
 CÓ PHÂN CHIA
 o Các mẩu tin có thểđược lưu trên nhiều khối
@@ -377,9 +335,7 @@ dụng cho phần du này (cấp thêm khối mới)
 o Nếu chiều dài mẩu tin thay đổi thì có thểlưu trữ
 phân chia hoặc không phân chia.
 
-## Trang 22
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 LƯU TRỮ CÁC MẨU TIN TRONG CÁC KHỐI
 CÓ PHÂN CHIA
 o Mẩu tin sẽlưu trên một khối và phần còn lại đuợc
@@ -390,9 +346,7 @@ o Nếu kích thuớc của các mẩu tin lớn thì việc lưu trữ
 có phân chia sẽtiết kiệm được các không gian sử
 dụng của khối.
 
-## Trang 23
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 LƯU TRỮ CÁC MẨU TIN TRONG CÁC KHỐI
 KHÔNG PHÂN CHIA
 o Khi các mẩu tin không cho phép phân chia trên các khối
@@ -406,30 +360,22 @@ Nếu F là tổng số mẩu tin thì số khối cần M = F/N
 Các khối dánh số thứ tự từ 0 dến M-1
 Mẩu tin thứ I sẽ có dịa chỉ: I div N + I mod N
 
-## Trang 24
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụ lưu trữ các mẩu tin trong khối
 không phân chia
 
-## Trang 25
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Ví dụ lưu trữ các mẩu tin trong các khối
 có phân chia
 
-## Trang 26
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Các dạng cấp phát khối
 Cấp phát liên tục
 Cấp phát liên tục
 o Các khối trên đĩa sẽ được cấp phát liền kề nhau
 o Ưu diểm: khi đọc toàn bộ tập tin sẽ đọc rất nhanh
-o Khuyết điểm: gặp khó khăn trong việc tăng kích 
+o Khuyết điểm: gặp khó khăn trong việc tăng kích
 thuớc tập tin
-
-## Trang 27
 
 Các dạng cấp phát khối
 Cấp phát liên kết
@@ -439,8 +385,6 @@ o Ưu diểm: dễdàng trong việc tăng truởng kích
 thuớc tập tin
 o Khuyết diểm: khi đọc toàn bộtập tin sẽchậm.
 
-## Trang 28
-
 Các dạng cấp phát khối
 Cấp phát xâu (cluster)
 Cấp phát xâu (cluster)
@@ -449,9 +393,7 @@ segment hoặc file extend
 o Các khối cấp phát có thểliền kềnhau hoặc liên
 kết nhau
 
-## Trang 29
-
-Ví dụ: Tổ chức lưu trữ  - SQL Server
+Ví dụ: Tổ chức lưu trữ - SQL Server
 Bộ phận quản lý tập tin
 .mdf
 : meta data file
@@ -462,20 +404,16 @@ Ví dụ: Tổ chức lưu trữ  - SQL Server
 Bộ phận quản lý đĩa
 Bộ phận quản lý dữ liệu vật lý
 
-## Trang 30
-
 Ví dụ: Tổ Chức Vật Lý - SQL Server
-Dữ liệu trong CSDL được tổ chức thành 
-các thành phần (Component) logic cho 
+Dữ liệu trong CSDL được tổ chức thành
+các thành phần (Component) logic cho
 user sử dụng như: Table, View….
-Dữ liệu vật lý có thể lưu trên nhiều file hay 
+Dữ liệu vật lý có thể lưu trên nhiều file hay
 nhiều ổ đĩa.
-Người dùng (trừ các DBA) chỉ làm việc 
+Người dùng (trừ các DBA) chỉ làm việc
 trên các thành phần logic của SQL Server.
 
-## Trang 31
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 File header:
 Là thông tin mô tảcho tập tin. Bao gồm:
 o Địa chỉcác khối lưu trữtrên đĩa.
@@ -489,9 +427,7 @@ tự
 các
 trường.
 
-## Trang 32
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 File header:
 Khi tìm kiếm mẩu tin:
 o Một hoặc nhiều khối được đọc vào bộđệm của bộnhớ
@@ -503,9 +439,7 @@ o Việc tìm kiếm sẽchấm dứt khi đã tìm thấy mẩu tin hoặc
 không tìm thấy mẩu tin nào trong tập tin
 o Tập tin càng lớn thì thời gian tìm kiếm sẽcàng lâu
 
-## Trang 33
-
-1.2  Tổ chức mẩu tin
+1.2 Tổ chức mẩu tin
 Một quan hệlà tập các bản ghi. Với một tập các bản ghi, vấn
 đềlà làm sao đểtổchức chúng trong 1 file.
 Tổchức Heap File: Một bản ghi được lưu bất kỳtrong file.
@@ -517,8 +451,6 @@ bản ghi.
 Tổchức tệp tin băm: Sửdụng hàm băm tính toán trên một
 sốthuộc tính của bản ghi và dùng kết quảđó đểxác định
 khối đĩa mà bản ghi đuợc lưu trữ.
-
-## Trang 34
 
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
@@ -535,8 +467,6 @@ vào bộđệm, thêm mới bản ghi rồi ghi lại vào đĩa.
 o Ðịa chỉcủa khối đĩa cuối cùng đuợc cập nhật lại
 vào file header.
 
-## Trang 35
-
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
 
@@ -552,8 +482,6 @@ o Định vịkhối chứa mẩu tin muốn xóa, đọc vào bộ
 đĩa.
 Nếu xóa nhiều mẩu tin thì có thểbịphân mảnh
 => giải pháp là chỉđánh dấu xóa
-
-## Trang 36
 
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
 1.3 TC tập tin gồm các mẩu tin không sắp thứ tự
@@ -590,8 +518,6 @@ n/2
 2.
 .
 
-## Trang 37
-
 1.4 Tổ chức tập tin gồm các mẩu tin có sắp thứ tự
 
 (Sorted
@@ -604,8 +530,6 @@ khóa sắp thứtự(giá trịphải duy nhất)
 o Tổchức tập tin có sắp thứtựcòn gọi là tập tin
 tuần tự
 
-## Trang 38
-
 1.4 Tổ chức tập tin gồm các mẩu tin có sắp thứ tự
 
 (Sorted
@@ -617,8 +541,6 @@ o Khi thêm mẫu tin:
 o Phải xác định vịtrí thích hợp cho mẩu tin mới.
 o Cách 1: khai báo dư vùng không gian trống
 o Cách 2: thêm mẩu tin mới vào tập tin phụ
-
-## Trang 39
 
 1.4 Tổ chức tập tin gồm các mẩu tin có sắp thứ tự
 
@@ -633,8 +555,6 @@ o Khi xóa mẫu tin:
 o Nếu xóa nhiều mẩu tin có thểdẫn đến việc phân mảnh
 => giải pháp là chỉđánh dấu xóa
 
-## Trang 40
-
 1.5 SAN (Storage Area Network)
 1.5 SAN (Storage Area Network)
 SANs Là một mạng được thiết kếcho việc
@@ -645,15 +565,11 @@ hay Tape Libraries.
 các tính năng lưu trữ, cho phép nhiều máy
 chủcùng chia sẻmột thiết bịlưu trữ.
 
-## Trang 41
-
 1.5 SAN (Storage Area Network)
 1.5 SAN (Storage Area Network)
 Ví dụ:
-StarWind iSCSI SAN Solution 
+StarWind iSCSI SAN Solution
 for Microsoft SQL Server
-
-## Trang 42
 
 1.5 SAN (Storage Area Network)
 1.5 SAN (Storage Area Network)
@@ -759,8 +675,6 @@ nhanhchóng
 chóng.
 .
 
-## Trang 43
-
 1.6 RAID (Redundant Arrays of Independent Disks)
 Ban đầu, RAID được sửdụng như một giải
 pháp phòng hộ:
@@ -802,9 +716,7 @@ tốcđộ
 truyxuất
 xuấtdữ
 dữ
-liệu liệutừtừđĩa đĩacứng cứng. .
-
-## Trang 44
+liệu liệutừtừđĩa đĩacứng cứng..
 
 1.6 RAID (Redundant Arrays of Independent Disks)
 o Cần ít nhất hai ổcứng.
@@ -814,8 +726,6 @@ o Ưu điểm: tăng tốc độđọc/ghi.
 o Khuyết điểm: kém an toàn, nếu
 có một đĩa bịhư thì không
 phục hồi lại được dữliệu.
-
-## Trang 45
 
 1.6 RAID (Redundant Arrays of Independent Disks)
 o Cần ít nhất 2 đĩa cứng
@@ -833,8 +743,6 @@ tốc
 độ
 không phải là yếu tốhàng đầu
 
-## Trang 46
-
 1.6 RAID (Redundant Arrays of Independent Disks)
 o Cần ít nhất 3 ổcứng trởlên
 o Dữliệu và bản sao lưu được chia lên tất cảcác ổcứng.
@@ -850,11 +758,9 @@ arity)
 o RAID 5 vừa đảm bảo cải thiện tốc độ, vừa giữđược độ
 an toàn.
 
-## Trang 47
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
-Chỉmục (index) là gì ?
+Chỉmục (index) là gì?
 o
 oTổ
 Tổchức
@@ -926,8 +832,6 @@ cótrúc
 trúccây
 cây
 
-## Trang 48
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 Tại sao tạo Index
@@ -939,23 +843,19 @@ dữliệu trên cột Index, SQL Server cũng cập nhật index
 o Việc quản lý Index sẽtốn thời gian và tài nguyên nên nếu
 Index không thường sửdụng thì không cần tạo.
 
-## Trang 49
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 Primary/Secondary
 o Ví dụ: Sắp tăng theo tên, cùng tên thì sắp theo tuổi
-tên là primary         và tuổi là secondary.
+tên là primary và tuổi là secondary.
 Clustered/Non clustered
 o Clustered: thứtựcác record lưu trữvật lý sắp thứtựcủa
-index 
+index
 o Non clustered: thứtựcác record lưu trữvật lý không sắp
 thứtựcủa index
 Dense/sparse
 o Dense = Đánh chỉmục cho tất cảcác records
 o Sparse = Chỉđánh chỉmột sốrecords
-
-## Trang 50
 
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
@@ -967,11 +867,9 @@ ghi có độdài cốđịnh.
 Một bản ghi trong file chỉmục, gồm 2 phần [Ki, Pi] trong đó:
 Ki là giá trịứng với giá trịtrên truờng khóa đã sắp thứtự
 Pi chứa địa chỉkhối của bản ghi có khóa Ki trên file dữ
-liệu. 
+liệu.
 
 Mỗi index entry tương ứng với mẩu tin đầu tiên của khối.
-
-## Trang 51
 
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
@@ -981,8 +879,6 @@ Mỗi index entry tương ứng với mẩu tin đầu tiên của khối.
 Primary
 rimaryindex)
 index)
-
-## Trang 52
 
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
@@ -997,20 +893,16 @@ phần tửthứII là địa chỉcủa khối đĩa.
 
 Mỗi index entry tương ứng với mẫu tin đầu tiên của khối.
 
-## Trang 53
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 
 Clustered Index
 Clustered Index
 
-## Trang 54
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 
-Clustered Index 
+Clustered Index
 Clustered Index trong
 trongSQL
 SQL
@@ -1044,12 +936,10 @@ chính
 80
 ục
 
-## Trang 55
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 
-Non clustered Index 
+Non clustered Index
 Non clustered Index trong
 trongSQL
 SQL
@@ -1083,8 +973,6 @@ chính
 10
 30
 
-## Trang 56
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 
@@ -1093,12 +981,10 @@ Secondary Index
 Chỉmục
 phụtheo
 địa chỉ
-mẫu tin, 
+mẫu tin,
 không
 trùng khóa
 
-## Trang 57
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 
@@ -1107,11 +993,9 @@ Secondary Index
 Chỉmục
 phụtheo
 địa chỉ
-khối đĩa, 
+khối đĩa,
 có trùng
 khóa
-
-## Trang 58
 
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
@@ -1124,13 +1008,9 @@ index): chỉmục cấp hai
 o Chỉmục cấp hai có các index entry là mẩu tin đầu tiên
 của khối đĩa
 
-## Trang 59
-
 2. Chỉ mục (Index)
 2. Chỉ mục (Index)
 Multi level index
-
-## Trang 60
 
 Tạo Index trên SQL Server
 Trên SQL hỗ trợ 2 loại Index:
@@ -1140,8 +1020,6 @@ Cluster Index
 
 Non Cluster Index
 Non Cluster Index
-
-## Trang 61
 
 Tạo Index trên SQL Server
 Cluster
@@ -1159,8 +1037,6 @@ cluster index
 Dữliệu của bảng sắp xếp theo thứtự
 của cluster index
 
-## Trang 62
-
 Tạo Index trên SQL Server
 Non
 NonCluster
@@ -1174,27 +1050,21 @@ của non-cluster index.
 đểjoin hay trong điều kiện where hoặc giá
 trịcột này thường xuyên thay đổi.
 
-## Trang 63
-
 Tạo Index trên SQL Server
 Cú pháp tạo Index:
-CREATE [UNIQUE] [CLUSTERED | 
+CREATE [UNIQUE] [CLUSTERED |
 NONCLUSTERED] INDEX index_name
-ON table_name 
+ON table_name
 (column_name[,column_name]…)
-
-## Trang 64
 
 Tạo Index trên SQL Server
 Cú pháp tạo Index:
 CREATE NONCLUSTERED INDEX
 idxExternalCandidate
 ON ExternalCandidate(cAgencyCode)
-CREATE CLUSTERED INDEX 
-idxRecruitment 
+CREATE CLUSTERED INDEX
+idxRecruitment
 ON RecruitmentAgencies(cAgencyCode)
-
-## Trang 65
 
 Bài tập tạo Index trên SQL Server
 GiảsửCSDL của bạn có 1 bảng sau:
@@ -1207,8 +1077,6 @@ o Yêu cầu: Xác định Cluster và non cluster
 index cho bảng SinhVien. Viết câu lệnh SQL
 tạo bảng và tạo các câu Index tương ứng.
 
-## Trang 66
-
 Tạo Index trên SQL Server
 SinhVien(MaSV, TenSV, TuoiSV, DiaChi)
 Trong đó MaSV là khóa chính, thường dùng đểjoin các bảng khác;
@@ -1217,7 +1085,7 @@ câu truy vấn thông tin.
 
 CREATE [UNIQUE] [CLUSTERED | NONCLUSTERED] INDEX
 index_name
-ON table_name 
+ON table_name
 (column_name[,column_name]…)
 
 CREATE CLUSTERED INDEX idx_MASV
@@ -1225,8 +1093,6 @@ ON SINHVIEN(MASV)
 
 CREATE NONCLUSTERED INDEX idx_TENSV
 ON SINHVIEN(TENSV)
-
-## Trang 67
 
 Index trên SQL Server
 Khóa chính Cluster Index

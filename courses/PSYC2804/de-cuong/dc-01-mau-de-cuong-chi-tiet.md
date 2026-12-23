@@ -10,7 +10,7 @@
 
 **ĐỀ CƯƠNG CHI TIẾT**
 
-- **Ngày thực hiện đề cương:** ...
+- **Ngày thực hiện đề cương:**...
 
 | Trường thông tin | Nội dung |
 | --- | --- |

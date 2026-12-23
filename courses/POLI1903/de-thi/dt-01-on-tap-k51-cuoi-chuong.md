@@ -8,7 +8,7 @@ Một hành vi vừa vi phạm hình sự, vừa vi phạm dân sự sẽ đư�
 
 Chỉ áp dụng chế tài hình sự vì có mức độ nghiêm trọng hơn
 
-Có thể bị truy cứu trách nhiệm cả về hình sự và dân sự       x
+Có thể bị truy cứu trách nhiệm cả về hình sự và dân sự x
 
 Ưu tiên xử phạt hành chính trước, sau đó mới xử lý hình sự
 
@@ -22,7 +22,7 @@ Quốc hội
 
 Chính phủ
 
-Công đoàn Việt Nam             x
+Công đoàn Việt Nam x
 
 Tòa án nhân dân tối cao
 
@@ -34,7 +34,7 @@ Chủ thể thực hiện hành vi trong tình trạng bị kích động về m
 
 Chủ thể gây thiệt hại cho xã hội do nhầm lẫn về đối tượng quyền
 
-Chủ thể thực hiện hành vi trái pháp luật trong tình thế cấp thiết  x
+Chủ thể thực hiện hành vi trái pháp luật trong tình thế cấp thiết x
 
 Chủ thể từ chối thực hiện nghĩa vụ pháp lý vì lý do cá nhân
 
@@ -44,7 +44,7 @@ Hoa lợi, lợi tức phát sinh từ tài sản riêng là:
 
 Tài sản riêng của người có tài sản gốc
 
-Tài sản chung của vợ chồng    x
+Tài sản chung của vợ chồng x
 
 Tài sản của người có công sức nhiều hơn
 
@@ -58,7 +58,7 @@ Di chúc đương nhiên vô hiệu
 
 Còn ruột vẫn có quyền hướng di sản thừa kế không phụ thuộc di chúc
 
-Người bạn thân đương nhiên được hưởng di sản thừa kế    x
+Người bạn thân đương nhiên được hưởng di sản thừa kế x
 
 Di chúc cần công chứng mới có hiệu lực.
 
@@ -70,7 +70,7 @@ Thông luật
 
 Hồi giáo
 
-Dân luật      x
+Dân luật x
 
 Tập quân pháp là nguồn chính của tất cả các hệ thống pháp luật
 
@@ -78,7 +78,7 @@ Câu 7: Một người bị cưỡng chế thi hành án do không tự nguyện
 
 Tính phổ biến
 
-Tính bắt buộc     x
+Tính bắt buộc x
 
 Tính hệ thống
 
@@ -88,7 +88,7 @@ Câu 8: Theo Luật Phòng, chống tham nhũng năm 2018, người có nghĩa v
 
 cha mẹ ruột, vợ hoặc chồng và con chưa thành niên
 
-vợ hoặc chồng, con chưa thành niên     x
+vợ hoặc chồng, con chưa thành niên x
 
 con thành niên, vợ hoặc chồng
 
@@ -100,7 +100,7 @@ Hành vi hợp pháp làm phát sinh quan hệ pháp luật
 
 Hành vi vi phạm hành chính dẫn đến chế tài xử phạt
 
-Hành vi vi phạm đạo đức nhưng không bị pháp luật điều chỉnh    x
+Hành vi vi phạm đạo đức nhưng không bị pháp luật điều chỉnh x
 
 Thiên tai làm phát sinh trách nhiệm bồi thường.
 
@@ -108,7 +108,7 @@ Câu 10: Hình thức nhà nước được xác định bởi các yếu tố n
 
 Chế độ chính trị, cơ cấu tổ chức bộ máy nhà nước và chế độ quân sự
 
-Chế độ chính trị, cơ cấu tổ chức bộ máy nhà nước và chế độ chính thể  x
+Chế độ chính trị, cơ cấu tổ chức bộ máy nhà nước và chế độ chính thể x
 
 Chế độ kinh tế, tôn giáo và phần cấp hành chính
 
@@ -124,11 +124,11 @@ Có hiệu lực trong nội bộ một cơ quan nhà nước
 
 Được áp dụng lặp đi lập lại trong đời sống xã hội
 
-Là quy tắc xử sự chung, áp dụng cho nhiều đối tượng trong nhiều hoàn cảnh   x
+Là quy tắc xử sự chung, áp dụng cho nhiều đối tượng trong nhiều hoàn cảnh x
 
 Câu 12: Một bản án hình sự sơ thẩm đã có hiệu lực pháp luật vẫn có thể bị kháng cáo theo thủ tục nào sau đây?
 
-Giám đốc thẩm   x
+Giám đốc thẩm x
 
 Tái thấm
 
@@ -144,7 +144,7 @@ Thi hành pháp luật
 
 Áp dụng pháp luật
 
-Tuân thủ pháp luật    x
+Tuân thủ pháp luật x
 
 Sử dụng pháp luật
 
@@ -154,7 +154,7 @@ Hiến pháp sửa đổi năm 2025 quy định bộ máy hành chính nhà nư�
 
 Ba cấp tỉnh – huyện - xã
 
-Hai cấp: cấp tỉnh và cấp dưới tỉnh do luật định    x
+Hai cấp: cấp tỉnh và cấp dưới tỉnh do luật định x
 
 Bồn cấp: Trung ương - tỉnh – huyên – xã
 
@@ -162,7 +162,7 @@ Một cấp thống nhất từ Trung ương đến xã
 
 Câu 15: Theo Luật Phòng, chống tham nhũng hiện hành, cơ quan kiểm soát tài sản, thu nhập yêu cầu người có nghĩa vụ kê khai cung cấp, bổ sung thông tin có liên quan, giải trình khi có biến động tăng về tài sản, thu nhập từ ……trở lên so với tài sản, thu nhập đã kê khai lần liền trước đó hoặc để phục vụ việc xác minh tài sản, thu nhập.
 
-300.000.000 đồng     x
+300.000.000 đồng x
 
 250.000.000 đồng
 
@@ -176,7 +176,7 @@ Không bị xử lý
 
 Bị phạt tiền, nhưng chấm dứt hợp đồng vẫn có hiệu lực
 
-Phải nhân lại người lao động   x
+Phải nhân lại người lao động x
 
 Được chấm dứt nếu báo trước 30 ngày
 
@@ -188,7 +188,7 @@ Quy phạm mệnh lệnh
 
 Quy phạm cấm đoán
 
-Quy phạm cho phép     x
+Quy phạm cho phép x
 
 Câu 18: Luật Hôn nhân và Gia đình năm 2014 quy định về "kết hôn trái pháp luật" trong trường hợp nào sau đây?
 
@@ -204,7 +204,7 @@ Câu 19: Theo quy định sửa đổi tại Điều 111 Hiến pháp, Quốc h�
 
 Chuyến các đơn vị này thành vùng lãnh thổ tự trị
 
-Thành lập mô hình chính quyền đặc biệt.   X
+Thành lập mô hình chính quyền đặc biệt. X
 
 Giao cho Chính phủ tự quyết định mô hình hành chính đặc biệt.
 
@@ -214,7 +214,7 @@ Câu 20: Theo quan điểm của chủ nghĩa Mác-lênin, yếu tố nào đư�
 
 Sự hình thành và phát triển của chế độ hôn nhân gia đình
 
-Phân chia giai cấp và sự đối kháng và lợi ích trong xã hội   x
+Phân chia giai cấp và sự đối kháng và lợi ích trong xã hội x
 
 Sự hoàn thiện hệ thống tín ngưỡng cổ đại
 

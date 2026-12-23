@@ -126,7 +126,7 @@ Tâm lý là sản phẩm của hoạt động và giao tiếp. Đúng hay sai?
 
 Sai
 
-Dưới góc nhìn Tâm lý học hoạt động, khái niệm hoạt động nào sau đây đầy đủ nhất ?
+Dưới góc nhìn Tâm lý học hoạt động, khái niệm hoạt động nào sau đây đầy đủ nhất?
 
 Sự tiêu hao năng lượng, thần kinh của con người, tác động vào hiện thực khách quan nhằm thỏa mãn nhu cầu của con người
 
@@ -546,7 +546,7 @@ Năng động Tích cực Cố gắng
 
 Điều chỉnh hành vi
 
-Người có khả năng kiểm tra các hành vi của bản thân, biết kiềm hãm những hành động không cần thiết là người có phẩm chất ý chí nào ?
+Người có khả năng kiểm tra các hành vi của bản thân, biết kiềm hãm những hành động không cần thiết là người có phẩm chất ý chí nào?
 
 Tính tự chủ. Tính quyết đoán. Tính dũng cảm. Tính kiên trì.
 
@@ -708,7 +708,7 @@ Giao tiếp là một trong những dạng thức cơ bản của hoạt động
 
 Giao tiếp là sự tiếp xúc tâm lý giữa người với người thông qua đó con người trao đổi thông tin, cảm xúc, tác động qua lại và ảnh hưởng lẫn nhau mà trong đó giao tiếp xác lập và vận hành mối quan hệ người – người
 
-Trong truyện “Tam Quốc Diễn Nghĩa” nhân vật Khổng Minh Gia cát Lượng là người có biểu hiện thích ứng nhanh , dễ chuyển hướng chú ý và nắm thế chủ động, trí tuệ mền dẻo, giọng nói sinh động... Theo bạn đây là người theo kiểu khí chất gì ?
+Trong truyện “Tam Quốc Diễn Nghĩa” nhân vật Khổng Minh Gia cát Lượng là người có biểu hiện thích ứng nhanh, dễ chuyển hướng chú ý và nắm thế chủ động, trí tuệ mền dẻo, giọng nói sinh động... Theo bạn đây là người theo kiểu khí chất gì?
 
 Khí chất linh hoạt Khí chất bình thản Khí chất ưu tư
 
@@ -814,6 +814,6 @@ Bức tranh chân dung người phụ nữ với tỉ lệ vàng trên gương m
 
 Bức tranh tĩnh vật với các sắc thái đối xứng và tương phản nhau Bức tranh châm biếm vấn nạn bạo lực học đường
 
-“Quan trọng là tôi hiểu bản thân mình: quan trọng là đi tìm sự thật đúng với tôi, tìm lý tưởng mà vì nó tôi có thể sống và chết. Đó là điều mà giờ đây quan trọng nhất đối với tôi. - Soren Kierkegaard.” Xét theo cấu trúc của nhân cách thì câu nói trên của tác giả đang đề cập đến mặt nào của nhân cách ?
+“Quan trọng là tôi hiểu bản thân mình: quan trọng là đi tìm sự thật đúng với tôi, tìm lý tưởng mà vì nó tôi có thể sống và chết. Đó là điều mà giờ đây quan trọng nhất đối với tôi. - Soren Kierkegaard.” Xét theo cấu trúc của nhân cách thì câu nói trên của tác giả đang đề cập đến mặt nào của nhân cách?
 
 Khí chất Năng lực Xu hướng Tính cách

@@ -1,7 +1,5 @@
 # Trắc nghiệm môn Pháp luật đại cương có đáp án
 
-## Trang 1
-
 NGÂN HÀNG CÂU HỎI TRẮC NGHIỆM
 MÔN: PHÁP LUẬT ĐẠI CƯƠNG
 (Dùng cho hệ ĐH, CĐ)
@@ -10,7 +8,7 @@ Chương I: Những vấn đề cơ bản về Nhà nước, Nhà nước CHXHCN
 nước là?
 a) Do có sự phân hóa lao động trong xã hội
 b) Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội
-c) Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất 
+c) Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất
 d) Do các thành viên trong xã hội lập ra
 2. Nhà nước chưa tồn tại trong hình thái kinh tế - xã hội nào?
 a) Hình thái kinh tế - xã hội Công xã nguyên thủy
@@ -19,7 +17,7 @@ c) Hình thái kinh tế - xã hội Cộng sản chủ nghĩa
 d) Hình thái kinh tế - xã hội Chiếm hữu nô lệ
 3. Tổ chức thị tộc trong xã hội Cộng sản nguyên thủy là?
 a) Một tổ chức kinh tế
-b) Một tập đoàn người có cùng quan hệ huyết thống 
+b) Một tập đoàn người có cùng quan hệ huyết thống
 c) Một xã hội độc lập
 d) Một đơn vị độc lập
 4. Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là đúng?
@@ -33,7 +31,7 @@ b) Nhà nước là hiện tượng xã hội mang tính lịch sử
 c) Nhà nước là hiện tượng xã hội
 d) Nhà nước là hiện tượng xuất hiện và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội
 loài người
-6. Dân cư trong xã hội cộng sản nguyên thủy được phân bố theo? 
+6. Dân cư trong xã hội cộng sản nguyên thủy được phân bố theo?
 a) Tôn giáo
 b) Quan hệ huyết thống
 c) Đơn vị hành chính lãnh thổ
@@ -45,8 +43,6 @@ b) Thuyết gia trưởng
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 1
-
-## Trang 2
 
 c) Thuyết khế ước xã hội
 d) Thuyết bạo lực
@@ -94,8 +90,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 2
 
-## Trang 3
-
 d) Quyền lực trong xã hội cộng sản nguyên thủy là quyền lực xã hội, chưa mang tính giai cấp
 15. Quyền lực trong xã hội cộng sản nguyên thủy mới chỉ là quyền lực xã hội vì?
 a) Chưa mang tính giai cấp
@@ -109,10 +103,10 @@ b) J.J.Rousseau
 c) E.Duyring
 d) Mác-Lênin
 17. Khi nghiên cứu về nguồn gốc Nhà nước, khẳng định nào sau đây là sai?
-a) Nhà nước ra đời trong điều kiện xã hội có giai cấp và đấu tranh giai cấp 
+a) Nhà nước ra đời trong điều kiện xã hội có giai cấp và đấu tranh giai cấp
 b) Nhà nước chưa xuất hiện trong chế độ cộng sản nguyên thủy
-c) Nhà nước ra đời, tồn tại cùng với lịch sử xã hội loài người 
-d) Nhà nước là hiện tượng xã hội mang tính lịch sử 
+c) Nhà nước ra đời, tồn tại cùng với lịch sử xã hội loài người
+d) Nhà nước là hiện tượng xã hội mang tính lịch sử
 18. Khẳng định nào sau đây đúng khi đề cập về bản chất Nhà nước?
 a) Nhà nước nào cũng chỉ mang bản chất xã hội
 b) Mọi Nhà nước đều là bộ máy dùng để duy trì sự thống trị của giai cấp này đối với giai cấp
@@ -141,8 +135,6 @@ b) 3
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 3
-
-## Trang 4
 
 c) 4
 d) 5
@@ -189,12 +181,10 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 4
 
-## Trang 5
-
 d) Do sự vận động, phát triển, thay thế các hình thái kinh tế - xã hội mà nhân tố làm nên sự
 thay thế đó là các cuộc cách mạng xã hội
 30. Khi nghiên cứu về các kiểu Nhà nước trong lịch sử, khẳng định nào sau đây là sai?
-a) Tương ứng với mỗi hình thái kinh tế - xã hội  trong lịch sử thì có một kiểu Nhà nước
+a) Tương ứng với mỗi hình thái kinh tế - xã hội trong lịch sử thì có một kiểu Nhà nước
 b) Cơ sở để xác định kiểu Nhà nước là các yếu tố kinh tế - xã hội tồn tại trong một giai đoạn
 lịch sử nhất định
 c) Nguyên nhân dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là do sự vận động, thay
@@ -227,7 +217,7 @@ c) Hình thức chính thể; hình thức cấu trúc Nhà nước; chế độ
 d) Hình thức cấu trúc; hình thức chính thể; chế độ kinh tế - chính trị
 36. Trong một quốc gia, tổ chức duy nhất được quyền phát hành tiền?
 a) Quốc hội
-b) Chính phủ 
+b) Chính phủ
 c) Nhà nước
 d) Các tổ chức chính trị - xã hội
 37. Lịch sử xã hội loài người đã tồn tại..... kiểu Nhà nước, bao gồm các kiểu Nhà nước là?
@@ -236,8 +226,6 @@ b) 4: Chủ nô - Phong kiến - Tư sản - XHCN
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 5
-
-## Trang 6
 
 c) 4: Chủ nô - Chiếm hữu nô lệ - Tư bản - XHCN
 d) 4: Địa chủ - Nông nô, phong kiến - Tư bản - XHCN
@@ -283,8 +271,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 6
 
-## Trang 7
-
 45. Mối quan hệ giữa cộng đồng trong xã hội nguyên thủy được điều chỉnh bởi?
 a) Tập quán
 b) Tín điều tôn giáo
@@ -307,7 +293,7 @@ b) Pháp luật là sản phẩm của xã hội có giai cấp và đấu tranh
 c) Ý chí chủ quan của Nhà nước được nâng thành pháp luật
 d) Pháp luật là sự thỏa hiệp về ý chí của mọi người trong xã hội
 49. Pháp luật là phương tiện để khẳng định vai trò của giai cấp thống trị đối với toàn xã
-hội, đây là nội dung thể hiện? 
+hội, đây là nội dung thể hiện?
 a) Thuộc tính của pháp luật
 b) Bản chất giai cấp của pháp luật
 c) Bản chất của pháp luật
@@ -322,15 +308,13 @@ a) Pháp luật mang bản chất giai cấp và bản chất xã hội
 b) Pháp luật phản ánh ý chí của giai cấp thống trị, bảo vệ lợi ích của Nhà nước
 c) Trong mọi chế độ xã hội, pháp luật là công cụ bảo vệ lợi ích của nhân dân
 d) Tùy vào mỗi kiểu pháp luật khác nhau, bản chất giai cấp hay bản chất xã hội sẽ thể hiện rõ
-nét hơn 
+nét hơn
 52. Nhà nước ban hành pháp luật để điều chỉnh các quan hệ xã hội?
 a) Chủ yếu, quan trọng
 b) Điển hình, quan trọng
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 7
-
-## Trang 8
 
 c) Phổ biến, điển hình
 d) Tất cả các quan hệ xã hội
@@ -371,14 +355,12 @@ c) Pháp luật là phương tiện để bảo vệ các quyền, lợi ích h�
 d) Pháp luật là cơ sở để tạo lập mối quan hệ đối ngoại
 59. Đề cập về mối quan hệ giữa pháp luật và Nhà nước, khẳng định nào sau đây là sai?
 a) Pháp luật và Nhà nước đều là hai yếu tố thuộc kiến trúc thượng tầng
-b) Nhà nước và pháp luật  có mối quan hệ tác động qua lại lẫn nhau
+b) Nhà nước và pháp luật có mối quan hệ tác động qua lại lẫn nhau
 c) Nhà nước đứng trên pháp luật vì Nhà nước ban hành ra pháp luật
 d) Pháp luật là phương tiện để tổ chức và thực hiện quyền lực Nhà nước
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 8
-
-## Trang 9
 
 60. Đề cập về mối quan hệ giữa pháp luật và Nhà nước, khẳng định nào sau đây là sai?
 a) Pháp luật và Nhà nước có chung điều kiện ra đời, tồn tại, thay đổi và tiêu vong
@@ -415,7 +397,7 @@ a) Pháp luật chủ nô
 b) Pháp luật phong kiến
 c) Pháp luật tư sản
 d) Pháp luật XHCN
-66. Chọn phương án đúng điền vào chỗ trống: .....là cách thức mà giai cấp thống trị sử
+66. Chọn phương án đúng điền vào chỗ trống:.....là cách thức mà giai cấp thống trị sử
 dụng để nâng ý chí của giai cấp mình lên thành pháp luật?
 a) Kiểu pháp luật
 b) Hình thức pháp luật
@@ -425,8 +407,6 @@ d) Hình thức văn bản
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 9
-
-## Trang 10
 
 a) Giống nhau
 a. Khác nhau
@@ -445,7 +425,7 @@ d) Hình thức Nhà nước
 70. Kiểu pháp luật..... thể hiện rõ sự bất bình đẳng giữa hai cấp đối kháng trong xã hội,
 công khai thừa nhận nô lệ không phải là công dân, họ là tài sản của.....?
 a) Phong kiến - giai cấp địa chủ
-b) Tư sản - giai cấp thống trị 
+b) Tư sản - giai cấp thống trị
 c) Chủ nô - giai cấp phong kiến
 d) Chủ nô - giai cấp chủ nô
 71. Trong lịch sử xã hội đã tồn tại các hình thức pháp luật sau?
@@ -457,7 +437,7 @@ d) Các đáp án đều sai
 a) Tập quán pháp
 b) Văn bản quy phạm pháp luật
 c) Tiền lệ pháp
-d) Bao gồm các đáp án 
+d) Bao gồm các đáp án
 73. Hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định
 thành cách xử sự chung là hình thức pháp luật nào sau đây?
 a) Tập quán pháp
@@ -466,32 +446,30 @@ c) Tiền lệ pháp
 d) Tiền lệ pháp và tập quán pháp
 74. Nhận định nào sau đây là sai khi đề cập về tập quán pháp?
 a) Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và
-quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện 
+quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện
 b) Hình thức pháp luật xuất hiện sớm nhất là tập quán pháp
 c) Tất cả các tập quán đều trở thành pháp luật
-d) Hiện nay hình thức tập quán pháp được sử dụng hạn chế tại một số nước 
+d) Hiện nay hình thức tập quán pháp được sử dụng hạn chế tại một số nước
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 10
 
-## Trang 11
-
 75. Nhận định nào sau đây là sai?
 a) Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và
-quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện 
+quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện
 b) Hình thức tập quán pháp được sử dụng nhiều trong Nhà nước xã hội chủ nghĩa
 c) Văn bản quy phạm pháp luật là hình thức pháp luật tiến bộ nhất
 d) Hình thức tiền lệ pháp còn gọi là án lệ pháp
 76. Việc Nhà nước thừa nhận một số quyết định của cơ quan hành chính và cơ quan xét
 xử trước đây làm mẫu để giải quyết các vụ việc tương tự xảy ra về sau gọi là hình thức
 pháp luật nào?
-a) Luật lệ pháp 
+a) Luật lệ pháp
 b) Tiền lệ pháp
-c) Văn bản quy phạm pháp luật 
+c) Văn bản quy phạm pháp luật
 d) Tương tự pháp
 77. Khẳng định nào sau đây sai khi đề cập về hình thức tiền lệ pháp?
 a) Tiền lệ pháp là hình thức Nhà nước thừa nhận một số quyết định của cơ quan hành chính và
-cơ quan xét xử trước đây làm mẫu để giải quyết các vụ việc tương tự xảy ra về sau 
+cơ quan xét xử trước đây làm mẫu để giải quyết các vụ việc tương tự xảy ra về sau
 b) Hiện nay hình thức tiền lệ pháp được áp dụng phổ biến ở một số nước như Anh, Mỹ, Việt
 Nam
 c) Hạn chế của hình thức tiền lệ pháp là dễ tạo ra sự tùy tiện khi xử lý vi phạm
@@ -499,7 +477,7 @@ d) Việc áp dụng án lệ pháp phải tuân theo trình tự, thủ tục c
 78. Hình thức pháp luật này ngày càng được sử dụng rộng rãi ở các quốc gia vì nó khắc
 phục được những hạn chế của các hình thức pháp luật khác và có tính rõ ràng, cụ thể,
 được ban hành theo trình tự, thủ tục nhất định, đó là?
-a) Tiền lệ pháp 
+a) Tiền lệ pháp
 b) Văn bản quy phạm pháp luật
 c) Văn bản luật
 d) Tập quán pháp
@@ -522,13 +500,11 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 11
 
-## Trang 12
-
 c) Biện pháp cưỡng chế Nhà nước
 d) Bao gồm các đáp án
 Chương III: Quy phạm pháp luật và hệ thống pháp luật
 82. Các đáp án sau đều là quy phạm pháp luật, ngoại trừ?
-a) Nghị quyết của Quốc hội 
+a) Nghị quyết của Quốc hội
 b) Quyết định của Chủ tịch nước
 c) Điều lệ Đoàn Thanh niên Cộng sản Hồ Chí Minh
 d) Nghị quyết của Hội đồng nhân dân
@@ -540,7 +516,7 @@ d) Nghị quyết Ủy ban Thường vụ Quốc hội
 84. Các đáp án sau đều là quy phạm pháp luật, ngoại trừ?
 a) Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân Tối cao
 b) Nghị quyết của Hội đồng nhân dân Tp. Hồ Chí Minh
-c) Nghị quyết của Đảng Cộng sản 
+c) Nghị quyết của Đảng Cộng sản
 d) Nghị quyết Ủy ban Thường vụ Quốc hội
 85. Quy phạm pháp luật là quy tắc xử sự mang tính..... do..... ban hành và bảo đảm thực
 hiện, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị để điều chỉnh các.....?
@@ -568,8 +544,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 12
 
-## Trang 13
-
 c) Quy tắc được hình thành dựa trên nhận thức về các quy luật tự nhiên, điều chỉnh mối quan
 hệ giữa người và máy móc
 d) Những quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các
@@ -594,10 +568,10 @@ d) Nội dung của quy phạm pháp luật quy định quyền và nghĩa vụ 
 gia quan hệ xã hội mà nó điều chỉnh
 92. Cấu trúc pháp lý của một quy phạm pháp luật thông thường gồm có các bộ phận?
 a) Giả định
-b) Quy định 
+b) Quy định
 c) Chế tài
 d) Bao gồm các đáp án
-93. Chọn phương án đúng nhất điền vào chỗ trống: .....của quy phạm pháp luật chứa
+93. Chọn phương án đúng nhất điền vào chỗ trống:.....của quy phạm pháp luật chứa
 đựng mệnh lệnh của Nhà nước?
 a) Bộ phận giả định
 b) Bộ phận quy định
@@ -611,12 +585,10 @@ c) Quy định
 d) Giả định và quy định
 95. Bộ phận nào sau đây không thể thiếu trong một quy phạm pháp luật?
 a) Bộ phận giả định và bộ phận chế tài
-b) Bộ phận giả định 
+b) Bộ phận giả định
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 13
-
-## Trang 14
 
 c) Bộ phận quy định
 d) Bộ phận chế tài
@@ -653,9 +625,9 @@ d) Chế tài
 101. Một quy phạm pháp luật thông thường cấu trúc gồm có các bộ phận?
 a) Giả định, chế định, chế tài
 b) Giả thuyết, quy định, chế tài
-c) Giả định, chế tài 
+c) Giả định, chế tài
 d) Giả định, quy định, chế tài
-102. Chọn phương án đúng nhất điền vào chỗ trống: .....là tổng thể các quy phạm pháp
+102. Chọn phương án đúng nhất điền vào chỗ trống:.....là tổng thể các quy phạm pháp
 luật có mối liên hệ nội tại thống nhất với nhau, được phân thành các chế định pháp luật,
 các ngành luật và được thể hiện trong các văn bản quy phạm pháp luật do Nhà nước ban
 hành?
@@ -663,8 +635,6 @@ a) Quan hệ pháp luật
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 14
-
-## Trang 15
 
 b) Hệ thống pháp luật
 c) Quy phạm pháp luật
@@ -684,19 +654,19 @@ a) Các quy phạm pháp luật
 b) Các loại văn bản luật
 c) Các văn bản quy phạm pháp luật
 d) Các ngành luật
-106. Chọn phương án đúng nhất điền vào chỗ trống: .....là đơn vị nhỏ nhất cấu thành nên
+106. Chọn phương án đúng nhất điền vào chỗ trống:.....là đơn vị nhỏ nhất cấu thành nên
 hệ thống pháp luật
 a) Ngành luật
 b) Văn bản pháp luật
 c) Chế định pháp luật
 d) Quy phạm pháp luật
-107. Chọn phương án đúng nhất điền vào chỗ trống: .....là một nhóm các quy phạm pháp
+107. Chọn phương án đúng nhất điền vào chỗ trống:.....là một nhóm các quy phạm pháp
 luật có đặc điểm chung, cùng điều chỉnh một nhóm quan hệ xã hội có cùng tính chất?
 a) Ngành luật
 b) Chế định pháp luật
 c) Quan hệ pháp luật
 d) Quy phạm pháp luật
-108. Chọn phương án đúng nhất điền vào chỗ trống: .....là hệ thống các quy phạm pháp
+108. Chọn phương án đúng nhất điền vào chỗ trống:.....là hệ thống các quy phạm pháp
 luật điều chỉnh các quan hệ cùng loại trong một lĩnh vực nhất định của đời sống xã hội?
 a) Hệ thống pháp luật
 b) Quan hệ pháp luật
@@ -711,8 +681,6 @@ d) Cơ quan Nhà nước có thẩm quyền ban hành
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 15
-
-## Trang 16
 
 a) Hiến pháp - Pháp lệnh - Các bộ luật, đạo luật - Các văn bản dưới luật
 b) Hiến pháp - Các bộ luật, đạo luật - Các văn bản dưới luật
@@ -760,8 +728,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 16
 
-## Trang 17
-
 b) Quyết định
 c) Quyết định; chỉ thị
 d) Cả a, b, c đều sai
@@ -805,8 +771,6 @@ a) Quan hệ pháp luật
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 17
-
-## Trang 18
 
 b) Quan hệ xã hội
 c) Vi phạm pháp luật
@@ -854,8 +818,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 18
 
-## Trang 19
-
 d) Nghị quyết của Đảng
 133. Quy phạm pháp luật chỉ có thể làm nảy sinh quan hệ pháp luật giữa các chủ thể khi
 gắn liền với?
@@ -882,7 +844,7 @@ d) Cả a, b, c đều đúng
 a) Quyền và nghĩa vụ của các bên
 b) Chủ thể, khách thể và nội dung
 c) Năng lực pháp luật và năng lực hành vi
-d) Bao gồm cả a, b, c 
+d) Bao gồm cả a, b, c
 138. Chủ thể của quan hệ pháp luật là?
 a) Nhà nước, tất cả mọi cá nhân và tổ chức trong xã hội
 b) Những tổ chức có tiềm lực kinh tế
@@ -901,8 +863,6 @@ c) Năng lực pháp luật của người thành niên thì rộng hơn ngườ
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 19
-
-## Trang 20
 
 d) Năng lực pháp luật của cá nhân chỉ được quy định trong các văn bản luật
 141. Khi nghiên cứu về năng lực chủ thể của quan hệ pháp luật, thì khẳng định nào sau
@@ -938,7 +898,7 @@ thể bên kia vi phạm
 d) Cả a, b, c đều đúng
 146. Nghĩa vụ pháp lý của chủ thể gồm có?
 a) Chủ thể phải tiến hành một số hành vi nhất định do pháp luật quy định
-b) Chủ thể phải tự kiềm chế, không được thực hiện một số hành vi nhất định 
+b) Chủ thể phải tự kiềm chế, không được thực hiện một số hành vi nhất định
 c) Chủ thể phải chịu trách nhiệm pháp lý khi không thực hiện theo cách xử sự bắt buộc mà
 pháp luật đã quy định
 d) Cả a, b, c đều đúng
@@ -950,14 +910,12 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 20
 
-## Trang 21
-
 d) Yếu tố thúc đẩy chủ thể tham gia quan hệ pháp luật
 148. Sự kiện pháp lý là những sự kiện xảy ra?
 a) Từ hành vi xử sự của con người
 b) Từ thực tiễn đời sống xã hội
 c) Trong thực tiễn đời sống mà sự xuất hiện hay mất đi của nó được pháp luật gắn với việc
-hình thành, thay đổi hay chấm dứt quan hệ pháp luật 
+hình thành, thay đổi hay chấm dứt quan hệ pháp luật
 d) Cả a, b, c đều đúng
 149. Khi nghiên cứu về chủ thể quan hệ pháp luật thì khẳng định nào sau đây là đúng?
 a) Mọi cá nhân đều có năng lực hành vi như nhau
@@ -975,7 +933,7 @@ a) Khả năng pháp lý
 b) Năng lực pháp luật
 c) Năng lực hành vi
 d) Bao gồm các đáp án
-152. Khả năng Nhà nước thừa nhận cho chủ thể  bằng hành vi của mình có thể xác lập và
+152. Khả năng Nhà nước thừa nhận cho chủ thể bằng hành vi của mình có thể xác lập và
 thực hiện quyền hoặc nghĩa vụ pháp lý, gọi là?
 a) Khả năng hành vi
 b) Năng lực pháp luật
@@ -997,8 +955,6 @@ d) Năng lực chủ thể pháp luật luôn mang tính giai cấp
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 21
-
-## Trang 22
 
 155. Chủ thể phổ biến nhất tham gia vào quan hệ pháp luật là?
 a) Cá nhân
@@ -1033,7 +989,7 @@ c) 4- Tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật
 d) 4- Tuân theo pháp luật, thi hành pháp luật, sử dụng pháp luật, áp dụng pháp luật
 160. Các chủ thể pháp luật kiềm chế không tiến hành những hành vi mà pháp luật ngăn
 cấm, đây là hình thức thực hiện pháp luật nào?
-a) Tuân theo pháp luật 
+a) Tuân theo pháp luật
 b) Chấp hành pháp luật
 c) Tuân thủ pháp luật
 d) Tuân thủ và chấp hành pháp luật
@@ -1043,8 +999,6 @@ b) Ngăn ngừa
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 22
-
-## Trang 23
 
 c) Cấm đoán
 d) Bắt buộc
@@ -1080,19 +1034,17 @@ d) Các tổ chức tôn giáo
 a) Nội dung phải đúng thẩm quyền cơ quan và người ký (ban hành) phải là người có thẩm
 quyền ký
 b) Phải phù hợp với văn bản của cấp trên
-c) Phải phù hợp với lợi ích của Nhà nước và lợi ích hợp pháp của công dân           
-d) Tất cả các phương án đều đúng  
+c) Phải phù hợp với lợi ích của Nhà nước và lợi ích hợp pháp của công dân
+d) Tất cả các phương án đều đúng
 168. Hoạt động áp dụng pháp luật?
 a) Là hoạt động mang tính cá biệt - cụ thể và không thể hiện quyền lực Nhà nước
 b) Là hoạt động không mang tính cá biệt - cụ thể nhưng thể hiện quyền lực Nhà nước
 c) Là hoạt động vừa mang tính cá biệt - cụ thể, vừa thể hiện quyền lực Nhà nước
-d) Tất cả các phương án đều đúng  
+d) Tất cả các phương án đều đúng
 169. Văn bản áp dụng pháp luật được ban hành trong hoạt động?
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 23
-
-## Trang 24
 
 a) Thi hành pháp luật
 b) Áp dụng pháp luật
@@ -1106,40 +1058,38 @@ vụ pháp lý do pháp luật quy định
 c) Hoạt động áp dụng pháp luật luôn mang tính quyền lực Nhà nước
 d) Văn bản áp dụng pháp luật có tính chất cá biệt, áp dụng một lần đối với cá nhân, tổ chức cụ
 thể trong những trường hợp cụ thể
-171. Tìm đáp án đúng điền vào chỗ trống trong câu sau: .....là hành vi trái pháp luật, có
+171. Tìm đáp án đúng điền vào chỗ trống trong câu sau:.....là hành vi trái pháp luật, có
 lỗi, do chủ thể có năng lực trách nhiệm pháp lí thực hiện, xâm hại đến các quan hệ xã hội
 được pháp luật bảo vệ?
 a) Quy phạm pháp luật
 b) Hành vi bất hợp pháp
 c) Tội phạm
 d) Vi phạm pháp luật
-172. Hành vi nào sau đây là hành vi trái pháp luật? 
-a) Hành vi vi phạm Nghị quyết Đảng 
-b) Hành vi vi phạm Điều lệ Hội Phụ nữ 
+172. Hành vi nào sau đây là hành vi trái pháp luật?
+a) Hành vi vi phạm Nghị quyết Đảng
+b) Hành vi vi phạm Điều lệ Hội Phụ nữ
 c) Sao chép bài của người khác trong giờ thi học kỳ
-d) Cả a, b, c đều đúng 
+d) Cả a, b, c đều đúng
 173. Vi phạm pháp luật là?
 a) Tàn dư của xã hội cũ
 b) Hiện tượng xã hội
 c) Hiện tượng chủ quan
 d) Hiện tượng nhất thời
-174. Hành vi trái pháp luật nào sau đây là dạng hành vi không hành động? 
-a) Giúp người khác tự sát 
+174. Hành vi trái pháp luật nào sau đây là dạng hành vi không hành động?
+a) Giúp người khác tự sát
 b) Tàng trữ vũ khí
 c) Không tố giác người phạm tội
-d) Môi giới mại dâm 
+d) Môi giới mại dâm
 175. Ông A vận chuyển gia cầm bị bệnh, bị cơ quan có thẩm quyền phát hiện và buộc
 phải tiêu hủy hết số gia cầm bị bệnh này. Đây là biện pháp chế tài?
 a) Dân sự
 b) Hình sự
 c) Hành chính
-d) Kỷ luật 
+d) Kỷ luật
 176. Hãy xác định câu sai?
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 24
-
-## Trang 25
 
 a) Vi phạm pháp luật là hành vi xác định của con người, hành vi đó đã thể hiện ra thực tế
 khách quan
@@ -1187,8 +1137,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 25
 
-## Trang 26
-
 b) Chủ thể, khách thể, mặt khách quan, mặt chủ quan
 c) Chủ thể, chủ quan, khách thể, khách quan
 d) Chủ thể, mặt chủ quan, khách thể, khách quan
@@ -1203,7 +1151,7 @@ b) Nhận thức, thái độ của chủ thể
 c) Chủ thể vi phạm pháp luật
 d) Bao gồm các đáp án
 186. Các yếu tố thuộc mặt chủ quan của vi phạm pháp luật bao gồm?
-a) Lỗi, động cơ, mục đích 
+a) Lỗi, động cơ, mục đích
 b) Lỗi, động cơ, kết quả
 c) Lỗi, động cơ, mục tiêu
 d) Các đáp án đều sai
@@ -1221,27 +1169,25 @@ phạm pháp luật
 b) Mục đích của hành vi vi phạm pháp luật là yếu tố bắt buộc trong mọi cấu thành vi phạm
 pháp luật
 c) Mục đích là cái mốc đạt đến của chủ thể thực hiện hành vi vi phạm pháp luật
-d) Lỗi là thái độ tâm lý của chủ thể đối với hành vi trái pháp luật mà mình đã thực hiện 
+d) Lỗi là thái độ tâm lý của chủ thể đối với hành vi trái pháp luật mà mình đã thực hiện
 189. Chọn đáp án phù hợp: Chủ thể vi phạm pháp luật là cá nhân hoặc tổ chức có...... đã
 thực hiện hành vi vi phạm pháp luật?
 a) Khả năng
 b) Năng lực pháp luật
 c) Năng lực trách nhiệm pháp lý
 d) Năng lực hành vi
-190. Chọn đáp án phù hợp: Khách thể của vi phạm pháp luật là  những...... được pháp
+190. Chọn đáp án phù hợp: Khách thể của vi phạm pháp luật là những...... được pháp
 luật xác lập, bảo vệ nhưng đã bị xâm hại bởi hành vi vi phạm pháp luật?
 a) Quan hệ pháp luật
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 26
 
-## Trang 27
-
 b) Quan hệ tài sản
 c) Quan hệ xã hội
-d) Đối tượng 
-191. Xác định đáp án sai trong các khẳng định sau? 
-a) Khách thể của vi phạm pháp luật là  những quan hệ xã hội được pháp luật xác lập, bảo vệ
+d) Đối tượng
+191. Xác định đáp án sai trong các khẳng định sau?
+a) Khách thể của vi phạm pháp luật là những quan hệ xã hội được pháp luật xác lập, bảo vệ
 nhưng đã bị xâm hại bởi hành vi vi phạm pháp luật
 b) Cá nhân không có năng lực trách nhiệm pháp lý thì không trở thành chủ thể của vi phạm
 pháp luật
@@ -1250,32 +1196,32 @@ trách nhiệm pháp lý của chủ thể đã vi phạm pháp luật
 d) Khách thể của vi phạm pháp luật là yếu tố bắt buộc trong mọi cấu thành vi phạm pháp luật
 192. Nguyên nhân của vi phạm pháp luật?
 a)
-Mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất 
+Mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất
 b)
 Tàn dư, tập tục đã lỗi thời của xã hội cũ còn rơi rớt lại
 c)
-Trình độ dân trí và ý thức pháp luật thấp của nhiều tầng lớp dân cư                      
+Trình độ dân trí và ý thức pháp luật thấp của nhiều tầng lớp dân cư
 d)
-Tất cả các phương án đều đúng  
+Tất cả các phương án đều đúng
 193. Khẳng định nào sau đây là đúng?
 a) Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, phải do chính họ
 gánh chịu một cách trực tiếp, chứ không thể chuyển hay ủy thác cho người khác
 b) Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay
-ủy thác cho người khác thực hiện 
+ủy thác cho người khác thực hiện
 c) Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay
-ủy thác cho người khác thực hiện khi được Tòa án cho phép               
+ủy thác cho người khác thực hiện khi được Tòa án cho phép
 d) Tất cả các phương án đều sai
 194. Khẳng định nào sau đây là đúng?
 a)
-Chỉ có vi phạm pháp luật mới phải chịu trách nhiệm pháp lý 
+Chỉ có vi phạm pháp luật mới phải chịu trách nhiệm pháp lý
 b) Các vi phạm pháp luật, vi phạm đạo đức, vi phạm quy tắc tôn giáo, vi phạm tập quán... đều
-phải chịu trách nhiệm pháp lý                  
+phải chịu trách nhiệm pháp lý
 c)
-Cả a và b đều đúng                   
+Cả a và b đều đúng
 d)
-Cả a và b đều sai 
-195. Khẳng định nào sau đây là đúng? 
-a) Trách nhiệm hình sự chỉ áp dụng đối với cá nhân thực hiện hành vi phạm tội 
+Cả a và b đều sai
+195. Khẳng định nào sau đây là đúng?
+a) Trách nhiệm hình sự chỉ áp dụng đối với cá nhân thực hiện hành vi phạm tội
 b) Trách nhiệm hình sự chỉ áp dụng đối với tổ chức thực hiện hành vi phạm tội
 c) Trách nhiệm hình sự vừa áp dụng đối với cá nhân, vừa áp dụng đối với tổ chức có hành vi
 phạm tội
@@ -1289,8 +1235,6 @@ d) Quy phạm pháp luật
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 27
-
-## Trang 28
 
 197. Vi phạm pháp luật hình sự còn được gọi là?
 a) Tội trạng
@@ -1310,45 +1254,43 @@ b) Quan hệ pháp luật - tác động
 c) Quan hệ tài sản và quan hệ nhân thân - dân sự
 d) Quan hệ tài sản và quan hệ thân nhân - dân sự
 200. Yếu tố không thuộc mặt chủ quan của vi phạm pháp luật?
-a) Đối tượng của hành vi vi phạm pháp luật 
+a) Đối tượng của hành vi vi phạm pháp luật
 b) Lỗi
 c) Động cơ
 d) Mục đích
-201. Chọn đáp án đúng: .....là loại trách nhiệm pháp lí nghiêm khắc nhất, do..... áp dụng
+201. Chọn đáp án đúng:.....là loại trách nhiệm pháp lí nghiêm khắc nhất, do..... áp dụng
 cho chủ thể đã thực hiện hành vi phạm tội?
-a) Trách nhiệm pháp lý hình sự - Tòa án  
-b) Trách nhiệm pháp lý hình sự - Viện Kiểm sát 
-c) Trách nhiệm pháp lý hình sự - Công an 
-d) Trách nhiệm pháp lý hình sự - Cơ quan Nhà nước có thẩm quyền 
-202. Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do..... áp dụng đối với cá nhân,
-tổ chức đã vi phạm pháp luật dân sự? 
-a) Trách nhiệm pháp lý dân sự - Tòa án  
-b) Trách nhiệm pháp lý hình sự - Viện Kiểm sát 
-c) Trách nhiệm pháp lý dân sự - Công an 
-d) Trách nhiệm pháp lý dân sự - Cơ quan Nhà nước có thẩm quyền 
-203. Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do..... áp dụng đối với cá nhân,
-tổ chức đã vi phạm pháp luật hành chính?  
-a) Trách nhiệm pháp lí hành chính - Tòa án  
-b) Trách nhiệm pháp lí hành chính - Viện Kiểm sát  
-c) Trách nhiệm pháp lý dân sự - Công an  
-d) Trách nhiệm pháp lí hành chính - Cơ quan quản lí Nhà nước có thẩm quyền 
-204. Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do..... áp dụng đối với học sinh,
-sinh viên, cán bộ của nhà trường đã vi phạm nội quy, quy chế của nhà trường?  
+a) Trách nhiệm pháp lý hình sự - Tòa án
+b) Trách nhiệm pháp lý hình sự - Viện Kiểm sát
+c) Trách nhiệm pháp lý hình sự - Công an
+d) Trách nhiệm pháp lý hình sự - Cơ quan Nhà nước có thẩm quyền
+202. Chọn đáp án đúng cho chỗ trống trong câu sau:..... do..... áp dụng đối với cá nhân,
+tổ chức đã vi phạm pháp luật dân sự?
+a) Trách nhiệm pháp lý dân sự - Tòa án
+b) Trách nhiệm pháp lý hình sự - Viện Kiểm sát
+c) Trách nhiệm pháp lý dân sự - Công an
+d) Trách nhiệm pháp lý dân sự - Cơ quan Nhà nước có thẩm quyền
+203. Chọn đáp án đúng cho chỗ trống trong câu sau:..... do..... áp dụng đối với cá nhân,
+tổ chức đã vi phạm pháp luật hành chính?
+a) Trách nhiệm pháp lí hành chính - Tòa án
+b) Trách nhiệm pháp lí hành chính - Viện Kiểm sát
+c) Trách nhiệm pháp lý dân sự - Công an
+d) Trách nhiệm pháp lí hành chính - Cơ quan quản lí Nhà nước có thẩm quyền
+204. Chọn đáp án đúng cho chỗ trống trong câu sau:..... do..... áp dụng đối với học sinh,
+sinh viên, cán bộ của nhà trường đã vi phạm nội quy, quy chế của nhà trường?
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 28
 
-## Trang 29
-
-Trách nhiệm kỷ luật - Bộ trưởng   
-Trách nhiệm kỷ luật - Hiệu trưởng   
-Trách nhiệm kỷ luật - Trưởng phòng 
-Trách nhiệm kỷ luật - Giám đốc xí nghiệp  
-205. Hành vi vi phạm pháp luật? 
-Không bao giờ vi phạm đạo đức   
-Có thể đồng thời là vi phạm đạo đức 
-Cả a và b đều đúng                        
-Cả a và b đều sai 
+Trách nhiệm kỷ luật - Bộ trưởng
+Trách nhiệm kỷ luật - Hiệu trưởng
+Trách nhiệm kỷ luật - Trưởng phòng
+Trách nhiệm kỷ luật - Giám đốc xí nghiệp
+205. Hành vi vi phạm pháp luật?
+Không bao giờ vi phạm đạo đức
+Có thể đồng thời là vi phạm đạo đức
+Cả a và b đều đúng
+Cả a và b đều sai
 206. Chủ thể phải chịu trách nhiệm pháp lý về hành vi vi phạm pháp luật của mình khi?
 a) Chủ thể đó đủ 18 tuổi và không mắc bệnh tâm thần
 b) Chủ thể đó đủ 16 tuổi và có trí óc bình thường
@@ -1373,9 +1315,9 @@ d) Hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội
 a) Nhận thức rất rõ về hành vi mình thực hiện là trái pháp luật và có thể gây ra hậu quả
 nghiêm trọng cho xã hội
 b) Có khả năng nhận thức về hành vi mình thực hiện là trái pháp luật và có thể gây ra hậu quả
-nguy hiểm cho xã hội 
+nguy hiểm cho xã hội
 c) Do vô ý nên không có khả năng nhận thức về hành vi mình đã thực hiện là trái pháp luật và
-có thể gây ra hậu quả nguy hiểm cho xã hội 
+có thể gây ra hậu quả nguy hiểm cho xã hội
 d) Cố ý thực hiện hành vi trái pháp luật
 210. Hành vi nào sau đây là vi phạm pháp luật hành chính?
 a) Vượt đèn đỏ gây chết người
@@ -1386,13 +1328,11 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 29
 
-## Trang 30
-
 211. Hành vi nào sau đây là vi phạm pháp luật hình sự?
 a) Điều khiển xe máy chạy lấn tuyến
 b) Bán hàng lấn chiếm lòng, lề đường
 c) Chứa chấp hoạt động mại dâm
-d) Điều khiển xe gắn máy không có bằng lái xe 
+d) Điều khiển xe gắn máy không có bằng lái xe
 212. Hành vi nào sau đây là vi phạm pháp luật dân sự?
 a) Kinh doanh sai ngành nghề đã đăng ký
 b) Buôn bán phụ nữ
@@ -1409,13 +1349,13 @@ b) Việc truy cứu trách nhiệm pháp lý phải được tiến hành trên
 c) Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với cá nhân vi phạm pháp luật
 d) Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với tổ chức vi phạm pháp luật
 215. Đối với các trường hợp áp dụng thời hiệu truy cứu trách nhiệm pháp lý, thời hiệu đó
-được tính từ thời điểm nào sau đây? 
+được tính từ thời điểm nào sau đây?
 Thời điểm cơ quan Nhà nước có thẩm quyền phát hiện hành vi vi phạm
 Thời điểm chủ thể người phạm tội ra đầu thú
 Thời điểm vi phạm pháp luật được thực hiện
 Các đáp án đều sai
 Chương VI: Pháp chế XHCN và Nhà nước pháp quyền
-216. Tìm đáp án sai trong các nhận định sau? 
+216. Tìm đáp án sai trong các nhận định sau?
 a) Pháp luật và pháp chế có mối quan hệ mật thiết với nhau
 b) Trong mối quan hệ giữa pháp luật với pháp chế thì pháp luật là yếu tố tìền đề
 c) Pháp chế đồng nghĩa với cưỡng chế
@@ -1432,8 +1372,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 30
 
-## Trang 31
-
 Chương VII: Các ngành luật trong hệ thống pháp luật Việt Nam
 218. Luật Hiến pháp là một ngành luật chủ đạo trong hệ thống pháp luật Việt Nam vì?
 a) Do Quốc hội - cơ quan quyền lực Nhà nước cao nhất ban hành
@@ -1442,10 +1380,10 @@ c) Có giá trị pháp lý cao nhất
 d) Cả a, b, c đều đúng
 219. Độ tuổi được ứng cử vào Quốc hội và Hội đồng nhân dân các cấp theo quy định của
 pháp luật ở nước ta là?
-a) Đủ 18 tuổi trở lên 
-b) Đủ 19 tuổi trở lên 
-c) Đủ 20 tuổi trở lên 
-d) Đủ 21 tuổi trở lên 
+a) Đủ 18 tuổi trở lên
+b) Đủ 19 tuổi trở lên
+c) Đủ 20 tuổi trở lên
+d) Đủ 21 tuổi trở lên
 220. Hiến pháp có những đặc trưng, khác với các văn bản pháp luật khác ở chỗ?
 a) Hiến pháp chỉ quy định những vấn đề cơ bản nhất, quan trọng nhất của một Nhà nước, một
 xã hội làm cơ sở nền tảng cho hệ thống pháp luật
@@ -1460,28 +1398,26 @@ a) Tất cả công dân Việt Nam
 b) Công dân Việt Nam 18 từ tuổi trở lên
 c) Công dân Việt Nam 16 từ tuổi trở lên
 d) Công dân Việt Nam 21 từ tuổi trở lên
-222. Văn bản pháp luật nào quy định về quyền và nghĩa vụ cơ bản của công dân? 
+222. Văn bản pháp luật nào quy định về quyền và nghĩa vụ cơ bản của công dân?
 a) Luật Hành chính
-b) Luật Dân sự 
-c) Luật Lao động  
-d) Luật Hiến pháp 
+b) Luật Dân sự
+c) Luật Lao động
+d) Luật Hiến pháp
 223. Những quyền và nghĩa vụ của công dân được quy định trong?
-a) Rất nhiều văn bản pháp luật khác nhau 
-b) Luật Dân sự 
-c) Luật Lao động  
-d) Hiến pháp 
+a) Rất nhiều văn bản pháp luật khác nhau
+b) Luật Dân sự
+c) Luật Lao động
+d) Hiến pháp
 224. Hiến pháp Nhà nước ta quy định: Công dân đủ 21 tuổi trở lên có quyền ứng cử vào
-cơ quan nào sau đây? 
-a) Chính phủ 
+cơ quan nào sau đây?
+a) Chính phủ
 b) Quốc hội và Hội đồng nhân dân các cấp
-c) Ủy ban nhân dân các cấp 
+c) Ủy ban nhân dân các cấp
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 31
 
-## Trang 32
-
-d)  Ủy ban nhân dân cấp tỉnh và tương đương 
+d) Ủy ban nhân dân cấp tỉnh và tương đương
 225. Lịch sử lập hiến Việt Nam đã có những bản Hiến pháp nào?
 a) Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992 – Hiến pháp 2013
 b) Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992
@@ -1490,7 +1426,7 @@ d) Hiến pháp 1946 - Hiến pháp 1980 - Hiến pháp 1992
 226. Hiến pháp đang có hiệu lực thi hành ở Việt Nam hiện nay được ban hành năm nào?
 a) Năm 1980
 b) Năm 1959
-c) Năm 1992 
+c) Năm 1992
 d) Năm 2013
 227. Các quan hệ xã hội cơ bản được Luật Hiến pháp điều chỉnh là?
 a) Chế độ chính trị
@@ -1498,10 +1434,10 @@ b) Chế độ kinh tế, văn hóa, xã hội, giáo dục, khoa học, công n
 c) Quyền và nghĩa vụ cơ bản của công dân, tổ chức và hoạt động của bộ máy Nhà nước
 d) Cả a, b, c đều đúng
 228. Hiến pháp 1992 đã được thay thế bằng hiến pháp năm nào?
-a)  Năm 1996
-b)  Năm 1998
-c)  Năm 2001
-d)  Năm 2013
+a) Năm 1996
+b) Năm 1998
+c) Năm 2001
+d) Năm 2013
 229. Hiến pháp được thông qua khi ít nhất có?
 a) Một phần hai tổng số đại biểu Quốc hội biểu quyết tán thành
 b) Hai phần ba tổng số đại biểu Quốc hội biểu quyết tán thành
@@ -1522,12 +1458,10 @@ d) Cả a, b, c đều sai
 a) Quốc hội, Chính phủ
 b) Quốc hội, Ủy ban nhân dân các cấp
 c) Chính phủ, Ủy ban nhân dân các cấp
-d) Quốc hội, Hội đồng nhân dân các cấp 
+d) Quốc hội, Hội đồng nhân dân các cấp
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 32
-
-## Trang 33
 
 233. Vị trí của Chủ tịch nước Cộng hòa XHCN Việt Nam?
 a) Là nguyên thủ quốc gia, có quyền quyết định những vấn đề quan trọng nhất của đất nước
@@ -1548,7 +1482,7 @@ c) Thực hành quyền công tố theo quy định của pháp luật
 d) Gồm b và c
 236. Tìm đáp án sai trong nhận định sau: Quan hệ xã hội mà Luật Hành chính điều
 chỉnh có đặc trưng?
-a) Quyền lực phục tùng 
+a) Quyền lực phục tùng
 b) Các bên tham gia quan hệ pháp luật hành chính có địa vị pháp lý ngang nhau
 c) Không có sự bình đẳng về mặt ý chí giữa các bên tham gia quan hệ
 d) Một bên có quyền nhân danh Nhà nước đơn phương đưa ra quyết định quản lý và phía bên
@@ -1557,7 +1491,7 @@ kia có nghĩa vụ chấp hành các quyết định đơn phương đó
 a) Phương pháp bình đẳng, thỏa thuận
 b) Phương pháp độc lập, tự định đoạt
 c) Phương pháp mệnh lệnh đơn phương
-d) Phương pháp quyền uy và phương pháp thông qua hoạt động của tổ chức công đoàn 
+d) Phương pháp quyền uy và phương pháp thông qua hoạt động của tổ chức công đoàn
 238. Tìm đáp án sai trong nhận định sau: Các cơ quan Hành chính Nhà nước ở Trung
 ương bao gồm?
 a) Chính phủ
@@ -1574,8 +1508,6 @@ a) Thuyết phục
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 33
-
-## Trang 34
 
 b) Cưỡng chế
 c) Thuyết phục và cưỡng chế
@@ -1623,8 +1555,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 34
 
-## Trang 35
-
 a) C sẽ phải chịu trách nhiệm hành chính do lỗi cố ý nếu tuổi C từ đủ 14 đến dưới 16. Nếu C
 từ đủ 16 tuổi trở lên, có thể phải chịu trách nhiệm hành chính trong mọi trường hợp vi phạm
 b) C không phải chịu trách nhiệm hành chính
@@ -1632,7 +1562,7 @@ c) C phải chịu trách nhiệm hành chính trong mọi trường hợp vi ph
 d) C chỉ phải chịu trách nhiệm hành chính khi C đủ 16 tuổi trở lên
 248. Tìm đáp án đúng trong nhận định sau: T 17 tuổi thực hiện hành vi vi phạm hành
 chính và bị xử phạt tiền?
-a) Mức tiền phạt đối với T giống như mức phạt đối với người thành niên 
+a) Mức tiền phạt đối với T giống như mức phạt đối với người thành niên
 b) Mức tiền phạt đối với T không được quá 1/2 mức phạt đối với người thành niên. Trường
 hợp T không có tiền nộp phạt thì cha mẹ hoặc người giám hộ T phải nộp phạt thay
 c) Trong mọi trường hợp, cha mẹ hoặc người giám hộ T phải nộp thay
@@ -1658,9 +1588,9 @@ b) Các quan hệ liên quan đến lao động
 c) Cả a và b đều đúng
 d) Cả a và b đều sai
 253. Tiền lương là một chế định của ngành luật?
-a) Dân sự 
-b) Hành chính 
-c) Bảo hiểm xã hội 
+a) Dân sự
+b) Hành chính
+c) Bảo hiểm xã hội
 d) Lao động
 254. Hợp đồng lao động phải có nội dung chủ yếu nào sau đây?
 a) Công việc phải làm, thời giờ làm việc, nghỉ ngơi
@@ -1670,8 +1600,6 @@ d) Cả a, b, c
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 35
-
-## Trang 36
 
 255. Có mấy loại hợp đồng lao động?
 a) Hai loại
@@ -1684,7 +1612,7 @@ b) Hợp đồng không xác định thời hạn
 c) Hợp đồng theo mùa vụ
 d) Các hợp đồng đều như nhau
 257. Có mấy hình thức giao kết hợp đồng lao động?
-a) Một 
+a) Một
 b) Hai
 c) Ba
 d) Bốn
@@ -1698,90 +1626,86 @@ a) 21 giờ đến 4 giờ sáng
 b) 22 giờ đến 5 giờ sáng
 c) 22 giờ đến 6 giờ sáng hoặc từ 21 giờ đến 5 giờ sáng tùy theo vùng khí hậu
 d) Tùy sự thỏa thuận giữa người lao động và người sử dụng lao động
-260. Bảo hiểm tự nguyện có mấy chế độ? 
-a) Ba 
-b) Bốn  
-c) Hai  
-d) Sáu  
-261. Nguyên tắc giao kết hợp đồng lao động là? 
-a) Tự nguyện 
-b) Thỏa thuận 
-c) Bình đẳng 
-d) Cả a, b, c đều đúng 
-262. Văn bản pháp luật nào quy định về hợp đồng lao động? 
-a) Luật Dân sự 
-b) Luật Lao động 
-c) Luật Doanh nghiệp 
-d) Luật Thương mại 
+260. Bảo hiểm tự nguyện có mấy chế độ?
+a) Ba
+b) Bốn
+c) Hai
+d) Sáu
+261. Nguyên tắc giao kết hợp đồng lao động là?
+a) Tự nguyện
+b) Thỏa thuận
+c) Bình đẳng
+d) Cả a, b, c đều đúng
+262. Văn bản pháp luật nào quy định về hợp đồng lao động?
+a) Luật Dân sự
+b) Luật Lao động
+c) Luật Doanh nghiệp
+d) Luật Thương mại
 263. Luật Lao động quy định: Tiền lương của người lao động trong thời gian thử việc là?
-a) Ít nhất phải bằng 70% mức lương cấp bậc của công việc đó 
+a) Ít nhất phải bằng 70% mức lương cấp bậc của công việc đó
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 36
 
-## Trang 37
-
-b) Ít nhất phải bằng 50% mức lương cấp bậc của công việc đó 
+b) Ít nhất phải bằng 50% mức lương cấp bậc của công việc đó
 c) Ít nhất phải bằng 60% mức lương cấp bậc của công việc đó
 d) Ít nhất phải bằng 40% mức lương cấp bậc của công việc đó
 264. Điền vào chỗ trống trong câu sau: Bộ luật Lao động quy định: “Tiền lương của
 người lao động..... được trả theo năng suất lao động, chất lượng và hiệu quả công việc.
 Mức lương của người lao động..... do Nhà nước quy định.”
-a) Do Nhà nước quy định và - có  thể thấp hoặc cao hơn mức lương tối thiểu
+a) Do Nhà nước quy định và - có thể thấp hoặc cao hơn mức lương tối thiểu
 b) Sẽ - có thể thấp hoặc cao hơn mức lương tối thiểu
 c) Do hai bên thỏa thuận trong hợp đồng lao động và - không được thấp hơn mức lương tối
 thiểu
 d) Phải - phải bằng mức lương tối thiểu
 265. Luật Lao động quy định: Thời gian thử việc là?
-a) Không được quá 90 ngày đối với lao đông chuyên môn kĩ thuật cao 
+a) Không được quá 90 ngày đối với lao đông chuyên môn kĩ thuật cao
 b) Không được quá 60 ngày đối với lao động chuyên môn kĩ thuật cao
-c) Không được quá 60 ngày đối với lao động khác 
-d) Không được quá 40 ngày đối với lao động khác 
+c) Không được quá 60 ngày đối với lao động khác
+d) Không được quá 40 ngày đối với lao động khác
 266. Luật Lao động quy định: Đối với hợp đồng lao động không xác định thời hạn, người
 lao động có quyền đơn phương chấm dứt hợp đồng khi?
-a) Báo cho người sử dụng lao động biết trước ít nhất 45 ngày 
-b) Do ốm đau, đã điều trị 6 tháng nhưng chưa khỏi 
-c) Do tai nạn, đã điều trị 6 tháng nhưng chưa khỏi 
-d) Cả a, b, c đều đúng 
+a) Báo cho người sử dụng lao động biết trước ít nhất 45 ngày
+b) Do ốm đau, đã điều trị 6 tháng nhưng chưa khỏi
+c) Do tai nạn, đã điều trị 6 tháng nhưng chưa khỏi
+d) Cả a, b, c đều đúng
 267. Theo quy định của Luật Lao động thì người lao động được nghỉ bao nhiêu ngày lễ,
 Tết trong năm?
-a) Tám ngày 
-b) Chín ngày  
-c) Mười ngày  
-d) Nhà nước sẽ quy định số ngày nghỉ cho năm đó 
+a) Tám ngày
+b) Chín ngày
+c) Mười ngày
+d) Nhà nước sẽ quy định số ngày nghỉ cho năm đó
 268. Luật Lao động quy định: Tranh chấp lao động là tranh chấp về quyền và lợi ích
 phát sinh trong quan hệ lao động giữa?
-a) Người lao động với tập thể lao động 
-b) Tổ chức Công đoàn với người sử dụng lao động 
-c) Người lao động, tập thể lao động với người sử dụng lao động 
-d) Người lao động, tập thể lao động với tổ chức Công đoàn 
+a) Người lao động với tập thể lao động
+b) Tổ chức Công đoàn với người sử dụng lao động
+c) Người lao động, tập thể lao động với người sử dụng lao động
+d) Người lao động, tập thể lao động với tổ chức Công đoàn
 269. Khi nghiên cứu về quyền của người sử dụng lao động thì khẳng định nào sau đây là
 sai?
-a) Được tuyển chọn người lao động, bố trí công việc theo quy định của pháp luật 
-b) Được khen thưởng, xử lí người lao động vi phạm kỉ luật theo quy định của pháp luật 
-c) Được đơn phương chấm dứt hợp đồng lao động trong mọi trường hợp 
-d) Được cử đại diện để kí kết thỏa ước lao động tập thể 
+a) Được tuyển chọn người lao động, bố trí công việc theo quy định của pháp luật
+b) Được khen thưởng, xử lí người lao động vi phạm kỉ luật theo quy định của pháp luật
+c) Được đơn phương chấm dứt hợp đồng lao động trong mọi trường hợp
+d) Được cử đại diện để kí kết thỏa ước lao động tập thể
 270. Người lao động có nghĩa vụ?
-a) Chấp hành đúng quy định về an toàn lao động 
+a) Chấp hành đúng quy định về an toàn lao động
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 37
 
-## Trang 38
-
-b) Hoàn thành những công việc được giao trong mọi trường hợp 
-c) Tuân theo sự điều động của người sử dụng lao động trong mọi trường hợp 
-d) Cả a, b, c đều đúng 
+b) Hoàn thành những công việc được giao trong mọi trường hợp
+c) Tuân theo sự điều động của người sử dụng lao động trong mọi trường hợp
+d) Cả a, b, c đều đúng
 271. Người sử dụng lao động có nghĩa vụ?
-a) Thực hiện đúng hợp đồng lao động 
-b) Bảo đảm an toàn lao động cho người lao động 
-c) Tôn trọng nhân phẩm của người lao động 
-d) Cả a, b, c đều đúng 
+a) Thực hiện đúng hợp đồng lao động
+b) Bảo đảm an toàn lao động cho người lao động
+c) Tôn trọng nhân phẩm của người lao động
+d) Cả a, b, c đều đúng
 272. Sự thỏa thuận nào làm phát sinh hợp đồng dân sự?
-a) Mọi sự thỏa thuận 
+a) Mọi sự thỏa thuận
 b) Mọi sự thỏa thuận đuợc lập thành văn bản
 c) Mọi sự thỏa thuận nhằm làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ dân sự
-d) Cả a, b, c đều đúng 
+d) Cả a, b, c đều đúng
 273. Chọn đáp án đúng: Chủ thể của pháp luật dân sự là cá nhân, có thể là?
 a) Công dân Việt Nam
 b) Người nước ngoài
@@ -1790,14 +1714,14 @@ d) Cả a, b, c
 274. Hình thức giao dịch dân sự nào có giá trị pháp lý cao nhất?
 a) Hình thức giao dịch bằng hợp đồng miệng
 b) Hình thức giao dịch bằng văn bản
-c) Hình thức giao dịch bằng văn bản có công chứng, chứng thực 
+c) Hình thức giao dịch bằng văn bản có công chứng, chứng thực
 d) Cả a, b, c đều sai
 275. Tìm đáp án sai trong nhận định sau: Người có quyền chiếm hữu hợp pháp đối với tài
 sản là?
-a) Chủ sở hữu đối với tài sản đó 
+a) Chủ sở hữu đối với tài sản đó
 b) Chỉ có thể là chủ sở hữu đối với tài sản đó
 c) Người được ủy quyền hợp pháp
-d) Cả a và c 
+d) Cả a và c
 276. Quyền sử dụng đối với tài sản là một loại quyền năng của?
 a) Quyền chiếm hữu
 b) Quyền định đoạt
@@ -1815,8 +1739,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 38
 
-## Trang 39
-
 b) A là người chiếm hữu bất hợp pháp ngay tình
 c) A là người chiếm hữu bất hợp pháp không ngay tình
 d) Cả a, b, c đều sai
@@ -1825,13 +1747,13 @@ hữu bất hợp pháp thì?
 a) Đều là chiếm hữu hợp pháp
 b) Có thể là chiếm hữu bất hợp pháp ngay tình hoặc chiếm hữu bất hợp pháp không ngay tình
 c) Đều là chiếm hữu bất hợp pháp ngay tình
-d) Đều là chiếm hữu bất hợp pháp không ngay tình 
+d) Đều là chiếm hữu bất hợp pháp không ngay tình
 280. Quyền nào sau đây không phải là quyền nhân thân quy định trong Luật Dân sự năm
-2015? 
-a) Quyền được thông tin 
-b) Quyền xác định lại giới tính 
-c) Quyền được bảo vệ danh dự, nhân phẩm 
-d) Quyền được khai sinh 
+2015?
+a) Quyền được thông tin
+b) Quyền xác định lại giới tính
+c) Quyền được bảo vệ danh dự, nhân phẩm
+d) Quyền được khai sinh
 281. A ủy quyền cho B bán một ngôi nhà?
 a) B có quyền định đoạt đối với ngôi nhà đó
 b) B có quyền chiếm hữu đối với ngôi nhà đó
@@ -1841,7 +1763,7 @@ d) Cả a, b, c đều sai
 a) Mọi hợp đồng dân sự đều phải được lập thành văn bản
 b) Mọi hợp đồng dân sự đều phải được lập thành văn bản có công chứng, chứng thực
 c) Hợp đồng dân sự về mua bán nhà cửa, đất đai bắt buộc phải có công chứng, chứng thực
-d) Cả a, b, c đều đúng 
+d) Cả a, b, c đều đúng
 283. Bộ luật Dân sự hiện hành của Việt Nam được ban hành vào năm nào?
 a) Năm 1995, có hiệu lực từ ngày 01/7/1996
 b) Năm 2015, có hiệu lực từ ngày 01/7/2016
@@ -1853,7 +1775,7 @@ b) Quan hệ nhân thân và quan hệ tài sản
 c) Quan hệ tài sản và quan hệ gia đình
 d) Tất cả các quan hệ xã hội có liên quan đến tài sản
 285. Nội dung của quyền sở hữu bao gồm?
-a) Quyền chiếm hữu 
+a) Quyền chiếm hữu
 b) Quyền sử dụng
 c) Quyền định đoạt
 d) Cả a, b, c đều đúng
@@ -1863,13 +1785,11 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 39
 
-## Trang 40
-
 b) Tiền và giấy tờ trị giá được bằng tiền
 c) Các quyền về tài sản
 d) Cả a, b, c đều đúng
 287. Nguyên tắc giao kết hợp đồng dân sự là?
-a) Tự do giao kết hợp đồng nhưng không trái pháp luật, đạo đức xã hội 
+a) Tự do giao kết hợp đồng nhưng không trái pháp luật, đạo đức xã hội
 b) Tự nguyện, bình đẳng
 c) Không được vi phạm phong tục tập quán tốt đẹp của dân tộc
 d) Cả a và b đều đúng
@@ -1899,7 +1819,7 @@ d) Khi ly hôn thì toàn bộ tài sản của vợ, chồng phải chia đôi
 a) Người không mắc bệnh tâm thần, chưa thành niên
 b) Người không mắc bệnh tâm thần, đủ 16 tuổi trở lên
 c) Người không mắc bệnh tâm thần, đủ 18 tuổi trở lên
-d) Người không mắc bệnh tâm thần, đủ 21 tuổi trở lên 
+d) Người không mắc bệnh tâm thần, đủ 21 tuổi trở lên
 293. Tìm đáp án đúng trong các nhân định sau: A 17 tuổi được hưởng thừa kế một ngôi
 nhà của cha mẹ?
 a) A không thể tự mình ký hợp đồng để bán ngôi nhà mà phải được người giám hộ thay mặt
@@ -1910,8 +1830,6 @@ d) A không được bán ngôi nhà khi chưa đủ 18 tuổi
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 40
-
-## Trang 41
 
 294. Trình tự, thủ tục giải quyết một vụ án dân sự nói chung là?
 a) Thụ lý vụ án - hòa giải - xét xử - thi hành án dân sự
@@ -1924,7 +1842,7 @@ b) Sự chuyển quyền sở hữu đối với tài sản của người chế
 nguyện cá nhân bằng di chúc hoặc căn cứ vào quy định của pháp luật
 c) Sự chuyển quyền sở hữu đối với tài sản của người chết cho con cháu và được lập thành văn
 bản theo quy định của pháp luật
-d) Cả a, b, c đều không đúng 
+d) Cả a, b, c đều không đúng
 296. Người để lại di sản thừa kế là?
 a) Tổ chức hoặc cá nhân đã chết có tài sản để lại
 b) Cá nhân có tài sản muốn để lại cho con cháu và đã lập thành di chúc
@@ -1959,14 +1877,12 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 41
 
-## Trang 42
-
 b) Cha mẹ đẻ, con đẻ
-c) Cha mẹ nuôi, con nuôi 
+c) Cha mẹ nuôi, con nuôi
 d) Cả a, b, c
 301. A kết hôn với B, có 2 con chung là C và D (C đã kết hôn, D 15 tuổi). Tài sản của vợ
 chồng A là 400 triệu. A chết để lại di chúc cho bà E 200 triệu đồng. Hỏi trong tình huống
-trên những người nào được hưởng di sản thừa kế của A? 
+trên những người nào được hưởng di sản thừa kế của A?
 a) Chỉ bà E được hưởng
 b) Chỉ hai con của A là C và D được hưởng
 c) E, B, C, D được hưởng
@@ -1976,7 +1892,7 @@ a) Chỉ có Luật Dân sự mới bảo vệ quyền sở hữu tài sản
 b) Chỉ có Luật Hình sự và Luật Dân sự bảo vệ
 c) Quyền sở hữu tài sản được bảo vệ bởi nhiều luật như Luật Dân sự, Luật Hình sự, Luật
 Hành chính...
-d) Tất cả các Luật đều bảo vệ 
+d) Tất cả các Luật đều bảo vệ
 303. Kết hôn trái pháp luật là?
 a) Nam nữ về chung sống với nhau như vợ, chồng nhưng không có đăng ký kết hôn
 b) Nam nữ đăng ký kết hôn không có sự đồng ý của cha mẹ
@@ -1985,14 +1901,14 @@ pháp luật quy định
 d) Nam nữ xác lập quan hệ vợ chồng có đăng ký kết hôn nhưng không tổ chức lễ cưới
 304. Theo quy định của Luật Hôn nhân và gia đình Việt Nam, gia đình là những người?
 a) Cùng chung sống với nhau dưới một mái nhà
-b) Có cùng huyết thống và cùng chung  sống trong một nhà
+b) Có cùng huyết thống và cùng chung sống trong một nhà
 c) Gắn bó với nhau do quan hệ hôn nhân, quan hệ huyết thống, quan hệ nuôi dưỡng, có quyền
 và nghĩa vụ pháp lý theo quy định của pháp luật
-d) Cả a, b, c đều đúng 
+d) Cả a, b, c đều đúng
 305. Tìm đáp án đúng trong tình huống sau: A và B yêu nhau thắm thiết cùng hẹn ước
 tiến tới hôn nhân nhưng khi A và B đi đăng ký kết hôn thì UBND xã nơi thường trú của A
 và B không cho phép A và B kết hôn vì?
-a) Phát hiện B có cùng họ Nguyễn với A 
+a) Phát hiện B có cùng họ Nguyễn với A
 b) Phát hiện B đang mắc căn bệnh hiểm nghèo
 c) Phát hiện B đã có con riêng
 d) Cả a, b, c đều sai
@@ -2006,8 +1922,6 @@ a) Chỉ khi vợ, chồng ly hôn
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 42
-
-## Trang 43
 
 b) Khi vợ, chồng không còn yêu thương nhau và thỏa thuận chia tài sản, sống riêng
 c) Khi vợ chồng hủy giấy đăng ký kết hôn
@@ -2026,7 +1940,7 @@ b) Khi vợ chồng ly hôn và cả khi hôn nhân còn tồn tại
 c) Khi Tòa án cho phép chia
 d) Chỉ khi vợ chồng thỏa thuận chia
 310. A và B là vợ chồng. Vì bị bệnh hiểm nghèo A đã chết. Một năm sau B kết hôn với
-người khác. B có được hưởng di sản thừa kế do A để lại không ?
+người khác. B có được hưởng di sản thừa kế do A để lại không?
 a) B không được hưởng vì đã kết hôn với người khác
 b) B chỉ được hưởng nếu A có di chúc cho B
 c) B được hưởng vì tại thời điểm mở thừa kế A và B vẫn tồn tại hôn nhân hợp pháp
@@ -2055,8 +1969,6 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 43
 
-## Trang 44
-
 314. Tìm đáp án sai trong nhận định sau: Yếu tố loại trừ trách nhiệm hình sự của người
 gây thiệt hại là?
 a) Sự kiện bất ngờ
@@ -2084,7 +1996,7 @@ a) Tội phạm có tính nguy hiểm đáng kể
 b) Tội phạm được quy định trong Luật Hình sự
 c) Tội phạm phải chịu hình phạt
 d) Cả a, b, c đều đúng
-319. Độ tuổi bắt đầu chịu trách nhiệm hình sự? 
+319. Độ tuổi bắt đầu chịu trách nhiệm hình sự?
 a) 14 tuổi
 b) 16 tuổi
 c) 18 tuổi
@@ -2103,14 +2015,12 @@ Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 44
 
-## Trang 45
-
 d) Cha mẹ hoặc người giám hộ của A phải chịu trách nhiệm thay A
 322. B 16 tuồi 1 tháng, B chỉ phải chịu trách nhiệm hình sự khi?
 a) B thực hiện tội phạm
 b) B phạm tội nghiêm trọng do cố ý
 c) B phạm tội rất nghiêm trọng và tội đặc biệt nghiêm trọng
-d) Cả b và c đều đúng 
+d) Cả b và c đều đúng
 323. A 17 tuổi, có hành vi gây thương tích cho B 15%. A sẽ phải chịu trách nhiệm hình sự
 trong trường hợp nào?
 a) Trong mọi trường hợp
@@ -2124,7 +2034,7 @@ b) A không phải chịu trách nhiệm hình sự vì A không có lỗi trong
 c) A chỉ phải chịu trách nhiệm hình sự khi gia đình nạn nhân khiếu kiện
 d) Cả a, b, c đều chưa đúng
 325. Chủ thể của tội phạm là?
-a) Tổ chức hoặc cá nhân từ 18 tuổi trở lên thực hiện hành vi phạm tội 
+a) Tổ chức hoặc cá nhân từ 18 tuổi trở lên thực hiện hành vi phạm tội
 b) Người thực hiện hành vi phạm tội, đạt độ tuổi luật định và có năng lực trách nhiệm hình sự
 c) Người thực hiện tội phạm và gây ra hậu quả
 d) Người đủ 16 tuổi trở lên và cố ý thực hiện tội phạm
@@ -2146,14 +2056,12 @@ d) Giáo dục phòng ngừa chung
 329. Một người bị coi là có tội khi?
 a) Bị cơ quan công an bắt theo lệnh bắt của Viện Kiểm sát
 b) Bị cơ quan công an khởi tố, điều tra về hành vi vi phạm pháp luật
-c) Bị Tòa án đưa ra xét xử 
+c) Bị Tòa án đưa ra xét xử
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381
 loaphuongIUH 45
 
-## Trang 46
-
-d) Có bản án kết tội có hiệu lực pháp luật của Toà án 
+d) Có bản án kết tội có hiệu lực pháp luật của Toà án
 330. Cơ quan tiến hành tố tụng hình sự là?
 a) Cơ quan điều tra - Tòa án - Cơ quan thi hành án
 b) Viện Kiểm sát - Tòa án - Cơ quan thi hành án
@@ -2177,10 +2085,10 @@ b) Công ty cổ phần; công ty hợp danh
 c) Doanh nghiệp tư nhân
 d) Cả a, b, c
 334. Doanh nghiệp tư nhân là?
-a) Doanh nghiệp do nhiều cá nhân làm chủ 
-b) Doanh nghiệp do một cá nhân làm chủ và tự chịu trách nhiệm 
+a) Doanh nghiệp do nhiều cá nhân làm chủ
+b) Doanh nghiệp do một cá nhân làm chủ và tự chịu trách nhiệm
 c) Mọi quyền lợi và nghĩa vụ của doanh nghiệp do mọi người tham gia vào doanh nghiệp
-quyết định 
+quyết định
 d) Doanh nghiệp do một hoặc hai cá nhân làm chủ
 Downloaded by EBOOKBKMT VMTC (nguyenphihung1009@gmail.com)
 lOMoARcPSD|2935381

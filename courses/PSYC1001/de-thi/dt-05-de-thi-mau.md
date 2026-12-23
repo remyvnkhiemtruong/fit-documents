@@ -38,11 +38,11 @@ Câu b và c đều đúng
 
 Tại phần thuyết trình theo chủ đề “Ngừng chiến tranh và bạo lực” tại Miss Grand International 2021, tân Hoa hậu Thùy Tiên bất ngờ đưa 3 ngón tay khép kín kèm biểu cảm lạnh lùng. Bên cạnh nhiều lời tán dương, hành động này được một số người cho rằng không phù hợp vì có dính dáng đến yếu tố chính trị tại xứ sở Chùa vàng. Đặc điểm nào của phản ánh tâm lý được đề cập rõ nhất trong tình huống trên?
 
-Tính trung thực  Tính tích cực
+Tính trung thực Tính tích cực
 
 Tất cả đếu đúng
 
-Đâu là tình huống có sự vận dụng tính chủ thể trong phản ánh tâm lý?  Giáo viên chủ nhiệm phát cho học sinh phiếu thông tin có ghi rõ đặc điểm cá nhân, nguyện vọng của học sinh để hiểu hơn về học sinh
+Đâu là tình huống có sự vận dụng tính chủ thể trong phản ánh tâm lý? Giáo viên chủ nhiệm phát cho học sinh phiếu thông tin có ghi rõ đặc điểm cá nhân, nguyện vọng của học sinh để hiểu hơn về học sinh
 
 Giáo viên cho phép học sinh lựa chọn một trong 3 gói đề để làm kiểm tra Giáo viên tôn trọng ý kiến riêng của từng học sinh
 
@@ -66,7 +66,7 @@ Hoạt động là phương thức tồn tại của con người. Thông qua ho
 
 Khi thực hiện nhiệm vụ thuyết trình trong học phần Tâm lý học đại cương, sinh viên phải nghiên cứu tài liệu, phân chia nội dung, soạn bài thuyết trình. Sau khi thuyết trình, giáo viên có thể đánh giá được năng lực làm việc của nhóm. Quá trình nào của hoạt động được thể hiện rõ trong tình huống trên?
 
-Hoạt động mang tính đối tượng  Hoạt động có tính mục đích
+Hoạt động mang tính đối tượng Hoạt động có tính mục đích
 
 Quá trình chủ thể hóa (nhập tâm)
 
@@ -126,7 +126,7 @@ So sánh bản thân với mọi người để điều chỉnh theo góp ý c�
 
 đó
 
-hành vi, thái độ cũng như toàn bộ sự phát triển nhân cách  Tất cả các đáp án trên đều đúng
+hành vi, thái độ cũng như toàn bộ sự phát triển nhân cách Tất cả các đáp án trên đều đúng
 
 Một học sinh vi phạm nội quy, giáo viên thường nhắc nhở cả nhóm,
 
@@ -178,11 +178,11 @@ Biện pháp nào dưới đây là sử dụng quy luật ngưỡng cảm giác
 
 Trong lúc giảng bài, giáo viên nên thường xuyên thay đổi ngữ điệu giọng nói.
 
-Khi giới thiệu đồ dùng trực quan cần kèm theo lời chỉ dẫn để học sinh dễ quan sát hơn.  Khi dạy học cần kết hợp nhiều phương pháp và kỹ thuật dạy học.
+Khi giới thiệu đồ dùng trực quan cần kèm theo lời chỉ dẫn để học sinh dễ quan sát hơn. Khi dạy học cần kết hợp nhiều phương pháp và kỹ thuật dạy học.
 
 Đoạn thẳng A dài 15cm, đoạn thẳng B dài 10cm. Dù cho Phương có xoay tờ giấy theo hướng nào thì đều thấy đoạn A dài hơn B. Hiện tượng trên nói lên quy luật nào của tri giác?
 
-Quy luật về tính lựa chọn  Quy luật về tính có ý nghĩa  Quy luật về tính tổng giác
+Quy luật về tính lựa chọn Quy luật về tính có ý nghĩa Quy luật về tính tổng giác
 
 Frediric Whitehurst - cựu chiến binh Mỹ từng về thăm Việt Nam có chia sẻ nỗi ám ảnh kinh hoàng về “tảng đá biết đi, bụi cây biết nói”. Việc ngụy trang trong chiến tranh nói lên quy luật nào của tri giác?
 
@@ -204,11 +204,11 @@ Giáo viên tuân thủ nguyên tắc công bằng trong ứng xử với học 
 
 tâm thế của các em khi tri giác.
 
-Trong dạy học, giáo viên dùng phấn màu khi trình bày, đóng khung những phần quan trọng.  Trong dạy học, giáo viên cần cung cấp kinh nghiệm, tri thức chính xác, khoa học cho học sinh.
+Trong dạy học, giáo viên dùng phấn màu khi trình bày, đóng khung những phần quan trọng. Trong dạy học, giáo viên cần cung cấp kinh nghiệm, tri thức chính xác, khoa học cho học sinh.
 
 Tư duy khác với tưởng tượng chủ yếu ở chỗ?
 
-Xuất hiện khi gặp tình huống có vấn đề phức tạp  Liên quan tới nhận thức cảm tính
+Xuất hiện khi gặp tình huống có vấn đề phức tạp Liên quan tới nhận thức cảm tính
 
 Tất cả đều đúng
 
@@ -228,13 +228,13 @@ Cụ thể hoá
 
 Điều nào không đúng với tưởng tượng?
 
-Nảy sinh trước tình huống có vấn đề  Luôn phản ánh cái mới
+Nảy sinh trước tình huống có vấn đề Luôn phản ánh cái mới
 
 Kết quả là hình ảnh mang tính khái quát
 
 Hình ảnh cây dù (ô) che mưa nắng được tạo ra bằng cách sáng tạo nào trong tưởng tượng?
 
-Liên hợp  Chắp ghép
+Liên hợp Chắp ghép
 
 Điển hình hóa
 
@@ -284,7 +284,7 @@ Trong giờ học học phần Tâm lý học đại cương, B đã nhớ đư�
 
 Ghi nhớ có ý nghĩa
 
-Ghi nhớ không chủ định  Ghi nhớ có chủ định
+Ghi nhớ không chủ định Ghi nhớ có chủ định
 
 “Trong khi làm bài thi, H không sao nhớ nổi công thức tính diện tích hình thang, vậy mà ra khỏi phòng thi em lại bỗng nhớ ra ”. Hiện tượng trên là thể hiện mức độ quên nào?
 
@@ -306,7 +306,7 @@ Tình cảm và xúc cảm khác nhau ở chỗ:
 
 Tình cảm có trước và ổn định hơn xúc cảm
 
-Tình cảm có trước và dễ thay đổi hơn xúc cảm  Tình cảm có sau và dễ thay đổi hơn xúc cảm
+Tình cảm có trước và dễ thay đổi hơn xúc cảm Tình cảm có sau và dễ thay đổi hơn xúc cảm
 
 Câu tục ngữ “Điếc không sợ súng” phản ánh đặc điểm nào của tình cảm?
 
@@ -334,13 +334,13 @@ tiếc thương. Quy luật nào của tình cảm được thể hiện rõ nh�
 
 trên:
 
-Quy luật di chuyển  Quy luật pha trộn
+Quy luật di chuyển Quy luật pha trộn
 
 Quy luật tương phản
 
 Nhận thấy bạn Tất Minh có đôi chân bị tật nguyền nhưng vẫn khát khao đi học, em Nguyễn Minh Hiếu (Thanh Hóa) đã cõng bạn đến trường đều đặn suốt 8 năm. Câu chuyện cổ tích giữa đời thường về tình bạn trên thể hiện quy luật nào của tình cảm?
 
-Quy luật pha trộn  Quy luật di chuyển
+Quy luật pha trộn Quy luật di chuyển
 
 Quy luật tương phản
 

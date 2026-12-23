@@ -2498,7 +2498,7 @@ Nhấn mạnh các chi tiết, thành phần, thuộc tính của sự vật:
 
 Là cách thức tạo ra hình ảnh mới bằng sự nhấn mạnh một đặc điểm, thành phần nhất định chứa trong sự vật - hiện tượng. Sự nhấn mạnh đặc biệt hoặc đưa lên hàng đầu một phẩm chất nào đó, một mối quan hệ nào đó của một sự vật, hiện tượng này với những sự vật, hiện tượng kia sẽ tạo ra hình ảnh mới độc đáo và lý thú.
 
-Ví dụ: những hình ảnh hay nhân vật như: Chai-en, to khỏe, thích quyền lực; Xê-ko, mách lẻo, mỏ nhọn…trong truyện tranh Đô-rê-mon của Nhật Bản là sản phẩm của cách thức này.
+Ví dụ: những hình ảnh hay nhân vật như: Chai-en, to khỏe, thích quyền lực; Xê-không, mách lẻo, mỏ nhọn…trong truyện tranh Đô-rê-mon của Nhật Bản là sản phẩm của cách thức này.
 
 Ngoài ra, có thể nhận thấy các hình ảnh trong tranh biếm họa đã được sáng tác theo phương pháp nhấn mạnh này. Một biến dạng của phương pháp này là phương pháp cường điệu cũng tạo ra những hình ảnh sáng tạo kỳ thú đến bất ngờ.
 

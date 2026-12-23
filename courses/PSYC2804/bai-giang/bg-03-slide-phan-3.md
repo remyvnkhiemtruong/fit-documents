@@ -184,10 +184,10 @@ flowchart LR
 ### Nội dung chi tiết
 
 #### Khung Đề tài 1 (bên trái)
-- *(Giữ nguyên nội dung Đề tài 1 như slide 37, mũi tên chỉ từ mục "Câu hỏi nghiên cứu" sang "GIÚP LÀM RÕ VẤN ĐỀ !!!")*
+- *(Giữ nguyên nội dung Đề tài 1 như slide 37, mũi tên chỉ từ mục "Câu hỏi nghiên cứu" sang "GIÚP LÀM RÕ VẤN ĐỀ!!!")*
 
 #### Bên phải
-- **GIÚP LÀM RÕ VẤN ĐỀ !!!** (Khoảng 3-4 câu hỏi)
+- **GIÚP LÀM RÕ VẤN ĐỀ!!!** (Khoảng 3-4 câu hỏi)
 - **MỘT CÂU HỎI NGHIÊN CỨU PHẢI:**
   - ✓ Rõ ràng
   - ✓ Có thể thu thập dữ liệu
@@ -357,7 +357,7 @@ flowchart LR
   - **Biến độc lập (Nguyên nhân):** Kỹ năng quản lý thời gian
   - **Biến phụ thuộc (Hậu quả):** Trì hoãn học tập
 - **Giả thuyết 2 có dạng:** `So sánh giữa hai nhóm`
-  - **Nhóm so sánh:** KH-XH vs KH-TN
+  - **Nhóm so sánh:** KH-XH với KH-TN
 
 ---
 
@@ -451,7 +451,7 @@ flowchart LR
 ### Nội dung chi tiết
 *Dưới đây là hướng dẫn chi tiết, dễ hiểu dành cho sinh viên (đặc biệt NCKH SV), dựa trên đề cương đề tài của bạn ("Khảo sát mức độ trì hoãn học tập và kỹ năng quản lý thời gian của sinh viên năm thứ nhất tại Trường ĐH Sư phạm TP.HCM") làm ví dụ minh họa. Tôi sẽ dùng bảng so sánh + ví dụ cụ thể để dễ nhớ và áp dụng.*
 
-#### Bảng so sánh nhanh: Giả thuyết vs Mục tiêu nghiên cứu
+#### Bảng so sánh nhanh: Giả thuyết với Mục tiêu nghiên cứu
 | Tiêu chí | Mục tiêu nghiên cứu (Objectives) | Giả thuyết nghiên cứu (Hypothesis) |
 | :--- | :--- | :--- |
 | **Ý nghĩa** | Là những việc cụ thể bạn cần làm/thực hiện để đạt được mục đích tổng quát của đề tài. | Là câu trả lời dự đoán ban đầu (dự đoán kết quả) cho câu hỏi nghiên cứu, dựa trên lý thuyết và tài liệu cũ. |

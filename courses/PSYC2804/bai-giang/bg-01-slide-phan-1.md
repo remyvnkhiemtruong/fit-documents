@@ -67,7 +67,7 @@
 
 ---
 
-## 6. `image (5).png` (Slide 44) — Trình tự logic của nghiên cứu khoa học (1999 vs. 2022)
+## 6. `image (5).png` (Slide 44) — Trình tự logic của nghiên cứu khoa học (1999 với. 2022)
 - **Chủ đề:** So sánh tiến trình thực hiện nghiên cứu khoa học qua hai phiên bản giáo trình của Vũ Cao Đàm (1999 và 2022).
 - **Đối chiếu 2 phiên bản:**
   | Phiên bản 1999 (7 bước) | Phiên bản 2022 (6 bước) |
@@ -230,7 +230,7 @@
 - **Chủ đề:** Giới thiệu chung về APA (7th ed., 2019) và quy tắc trích dẫn trong văn bản (*In-text Citation*).
 - **Phạm vi ứng dụng:** Khoa học xã hội, giáo dục, tâm lý học; gồm 2 thành phần là trích dẫn trong văn bản và danh mục tham khảo cuối bài.
 - **Quy tắc trích dẫn trong văn bản (hệ thống tác giả – năm):**
-  - **Trích dẫn trực tiếp (*Direct Quote*):** Phải ghi kèm số trang theo mẫu `(Tác giả, năm, tr. X)` hoặc lồng tên tác giả vào câu: `Tác giả (năm) ... (tr. X)`.
+  - **Trích dẫn trực tiếp (*Direct Quote*):** Phải ghi kèm số trang theo mẫu `(Tác giả, năm, tr. X)` hoặc lồng tên tác giả vào câu: `Tác giả (năm)... (tr. X)`.
   - **Trích dẫn gián tiếp (*Paraphrase*):** Chỉ cần tác giả và năm theo mẫu `(Tác giả, năm)` hoặc `Tác giả (năm)`.
 
 ---
@@ -264,7 +264,7 @@
 - **Đặc điểm nổi bật:** Dùng phổ biến trong kỹ thuật, CNTT, điện tử viễn thông; áp dụng hệ thống **số thứ tự** (`[x]`) thay cho tác giả – năm.
 - **Quy tắc trích dẫn trong văn bản:**
   - Dùng số đặt trong ngoặc vuông `[x]` tương ứng với thứ tự xuất hiện đầu tiên trong bài.
-  - **Trích dẫn trực tiếp:** Đặt `[x]` ngay sau dấu ngoặc kép, hoặc đặt ngay sau tên tác giả nếu tên được nhắc trong câu (ví dụ: `Theo nghiên cứu của Nguyễn [2], ...`).
+  - **Trích dẫn trực tiếp:** Đặt `[x]` ngay sau dấu ngoặc kép, hoặc đặt ngay sau tên tác giả nếu tên được nhắc trong câu (ví dụ: `Theo nghiên cứu của Nguyễn [2],...`).
   - **Trích dẫn gián tiếp:** Vẫn gắn số tham chiếu `[x]` tại câu/đoạn diễn giải.
 
 ---

@@ -114,7 +114,7 @@ Câu 5: Nguyên tắc tập quyền trong tổ chức và hoạt động của b
 
 Tạo sự thống nhất, tập trung và nâng cao hiệu quả quản lý.
 
-Câu 6: Nội dung nào sau đây không phù hợp với chế độ đại nghị ?
+Câu 6: Nội dung nào sau đây không phù hợp với chế độ đại nghị?
 
 Người đứng đầu Chính phủ do dân bầu trực tiếp.
 
@@ -246,7 +246,7 @@ nhà nước.
 
 sự thỏa thuận về ý chí của mọi giai cấp trong xã hội nhân dân
 
-9. Khẳng định nào sau đây sai ?
+9. Khẳng định nào sau đây sai?
 
 Nhà nước bảo đảm thực hiện đối với văn bản quy phạm pháp luật.
 
