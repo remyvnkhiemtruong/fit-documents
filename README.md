@@ -36,8 +36,6 @@ Nhấn vào tên ngành bên dưới để xem danh sách đầy đủ học ph�
 | 2 | **Sư phạm Tin học** | `7140210` | 51 | [curricula/su-pham-tin-hoc.md](./curricula/su-pham-tin-hoc.md) |
 | 3 | **Công nghệ Giáo dục** | `7140103` | 63 | [curricula/cong-nghe-giao-duc.md](./curricula/cong-nghe-giao-duc.md) |
 
-> **Tổng cộng:** **148 học phần duy nhất** (đã loại bỏ các học phần Giáo dục thể chất `PHYL*` và Giáo dục đời sống `DOMS*`). Các học phần học chung giữa 2 hoặc 3 ngành (ví dụ: `COMP1800`, `POLI2001`, `PSYC1001`, `COMP1010`,...) dùng chung một thư mục duy nhất trong `courses/`.
-
 ---
 
 ## 2. Cấu trúc thư mục
