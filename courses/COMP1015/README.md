@@ -16,5 +16,5 @@
 - [`bai-giang/`](./bai-giang/) — Slide, bài giảng
 - [`bai-tap/`](./bai-tap/) — Bài tập, thực hành, lab
 - [`de-thi/`](./de-thi/) — Đề thi giữa kỳ, cuối kỳ, tài liệu ôn tập
-  - [Đề thi HK2 2024–2025](./de-thi/dt-01-hk2-2024-2025.md)
+  - [Đề thi HK2 2024–2025](./de-thi/dt-01-hk2-2024-2025.md) | [PDF](./de-thi/dt-01-hk2-2024-2025.pdf)
 - [`tai-lieu-tham-khao/`](./tai-lieu-tham-khao/) — Giáo trình, sách, tài liệu tham khảo

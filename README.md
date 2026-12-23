@@ -122,8 +122,8 @@ Mọi đóng góp từ sinh viên, cựu sinh viên và giảng viên đều đ�
 
 Để kho tài liệu luôn gọn gàng, dễ tìm kiếm và không bị lỗi font trên các hệ điều hành:
 
-- **Định dạng bắt buộc:** **Tất cả tài liệu trong repository phải được viết/chuyển đổi sang Markdown (`.md`)** để dễ đọc trực tiếp trên GitHub, dễ tìm kiếm (full-text search), nhẹ dung lượng và dễ quản lý phiên bản bằng Git.
-- **Quy chuẩn đặt tên file thống nhất:** `<tiền-tố>-<số-thứ-tự>-<mô-tả-ngắn>.md` (không dấu, viết thường, nối bằng `-`, **không lặp lại mã/tên môn học** vì đã nằm trong thư mục `courses/<MÃ_HP>/`):
+- **Định dạng song song (`.md` + `.pdf`):** **Mỗi tài liệu trong repository gồm 1 bản Markdown (`.md`) kèm 1 bản PDF (`.pdf`) cùng tên** để vừa dễ đọc/tìm kiếm trực tiếp trên GitHub, vừa tiện tải về in ấn hoặc đọc offline.
+- **Quy chuẩn đặt tên file thống nhất:** `<tiền-tố>-<số-thứ-tự>-<mô-tả-ngắn>.{md,pdf}` (không dấu, viết thường, nối bằng `-`, **không lặp lại mã/tên môn học** vì đã nằm trong thư mục `courses/<MÃ_HP>/`):
 
 | Thư mục | Tiền tố | Ví dụ chuẩn |
 |---|---|---|
