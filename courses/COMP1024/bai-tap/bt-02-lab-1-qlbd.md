@@ -1,7 +1,5 @@
 # Lab 1: Quản lý bóng đá (QLBD)
 
-> Nguồn gốc: `DBMS_Lab_1_QLBD.pdf` (10 trang)
-
 ## Trang 1
 
 THỰC HÀNH MÔN CÁC HỆ CƠ SỞ DỮ LIỆU – BÀI TẬP SỐ 1 

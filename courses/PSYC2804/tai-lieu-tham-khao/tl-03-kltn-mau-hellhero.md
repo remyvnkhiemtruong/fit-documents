@@ -1,7 +1,5 @@
 # Khóa luận tốt nghiệp mẫu — HellHero (Phát Võ)
 
-> Nguồn gốc: `KLTN_HellHero_PhatVo (1).pdf`
-
 ## Trang 1
 
 TRƯỜNG ĐẠI HỌC SƯ PHẠM TPHCM 

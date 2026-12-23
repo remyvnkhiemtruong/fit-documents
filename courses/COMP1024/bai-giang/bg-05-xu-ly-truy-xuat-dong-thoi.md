@@ -1,7 +1,5 @@
 # Chương 5: Xử lý truy xuất đồng thời
 
-> Nguồn gốc: `Chuong-5-Xu-ly-truy-xuat-dong-thoi.pdf` (65 trang)
-
 ## Trang 1
 
 CÁC HỆ QUẢN TRỊ CSDL

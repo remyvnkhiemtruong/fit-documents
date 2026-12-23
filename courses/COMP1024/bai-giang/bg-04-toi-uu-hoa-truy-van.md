@@ -1,7 +1,5 @@
 # Chương 4: Tối ưu hóa truy vấn
 
-> Nguồn gốc: `Chuong-4-Toi-uu-hoa-truy-van.pdf` (73 trang)
-
 ## Trang 1
 
 Trường Đại học Sư phạm thành phố Hồ Chí Minh

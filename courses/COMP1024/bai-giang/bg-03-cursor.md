@@ -1,7 +1,5 @@
 # Chương 3: Con trỏ (Cursor)
 
-> Nguồn gốc: `Chuong-3-Cursor-2019.pdf` (29 trang)
-
 ## Trang 1
 
 CÁC HỆ QUẢN TRỊ CSDL

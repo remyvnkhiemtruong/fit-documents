@@ -1,7 +1,5 @@
 # Công thức tính tiền lương làm thêm giờ
 
-> Nguồn gốc: `Công thức tính tiền làm thêm giờ.jpg` — Căn cứ **Điều 98 Bộ luật Lao động 2019** (Minh Long Legal)
-
 ## 1. Làm thêm ban ngày
 
 $$\text{Tiền lương làm thêm} = \text{Lương 1 giờ của ngày làm việc bình thường} \times \text{Số giờ làm thêm} \times \text{Hệ số}$$

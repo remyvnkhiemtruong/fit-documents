@@ -1,7 +1,5 @@
 # Đề thi Tâm lý học đại cương
 
-> Nguồn gốc: ĐỀ TÂM LÝ HỌC ĐẠI CƯƠNG.docx
-
 NỘI DUNG BÊN DƯỚI
 
 Câu trắc nghiệm

@@ -1,7 +1,5 @@
 # Trắc nghiệm Pháp luật đại cương (Chính xác nhất)
 
-> Nguồn gốc: `TRẮC NGHIỆM PHÁP LUẬT ĐẠI CƯƠNG ( chính xác nhất ).docx`
-
 Chương 1. Lý luận chung về nhà nước
 
 Khái niệm và đặc trưng của nhà nước

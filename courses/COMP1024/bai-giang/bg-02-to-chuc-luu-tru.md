@@ -1,7 +1,5 @@
 # Chương 2: Tổ chức lưu trữ
 
-> Nguồn gốc: `Chuong-2-To-chuc-luu-tru-2019.pdf` (67 trang)
-
 ## Trang 1
 
 HỆ QUẢN TRỊ CSDL

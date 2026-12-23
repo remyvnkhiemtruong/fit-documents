@@ -1,7 +1,5 @@
 # Nghệ thuật thiết kế PowerPoint (CD02.02)
 
-> Nguồn gốc: `2022.02.CD02.02.Nghe lthuat PP.pdf`
-
 ## Trang 1
 
 KHÓA HỌC

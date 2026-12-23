@@ -1,7 +1,5 @@
 # Chương 0: Ôn tập cài đặt Ràng buộc toàn vẹn (RBTV)
 
-> Nguồn gốc: `Chuong-0-On-tap-Cai-dat-RBTV-2019.pdf` (30 trang)
-
 ## Trang 1
 
 CÁC HỆ QUẢN TRỊ CSDL

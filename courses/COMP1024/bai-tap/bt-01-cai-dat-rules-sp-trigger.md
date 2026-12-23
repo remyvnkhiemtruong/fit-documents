@@ -1,7 +1,5 @@
 # Bài tập 1: Cài đặt Rules, Stored Procedure & Trigger
 
-> Nguồn gốc: `CaiDat Rules_SP_Trigger.pdf` (5 trang)
-
 ## Trang 1
 
 Bài thực hành môn HQTCSDL 

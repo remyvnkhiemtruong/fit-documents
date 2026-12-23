@@ -1,6 +1,5 @@
 # Đề thi Tham khảo — Các hệ Cơ sở dữ liệu
 
-> Nguồn gốc: `DeThi_CHCSDL_KhongRoHK.jpg`
 > - **Thời gian:** 90 phút (Dành cho lớp: SPTin và CNTT — Không được sử dụng tài liệu)
 
 ---

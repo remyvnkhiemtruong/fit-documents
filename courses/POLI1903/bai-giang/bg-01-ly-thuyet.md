@@ -1,7 +1,5 @@
 # Lý thuyết Pháp luật đại cương
 
-> Nguồn gốc: `File lý thuyết PLĐC.pdf` (42 trang)
-
 ## Trang 1
 
 Pháp luật đại cương

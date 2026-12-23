@@ -1,7 +1,5 @@
 # Ma trận đề thi Tâm lý học đại cương
 
-> Nguồn gốc: `Ma Trận_.jpg`
-
 | Nội dung | Nhận biết | Thông hiểu | Vận dụng | Tổng số câu | Điểm |
 |---|---:|---:|---:|---:|---:|
 | **Chương 1** | 0 | 4 | 2 | 6 | 1.2 |

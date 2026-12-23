@@ -1,7 +1,5 @@
 # Đáp án tham khảo Pháp luật đại cương (Studoc)
 
-> Nguồn gốc: `đáp án tham khảo studoc.pdf` (43 trang)
-
 ## Trang 1
 
 Đáp án VLE Pháp luật đại cương

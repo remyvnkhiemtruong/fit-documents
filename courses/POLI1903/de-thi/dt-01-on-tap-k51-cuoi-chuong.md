@@ -1,7 +1,5 @@
 # Ôn tập Pháp luật đại cương K51 (Cuối chương)
 
-> Nguồn gốc: `Pldc k51 9đ cuối chương.docx`
-
 ĐÁP ÁN PLDC VLE K51
 
 Câu 1:

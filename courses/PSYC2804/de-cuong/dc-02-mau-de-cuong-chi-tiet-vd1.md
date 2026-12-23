@@ -1,7 +1,5 @@
 # Mẫu Đề cương chi tiết (Ví dụ 1)
 
-> Nguồn gốc: `Mau.De cuong chi tiet (VD1).pdf`
-
 ## Trang 1
 
 1 

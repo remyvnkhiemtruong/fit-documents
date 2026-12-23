@@ -1,7 +1,5 @@
 # Bài tập ôn tập thực hành
 
-> Nguồn gốc: `Bai tap on tap thuc hanh.pdf` (1 trang)
-
 ## Trang 1
 
 Bài tập ôn tập thực hành 

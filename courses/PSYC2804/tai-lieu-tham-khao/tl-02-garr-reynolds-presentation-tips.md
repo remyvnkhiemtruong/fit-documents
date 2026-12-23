@@ -1,7 +1,5 @@
 # Garr Reynolds — Presentation Tips (LongLe re-edited)
 
-> Nguồn gốc: `Garr Reynolods - Presentation Tips (LongLe re-edited).pdf`
-
 ## Trang 1
 
 Re-edited by Long Le – IWB.Training Programs, 12/2014 

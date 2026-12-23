@@ -1,7 +1,5 @@
 # Lý thuyết Tâm lý học đại cương
 
-> Nguồn gốc: `File lý thuyết TLHĐC.pdf` (34 trang)
-
 ## Trang 1
 
 Tâm lý học đại cương

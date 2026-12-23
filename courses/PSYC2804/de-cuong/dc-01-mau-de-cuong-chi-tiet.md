@@ -1,9 +1,6 @@
 # Mẫu Đề cương chi tiết học phần / nghiên cứu
 
-> Nguồn gốc: `Mau - De cuong chi tiet.docx`
-
 CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
-
 
 ### TABLE 1
 
@@ -30,7 +27,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 | Ghi chú | Ghi chú | Ghi chú | Ghi chú | Ghi chú | Ghi chú |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
-
 
 ### TABLE 2
 
@@ -60,7 +56,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 | Ghi chú | Ghi chú | Ghi chú | Ghi chú |
 |  |  |  |  |
 
-
 ### TABLE 3
 
 | TÀI LIỆU THAM KHẢO | TÀI LIỆU THAM KHẢO | TÀI LIỆU THAM KHẢO | TÀI LIỆU THAM KHẢO |
@@ -72,7 +67,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 |  |  |  |  |
 | Ghi chú | Ghi chú | Ghi chú | Ghi chú |
 |  |  |  |  |
-
 
 ### TABLE 4
 
@@ -90,7 +84,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 
-
 ### TABLE 5
 
 | STT | Nội dung chi tiết |
@@ -99,12 +92,10 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 | 2 |  |
 | … |  |
 
-
 ### TABLE 6
 
 | PHẦN XÉT DUYỆT |  |  |
 | --- | --- | --- |
-
 
 ### TABLE 7
 
@@ -114,7 +105,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 | sinh viên thực hiện 2 | Họ và tên | Mã số sv | Mã số sv |
 |  |  |  |  |
 
-
 ### TABLE 8
 
 | THÔNG TIN NGƯƠI GIỚI THIỆU (NẾU CÓ) | THÔNG TIN NGƯƠI GIỚI THIỆU (NẾU CÓ) |
@@ -123,7 +113,6 @@ CÁC NỘI DUNG CẦN CHUẨN BỊ TRƯỚC
 | Ý kiến |  |  |
 | Ghi chú | Ghi chú | Ghi chú |
 | Phần ghi thông tin giới thiệu của người giới thiệu (chuyên gia, giảng viên, cán bộ quản lí, người hướng dẫn trước đó, …) giúp nâng cao việc chấp thuận đề cương | Phần ghi thông tin giới thiệu của người giới thiệu (chuyên gia, giảng viên, cán bộ quản lí, người hướng dẫn trước đó, …) giúp nâng cao việc chấp thuận đề cương | Phần ghi thông tin giới thiệu của người giới thiệu (chuyên gia, giảng viên, cán bộ quản lí, người hướng dẫn trước đó, …) giúp nâng cao việc chấp thuận đề cương |
-
 
 ### TABLE 9
 

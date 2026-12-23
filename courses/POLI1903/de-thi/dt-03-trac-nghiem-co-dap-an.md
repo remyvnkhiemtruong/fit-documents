@@ -1,7 +1,5 @@
 # Trắc nghiệm môn Pháp luật đại cương có đáp án
 
-> Nguồn gốc: `Trắc nghiệm môn Pháp luật đại cương có đáp án - Copy.pdf` (46 trang)
-
 ## Trang 1
 
 NGÂN HÀNG CÂU HỎI TRẮC NGHIỆM

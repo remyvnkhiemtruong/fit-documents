@@ -1,7 +1,5 @@
 # Trắc nghiệm Tâm lý học đại cương
 
-> Nguồn gốc: `Trắc nghiệm tlhdc .docx`
-
 Chương 1: 8/10
 
 Trong quá trình dạy học, giáo dục học sinh, người giáo viên đặt vấn đề và thu nhận ý kiến học sinh thì cần tôn trọng sự khác biệt, không áp đặt học sinh. Đây là sự ứng dụng rõ nhất từ đặc điểm nào của tâm lý

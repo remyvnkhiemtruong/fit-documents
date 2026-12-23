@@ -1,7 +1,5 @@
 # Trắc nghiệm Quizizz Tâm lý học đại cương
 
-> Nguồn gốc: `quiziz TLHĐC.docx`
-
 CẢI THIỆN MÔN TÂM LÍ HỌC
 
 Câu hỏi ôn tập quiziz các chương

@@ -1,7 +1,5 @@
 # Tập bài giảng Pháp luật đại cương
 
-> Nguồn gốc: `TẬP BÀI GIẢNG PLĐC.pdf` (154 trang)
-
 ## Trang 1
 
 TRƯỜNG ĐẠI HỌC SƯ PHẠM THÀNH PHỐ HỒ CHÍ MINH 

@@ -1,7 +1,5 @@
 # Giáo trình Tâm lý học đại cương
 
-> Nguồn gốc: `Giáo trình tlhđc .docx`
-
 Giao trinh Tam ly hoc dai cuong - 2011 DHSP
 
 ThS. Lê Thị Hân - TS. Huỳnh Văn Sơn (Chủ biên) TS. Trần Thị Thu Mai - ThS. Nguyễn Thị Uyên Thy

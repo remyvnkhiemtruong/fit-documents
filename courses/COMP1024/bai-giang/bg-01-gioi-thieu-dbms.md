@@ -1,7 +1,5 @@
 # Chương 1: Giới thiệu Hệ quản trị Cơ sở dữ liệu (DBMS)
 
-> Nguồn gốc: `Chuong-1-Gioi-thieu-DBMS-2019.pdf` (51 trang)
-
 ## Trang 1
 
 CÁC HỆ QUẢN TRỊ CSDL

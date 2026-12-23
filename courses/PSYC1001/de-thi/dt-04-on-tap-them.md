@@ -1,7 +1,5 @@
 # Ôn tập thêm Tâm lý học đại cương
 
-> Nguồn gốc: `Ôn tập thêm .pdf` (26 trang)
-
 ## Trang 1
 
 Studocu is not sponsored or endorsed by any college or university

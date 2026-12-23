@@ -1,7 +1,5 @@
 # Nội dung ôn tập lý thuyết Các hệ cơ sở dữ liệu
 
-> Nguồn gốc: `Noi-dung-on-tap-ly-thuyet-DBMS.docx`
-
 Nội dung ôn tập lý thuyết:
 
 Cấu trúc và chức năng của Store Procedure – Trigger - Cursor
