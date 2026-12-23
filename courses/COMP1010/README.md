@@ -23,6 +23,7 @@
   - [Chương 7: Mảng](./bai-giang/bg-07-mang.md) | [PDF](./bai-giang/bg-07-mang.pdf)
   - [Chương 8: Kiểu cấu trúc](./bai-giang/bg-08-kieu-cau-truc.md) | [PDF](./bai-giang/bg-08-kieu-cau-truc.pdf)
 - [`bai-tap/`](./bai-tap/) — Bài tập, thực hành, lab
+  - [Danh sách bài tập luyện tập (2026–2027)](./bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md) | [PDF](./bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.pdf)
 - [`de-thi/`](./de-thi/) — Đề thi giữa kỳ, cuối kỳ, tài liệu ôn tập
   - [Đề thi thử Lập trình cơ bản](./de-thi/dt-01-de-thi-thu.md) | [PDF](./de-thi/dt-01-de-thi-thu.pdf)
 - [`tai-lieu-tham-khao/`](./tai-lieu-tham-khao/) — Giáo trình, sách, tài liệu tham khảo
