@@ -121,11 +121,11 @@ Mọi đóng góp từ sinh viên, cựu sinh viên và giảng viên đều đ�
 
 Để kho tài liệu luôn gọn gàng, dễ tìm kiếm và không bị lỗi font trên các hệ điều hành:
 
+- **Định dạng bắt buộc:** **Tất cả tài liệu trong repository phải được viết/chuyển đổi sang Markdown (`.md`)** để dễ đọc trực tiếp trên GitHub, dễ tìm kiếm (full-text search), nhẹ dung lượng và dễ quản lý phiên bản bằng Git.
 - **Đặt tên file không dấu, viết thường, nối bằng dấu gạch ngang (`-`)** và ghi rõ năm học/chương nếu có:
-  - Tốt: `2025-hk1-de-thi-cuoi-ky.pdf`, `chuong-01-tong-quan.pdf`, `lab-03-mang-va-chuoi.docx`
-  - Hạn chế: `De thi (1) final copy.pdf`, `bai tap moi nhat.docx`
-- **Định dạng khuyến nghị:** Ưu tiên `.pdf` cho slide/đề thi/giáo trình; `.md` cho ghi chú; `.zip` cho source code bài tập mẫu.
-- **Giới hạn dung lượng:** Không upload file đơn lẻ vượt quá **50 MB** (giới hạn cứng của GitHub là 100 MB). Với file video hoặc bộ dữ liệu lớn, hãy lưu trên Google Drive/OneDrive và đặt đường dẫn vào file `README.md` của học phần đó.
+  - Tốt: `2025-hk1-de-thi-cuoi-ky.md`, `chuong-01-tong-quan.md`, `lab-03-mang-va-chuoi.md`
+  - Hạn chế: `De thi (1) final copy.md`, `bai tap moi nhat.md`
+- **Hạn chế file nhị phân (PDF, DOCX, PPTX, ảnh lớn):** Hãy trích xuất/chuyển đổi nội dung sang `.md` trước khi commit. Với hình ảnh minh họa thực sự cần thiết hoặc bộ dữ liệu lớn, ưu tiên dùng sơ đồ Mermaid trong Markdown hoặc lưu liên kết ngoài.
 
 ---
 
