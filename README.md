@@ -79,10 +79,10 @@ Các thư mục trong [`courses/`](./courses/) được đặt tên theo **Mã h
 |---|---|---|
 | `COMP` | Công nghệ Thông tin & Sư phạm Tin học | `COMP1010`, `COMP1016`, `COMP1314`, `COMP1818` |
 | `EDTE` | Công nghệ Giáo dục | `EDTE1806`, `EDTE1840`, `EDTE1844` |
-| `POLI` | Lý luận chính trị & Pháp luật | `POLI1903`, `POLI2001` → `POLI2005` |
-| `PSYC` | Tâm lý học & Kỹ năng mềm | `PSYC1001`, `PSYC2802`, `PSYC2803`, `PSYC2804` |
-| `EDUC` | Giáo dục học & Kỹ năng học tập | `EDUC1810`, `EDUC2801`, `EDUC2802`, `EDUC2803` |
-| `EDUT` | Lý luận & Phương pháp dạy học | `EDUT2801`, `EDUT2802` |
+| `POLI` | Giáo dục Chính trị | `POLI1903`, `POLI2001` → `POLI2005` |
+| `PSYC` | Tâm lý học | `PSYC1001`, `PSYC2802`, `PSYC2803`, `PSYC2804` |
+| `EDUC` | Khoa học Giáo dục | `EDUC1810`, `EDUC2801`, `EDUC2802`, `EDUC2803` |
+| `EDUT` | Khoa học Giáo dục | `EDUT2801`, `EDUT2802` |
 | `MATH` | Toán học | `MATH1703` |
 | `TECH` | Khoa học cơ bản / Vật lí | `TECH1802` |
 
