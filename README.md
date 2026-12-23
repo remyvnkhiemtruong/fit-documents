@@ -75,16 +75,16 @@ fit-documents/
 
 Các thư mục trong [`courses/`](./courses/) được đặt tên theo **Mã học phần chính thức** để dễ tra cứu và đồng bộ với cổng đăng ký học phần:
 
-| Tiền tố | Nhóm học phần / Đơn vị phụ trách | Ví dụ |
+| Tiền tố | Khoa / Đơn vị phụ trách (HCMUE) | Ví dụ |
 |---|---|---|
-| `COMP` | Công nghệ Thông tin & Sư phạm Tin học | `COMP1010`, `COMP1016`, `COMP1314`, `COMP1818` |
-| `EDTE` | Công nghệ Giáo dục | `EDTE1806`, `EDTE1840`, `EDTE1844` |
-| `POLI` | Giáo dục Chính trị | `POLI1903`, `POLI2001` → `POLI2005` |
-| `PSYC` | Tâm lý học | `PSYC1001`, `PSYC2802`, `PSYC2803`, `PSYC2804` |
-| `EDUC` | Khoa học Giáo dục | `EDUC1810`, `EDUC2801`, `EDUC2802`, `EDUC2803` |
-| `EDUT` | Khoa học Giáo dục | `EDUT2801`, `EDUT2802` |
-| `MATH` | Toán học | `MATH1703` |
-| `TECH` | Khoa học cơ bản / Vật lí | `TECH1802` |
+| `COMP` | Khoa Công nghệ Thông tin | `COMP1010`, `COMP1016`, `COMP1314`, `COMP1818` |
+| `EDTE` | Khoa Công nghệ Thông tin *(ngành Công nghệ Giáo dục)* | `EDTE1806`, `EDTE1840`, `EDTE1844` |
+| `POLI` | Khoa Giáo dục Chính trị | `POLI1903`, `POLI2001` → `POLI2005` |
+| `PSYC` | Khoa Tâm lý học | `PSYC1001`, `PSYC2802`, `PSYC2803`, `PSYC2804` |
+| `EDUC` | Khoa Khoa học Giáo dục | `EDUC1810`, `EDUC2801`, `EDUC2802`, `EDUC2803` |
+| `EDUT` | Khoa Khoa học Giáo dục | `EDUT2801`, `EDUT2802` |
+| `MATH` | Khoa Toán - Tin học | `MATH1703` |
+| `TECH` | Khoa Vật lý *(Cơ sở Vật lí / Công nghệ)* | `TECH1802` |
 
 ---
 
