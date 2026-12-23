@@ -1,34 +1,136 @@
-# Kho Tài Liệu Học Tập (CNTT - SP Tin học - Công nghệ Giáo dục)
+# FIT Documents — Kho Tài Liệu Học Tập Khoa Công Nghệ Thông Tin
 
-Kho lưu trữ tài liệu học tập (đề cương, bài giảng, bài tập, đề thi, tài liệu tham khảo) cho các học phần thuộc 3 ngành:
+![Majors](https://img.shields.io/badge/Ngành_đào_tạo-3-blue)
+![Courses](https://img.shields.io/badge/Học_phần-148-brightgreen)
+![PRs Welcome](https://img.shields.io/badge/Đóng_góp-PRs_Welcome-orange)
 
-1. **[Công nghệ Thông tin (K527480201)](./curricula/cong-nghe-thong-tin.md)** (76 học phần)
-2. **[Sư phạm Tin học](./curricula/su-pham-tin-hoc.md)** (51 học phần)
-3. **[Công nghệ Giáo dục](./curricula/cong-nghe-giao-duc.md)** (63 học phần)
+**FIT Documents** là kho lưu trữ mở tổng hợp tài liệu học tập (đề cương chi tiết, bài giảng, bài tập, đề thi, giáo trình tham khảo) dành cho sinh viên thuộc **3 ngành đào tạo**:
+- **Công nghệ Thông tin** (`K527480201`)
+- **Sư phạm Tin học**
+- **Công nghệ Giáo dục**
 
-Tổng cộng: **148 học phần duy nhất** (các học phần học chung giữa nhiều ngành được gom vào cùng một thư mục để tránh trùng lặp).
+Mục tiêu của dự án là xây dựng một nguồn tài liệu có cấu trúc thống nhất, dễ tra cứu, dễ đóng góp và **không trùng lặp** giữa các học phần học chung của nhiều ngành.
 
-## Cấu trúc thư mục
+---
+
+## Mục lục
+
+- [1. Chương trình đào tạo](#1-chương-trình-đào-tạo)
+- [2. Cấu trúc thư mục](#2-cấu-trúc-thư-mục)
+- [3. Quy ước mã học phần](#3-quy-ước-mã-học-phần)
+- [4. Hướng dẫn tìm kiếm tài liệu](#4-hướng-dẫn-tìm-kiếm-tài-liệu)
+- [5. Hướng dẫn đóng góp tài liệu](#5-hướng-dẫn-đóng-góp-tài-liệu)
+- [6. Quy tắc đặt tên & định dạng file](#6-quy-tắc-đặt-tên--định-dạng-file)
+- [7. Lưu ý sử dụng & bản quyền](#7-lưu-ý-sử-dụng--bản-quyền)
+
+---
+
+## 1. Chương trình đào tạo
+
+Nhấn vào tên ngành bên dưới để xem danh sách đầy đủ học phần theo từng học kỳ (**Học kỳ 1 → Học kỳ 8**), bao gồm loại học phần (Bắt buộc / Tự chọn), số tín chỉ và đường dẫn trực tiếp đến thư mục tài liệu:
+
+| STT | Ngành đào tạo | Mã CTĐT | Số học phần | Mục lục chi tiết |
+|---:|---|---|---:|---|
+| 1 | **Công nghệ Thông tin** | `K527480201` | 76 | [curricula/cong-nghe-thong-tin.md](./curricula/cong-nghe-thong-tin.md) |
+| 2 | **Sư phạm Tin học** | — | 51 | [curricula/su-pham-tin-hoc.md](./curricula/su-pham-tin-hoc.md) |
+| 3 | **Công nghệ Giáo dục** | — | 63 | [curricula/cong-nghe-giao-duc.md](./curricula/cong-nghe-giao-duc.md) |
+
+> **Tổng cộng:** **148 học phần duy nhất** (đã loại bỏ các học phần Giáo dục thể chất `PHYL*` và Giáo dục đời sống `DOMS*`). Các học phần học chung giữa 2 hoặc 3 ngành (ví dụ: `COMP1800`, `POLI2001`, `PSYC1001`, `COMP1010`,...) dùng chung một thư mục duy nhất trong `courses/`.
+
+---
+
+## 2. Cấu trúc thư mục
 
 ```text
 fit-documents/
-├── README.md
-├── curricula/
+├── README.md                           # Trang chủ & hướng dẫn sử dụng
+├── .gitignore                          # Loại trừ file tạm của hệ điều hành & Office
+├── curricula/                          # Mục lục học phần theo từng ngành & học kỳ
 │   ├── cong-nghe-thong-tin.md
 │   ├── su-pham-tin-hoc.md
 │   └── cong-nghe-giao-duc.md
-└── courses/
-    └── <MÃ_HỌC_PHẦN>/
-        ├── README.md
-        ├── de-cuong/            # Đề cương chi tiết
-        ├── bai-giang/           # Slide, bài giảng
-        ├── bai-tap/             # Bài tập, thực hành, lab
-        ├── de-thi/              # Đề thi giữa kỳ, cuối kỳ, ôn tập
-        └── tai-lieu-tham-khao/  # Giáo trình, sách, tài liệu tham khảo
+└── courses/                            # Thư mục tài liệu của 148 học phần duy nhất
+    └── <MÃ_HỌC_PHẦN>/                  # Ví dụ: COMP1010, EDTE1840, POLI2001...
+        ├── README.md                   # Thông tin môn học, số TC, môn học trước, ngành áp dụng
+        ├── de-cuong/                   # Đề cương chi tiết học phần
+        ├── bai-giang/                  # Slide bài giảng, ghi chú lý thuyết
+        ├── bai-tap/                    # Bài tập thực hành, lab, đồ án mẫu
+        ├── de-thi/                     # Đề thi giữa kỳ, cuối kỳ, ngân hàng câu hỏi ôn tập
+        └── tai-lieu-tham-khao/         # Giáo trình, ebook, cheatsheet, tài liệu mở rộng
 ```
 
-## Hướng dẫn đóng góp tài liệu
+### Ý nghĩa các thư mục con trong mỗi học phần
 
-1. Tìm mã học phần tương ứng trong mục lục tại thư mục [`curricula/`](./curricula/).
-2. Đặt tài liệu vào đúng thư mục con (`de-cuong/`, `bai-giang/`, `bai-tap/`, `de-thi/`, `tai-lieu-tham-khao/`) trong `courses/<MÃ_HỌC_PHẦN>/`.
-3. Đặt tên file rõ ràng, không dấu hoặc có cấu trúc (ví dụ: `2025-de-thi-cuoi-ky.pdf`, `chuong-01-gioi-thieu.pdf`).
+| Thư mục | Nội dung lưu trữ |
+|---|---|
+| `de-cuong/` | Đề cương chi tiết học phần, kế hoạch giảng dạy, chuẩn đầu ra, rubric đánh giá. |
+| `bai-giang/` | Slide bài giảng theo từng chương/tuần, tóm tắt lý thuyết, mindmap. |
+| `bai-tap/` | Đề bài tập, phiếu thực hành (lab), hướng dẫn làm bài, source code minh họa. |
+| `de-thi/` | Đề thi giữa kỳ, cuối kỳ các năm, đề cương ôn tập, đáp án tham khảo. |
+| `tai-lieu-tham-khao/` | Giáo trình chính, sách tham khảo, tài liệu đọc thêm, link nguồn hữu ích. |
+
+---
+
+## 3. Quy ước mã học phần
+
+Các thư mục trong [`courses/`](./courses/) được đặt tên theo **Mã học phần chính thức** để dễ tra cứu và đồng bộ với cổng đăng ký học phần:
+
+| Tiền tố | Nhóm học phần / Đơn vị phụ trách | Ví dụ |
+|---|---|---|
+| `COMP` | Công nghệ Thông tin & Sư phạm Tin học | `COMP1010`, `COMP1016`, `COMP1314`, `COMP1818` |
+| `EDTE` | Công nghệ Giáo dục | `EDTE1806`, `EDTE1840`, `EDTE1844` |
+| `POLI` | Lý luận chính trị & Pháp luật | `POLI1903`, `POLI2001` → `POLI2005` |
+| `PSYC` | Tâm lý học & Kỹ năng mềm | `PSYC1001`, `PSYC2802`, `PSYC2803`, `PSYC2804` |
+| `EDUC` | Giáo dục học & Kỹ năng học tập | `EDUC1810`, `EDUC2801`, `EDUC2802`, `EDUC2803` |
+| `EDUT` | Lý luận & Phương pháp dạy học | `EDUT2801`, `EDUT2802` |
+| `MATH` | Toán học | `MATH1703` |
+| `TECH` | Khoa học cơ bản / Vật lí | `TECH1802` |
+
+---
+
+## 4. Hướng dẫn tìm kiếm tài liệu
+
+Bạn có thể tìm nhanh tài liệu theo 1 trong 3 cách:
+
+1. **Duyệt theo Ngành & Học kỳ:** Mở file tương ứng trong [`curricula/`](./curricula/), chọn học kỳ rồi nhấn vào **Mã học phần**.
+2. **Mở trực tiếp theo Mã học phần:** Truy cập thẳng `courses/<MÃ_HỌC_PHẦN>/` (ví dụ: [`courses/COMP1010/`](./courses/COMP1010/)).
+3. **Tìm nhanh trên GitHub:** Nhấn phím `t` trên bàn phím khi đang ở trang repo và gõ mã học phần (ví dụ `COMP1018`) để nhảy thẳng đến thư mục môn đó.
+
+---
+
+## 5. Hướng dẫn đóng góp tài liệu
+
+Mọi đóng góp từ sinh viên, cựu sinh viên và giảng viên đều được trân trọng. Để thêm hoặc cập nhật tài liệu:
+
+1. **Fork** repository này về tài khoản GitHub của bạn (hoặc clone trực tiếp nếu bạn có quyền ghi).
+2. Tạo một nhánh mới với tên rõ ràng:
+   ```bash
+   git checkout -b docs/COMP1010-de-thi-2025
+   ```
+3. Tìm đúng thư mục môn học trong `courses/<MÃ_HỌC_PHẦN>/` và đặt file vào đúng phân loại (`de-cuong/`, `bai-giang/`, `bai-tap/`, `de-thi/`, `tai-lieu-tham-khao/`).
+4. **Commit** với mô tả ngắn gọn, rõ ràng:
+   ```bash
+   git add .
+   git commit -m "docs(COMP1010): add final exam 2025-2026"
+   ```
+5. **Push** lên GitHub và tạo **Pull Request** mô tả tài liệu bạn vừa bổ sung.
+
+---
+
+## 6. Quy tắc đặt tên & định dạng file
+
+Để kho tài liệu luôn gọn gàng, dễ tìm kiếm và không bị lỗi font trên các hệ điều hành:
+
+- **Đặt tên file không dấu, viết thường, nối bằng dấu gạch ngang (`-`)** và ghi rõ năm học/chương nếu có:
+  - Tốt: `2025-hk1-de-thi-cuoi-ky.pdf`, `chuong-01-tong-quan.pdf`, `lab-03-mang-va-chuoi.docx`
+  - Hạn chế: `De thi (1) final copy.pdf`, `bai tap moi nhat.docx`
+- **Định dạng khuyến nghị:** Ưu tiên `.pdf` cho slide/đề thi/giáo trình; `.md` cho ghi chú; `.zip` cho source code bài tập mẫu.
+- **Giới hạn dung lượng:** Không upload file đơn lẻ vượt quá **50 MB** (giới hạn cứng của GitHub là 100 MB). Với file video hoặc bộ dữ liệu lớn, hãy lưu trên Google Drive/OneDrive và đặt đường dẫn vào file `README.md` của học phần đó.
+
+---
+
+## 7. Lưu ý sử dụng & bản quyền
+
+- Toàn bộ tài liệu trong kho lưu trữ này được chia sẻ nhằm **mục đích học tập và tham khảo phi thương mại**.
+- Vui lòng tôn trọng bản quyền của tác giả, giảng viên và nhà xuất bản. Nếu có tài liệu nào vi phạm bản quyền hoặc cần gỡ bỏ theo yêu cầu của giảng viên/tác giả, vui lòng tạo **Issue** để quản trị viên xử lý kịp thời.
+- Khuyến khích sinh viên sử dụng bài tập mẫu và đề thi cũ để ôn luyện, hiểu bản chất vấn đề thay vì sao chép thụ động.
