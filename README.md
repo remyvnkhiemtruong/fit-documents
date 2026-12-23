@@ -11,7 +11,7 @@ Tổng cộng: **152 học phần duy nhất** (các học phần học chung gi
 ## Cấu trúc thư mục
 
 ```text
-hcmue-tai-lieu/
+fit-documents/
 ├── README.md
 ├── curricula/
 │   ├── cong-nghe-thong-tin.md
