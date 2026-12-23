@@ -1,4 +1,4 @@
-# Chuyên đề 4: Không gian Euclide và trực chuẩn hóa Gram - Schmidt {#chuyen-đe-4-khong-gian-euclide-truc-chuan-hoa-gram-schmidt}
+# Chuyên đề 4: Không gian Euclide và trực chuẩn hóa Gram - Schmidt {#chuyen-đe-4-không-gian-euclide-truc-chuan-hoa-gram-schmidt}
 
 Không gian Euclide là không gian vectơ thực được trang bị thêm phép tính tích vô hướng, cho phép định nghĩa các khái niệm hình học quen thuộc: khoảng cách, độ dài và góc giữa các đối tượng.
 

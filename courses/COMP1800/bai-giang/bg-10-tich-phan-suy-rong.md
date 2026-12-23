@@ -26,7 +26,7 @@ Giả sử $\lim_{x \to +\infty} \frac{f(x)}{g(x)} = k$ với $0 < k < +\infty$.
 
 ---
 
-## 2. Tích phân suy rộng loại 2 (hàm không bị chặn) {#_2-tich-phan-suy-rong-loai-2-ham-khong-bi-chan}
+## 2. Tích phân suy rộng loại 2 (hàm không bị chặn) {#_2-tich-phan-suy-rong-loai-2-ham-không-bi-chan}
 
 ### 2.1. Định nghĩa
 Cho $f(x)$ liên tục trên $[a, b)$ và $\lim_{x \to b^-} f(x) = \infty$ ($b$ là điểm bất thường):

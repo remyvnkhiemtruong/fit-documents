@@ -35,7 +35,7 @@ Các hằng số $\alpha_1, \alpha_2$ được xác định duy nhất từ các
 
 ---
 
-## 3. Hệ thức tuyến tính không thuần nhất {#_3-he-thuc-tuyen-tinh-khong-thuan-nhat}
+## 3. Hệ thức tuyến tính không thuần nhất {#_3-he-thuc-tuyen-tinh-không-thuan-nhat}
 
 Hệ thức có dạng:
 $$a_n + c_1 a_{n-1} + c_2 a_{n-2} = F(n)$$

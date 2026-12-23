@@ -73,7 +73,7 @@ $$L = \lim_{n \to \infty} \frac{u_{n+1}}{u_n} \quad \text{hoặc} \quad L = \lim
 
 ---
 
-## 7. Không gian vectơ và ánh xạ tuyến tính {#_7-khong-gian-vecto-anh-xa-tuyen-tinh}
+## 7. Không gian vectơ và ánh xạ tuyến tính {#_7-không-gian-vecto-anh-xa-tuyen-tinh}
 
 - **Hệ Cramer:** Hệ $n$ PT, $n$ ẩn và $\det(A) \neq 0 \implies x_j = \frac{D_j}{D}$.
 - **Hệ thuần nhất $AX = 0$:** Số chiều không gian nghiệm $\dim(W) = n - \text{rank}(A)$.

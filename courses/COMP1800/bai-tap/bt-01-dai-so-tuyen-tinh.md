@@ -75,7 +75,7 @@ $$\begin{pmatrix}
 
 ---
 
-## Dạng 3: Hệ vectơ, cơ sở và không gian con {#dang-3-he-vecto-co-so-khong-gian-con}
+## Dạng 3: Hệ vectơ, cơ sở và không gian con {#dang-3-he-vecto-co-so-không-gian-con}
 
 ### Bài 3.1:
 Trong $\mathbb{R}^3$, cho hệ vectơ $S = \{v_1 = (1, 2, 3), \; v_2 = (2, 3, 4), \; v_3 = (3, 5, 7)\}$.

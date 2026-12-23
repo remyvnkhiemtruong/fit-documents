@@ -25,7 +25,7 @@ Mọi dãy số **đơn điệu và bị chặn** đều có giới hạn hữu 
 
 ### 1.2. Định nghĩa giới hạn dãy số ($\varepsilon - n_0$)
 Số $L \in \mathbb{R}$ được gọi là giới hạn của dãy số $(u_n)$ khi $n \to \infty$ (viết là $\lim_{n \to \infty} u_n = L$) nếu:
-$$\forall \varepsilon > 0, \; \exists n_0 \in \mathbb{N}^* : \forall n > n_0 \implies |u_n - L| < \varepsilon$$
+$$\forall \varepsilon > 0, \; \exists n_0 \in \mathbb{N}^*: \forall n > n_0 \implies |u_n - L| < \varepsilon$$
 
 ### 1.3. Các giới hạn cơ bản cần nhớ
 - $\lim_{n \to \infty} \frac{1}{n^\alpha} = 0 \; (\alpha > 0)$

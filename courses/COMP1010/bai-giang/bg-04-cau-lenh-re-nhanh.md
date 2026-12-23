@@ -79,7 +79,7 @@ if (a > b) {
 
 ### Lệnh `switch-case`
 
-Lệnh `switch-case` đánh giá giá trị của `<biểu thức>`, đối chiếu lần lượt với các nhánh `Case 1`, `Case 2`, ..., `Case n` để thực hiện khối lệnh tương ứng; nếu không khớp nhánh nào thì thực hiện khối lệnh trong `Default`. Mỗi nhánh thường kết thúc bằng lệnh `break` để thoát khỏi cấu trúc `switch`.
+Lệnh `switch-case` đánh giá giá trị của `<biểu thức>`, đối chiếu lần lượt với các nhánh `Case 1`, `Case 2`,..., `Case n` để thực hiện khối lệnh tương ứng; nếu không khớp nhánh nào thì thực hiện khối lệnh trong `Default`. Mỗi nhánh thường kết thúc bằng lệnh `break` để thoát khỏi cấu trúc `switch`.
 
 ### Lệnh `break`
 

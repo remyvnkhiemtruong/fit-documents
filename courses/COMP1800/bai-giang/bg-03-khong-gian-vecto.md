@@ -1,10 +1,10 @@
-# Chuyên đề 3: Không gian vectơ, cơ sở và đổi tọa độ {#chuyen-đe-3-khong-gian-vecto-co-so-đoi-toa-đo}
+# Chuyên đề 3: Không gian vectơ, cơ sở và đổi tọa độ {#chuyen-đe-3-không-gian-vecto-co-so-đoi-toa-đo}
 
 Không gian vectơ là khái niệm trừu tượng trung tâm của Đại số tuyến tính, làm cơ sở cho biểu diễn dữ liệu đa chiều, xử lý ngôn ngữ tự nhiên và giảm chiều dữ liệu (PCA).
 
 ---
 
-## 1. Không gian con và độc lập tuyến tính {#_1-khong-gian-con-đoc-lap-tuyen-tinh}
+## 1. Không gian con và độc lập tuyến tính {#_1-không-gian-con-đoc-lap-tuyen-tinh}
 
 ### 1.1. Điều kiện kiểm tra không gian con
 Tập con không rỗng $W \subseteq V$ là không gian con của $V$ khi và chỉ khi:
