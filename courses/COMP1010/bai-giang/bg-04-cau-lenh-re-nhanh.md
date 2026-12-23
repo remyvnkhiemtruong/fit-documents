@@ -12,7 +12,7 @@ Sai
 if (<Điều kiện>) {
   // Khối lệnh
 }
-Điều kiện la  mo t biểu thức co  gia  tri kie u bool (true/false).
+Điều kiện la mo t biểu thức co gia tri kie u bool (true/false).
 Ne u đie u kie n đúng (true), thì thư c hie n Khối lệnh trong if.
 Lệnh if dạng khuyết
 
@@ -45,7 +45,7 @@ if (<Điều kiện>) {
 } else {
   // Khối lệnh 2
 }
-Điều kiện la  mo t biểu thức co  gia  tri kie u bool (true/false).
+Điều kiện la mo t biểu thức co gia tri kie u bool (true/false).
 Ne u đie u kie n đúng (true), thì thư c hie n Khối lệnh 1 trong if.
 Ne u sai (false), thì thư c hie n Khối lệnh 2 trong else.
 Lệnh if dạng đủ
@@ -95,13 +95,13 @@ Lệnh if dạng lồng nhau
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 a > b
-cout << ...
+cout <<...
 Đu ng
 Sai
 a < b
-cout << ...
+cout <<...
 Đu ng
-cout << ...
+cout <<...
 Sai
 if (a > b) {
   cout << "a lon hon b";
@@ -145,12 +145,12 @@ Quyen sua
 Quyen xem
 int level = 2;
 switch (level) {
-  case 3: 
+  case 3:
     cout << "Quyen xoa\n";
-  case 2: 
+  case 2:
     cout << "Quyen sua\n";
-  case 1: 
-    cout << "Quyen xem\n"; 
+  case 1:
+    cout << "Quyen xem\n";
 }
 Lệnh break
 
@@ -162,13 +162,13 @@ Lệnh break dùng đểthoát khỏi một cấu trúc điều khiển như:
 Khi gặp lệnh break, chương trì nh se thoát khỏi le nh switch hoa c vo ng la p gần nhất.
 int x = 2;
 switch (x) {
-  case 1: 
+  case 1:
     cout << "So mot\n"; break;
-  case 2: 
+  case 2:
     cout << "So hai\n"; break;
-  case 3: 
+  case 3:
     cout << "So ba\n"; break;
-  default: 
+  default:
     cout << "Khong biet\n";
 }
 Output
@@ -182,9 +182,9 @@ Sai
 Bie u thư c 2
 Bie u thư c 1
 Đu ng
-<điều kiện> ? <biểu thức 1> : <biểu thức 2>;
-Ne u đie u kie n đúng thì ke t qua  la biểu thức 1
-Ne u đie u kie n sai thì ke t qua  la biểu thức 2
+<điều kiện>? <biểu thức 1>: <biểu thức 2>;
+Ne u đie u kie n đúng thì ke t qua la biểu thức 1
+Ne u đie u kie n sai thì ke t qua la biểu thức 2
 Toán tử ba ngôi
 
 Lập trình cơ bản, 2026 - 2027
@@ -194,11 +194,11 @@ a > b
 b
 a
 Đu ng
-int max = a > b ? a : b;
+int max = a > b? a: b;
 a = 6
 b = 3
 max có giá trị là 6
-max = a > b ? a : b;
+max = a > b? a: b;
 Toán tử ba ngôi
 
 Lập trình cơ bản, 2026 - 2027
@@ -208,7 +208,7 @@ phương là sốtựnhiên có thểbiểu diễn dưới dạng bình phương
 Kiểm tra số chính phương:
 - Tì nh ca n ba c hai k = sqrt(n).
 - La y pha n nguye n cu a k.
-- Kie m tra la i ne u k * k == n thì n la  so  chì nh phương.  
+- Kie m tra la i ne u k * k == n thì n la so chì nh phương.
 Số chính phương
 
 Lập trình cơ bản, 2026 - 2027
@@ -217,7 +217,7 @@ int k = sqrt(n);
 if (k * k == n) {
   cout << "n la so chinh phuong";
 } else {
-  cout << "n khong phai so chinh phuong";
+  cout << "n không phai so chinh phuong";
 }
 Số chính phương
 
@@ -286,7 +286,7 @@ UEC_037
 Tính tiền điện
 18
 UEC_038
-Thập Can Thập Nhị Chi 
+Thập Can Thập Nhị Chi
 19
 UEC_039
 In tài liệu

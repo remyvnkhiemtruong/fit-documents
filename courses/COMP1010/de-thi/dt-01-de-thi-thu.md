@@ -13,7 +13,7 @@ UEC_101
 Cặp số lớn nhất
 2
 UEC_102
-Ký tự lớn nhất 
+Ký tự lớn nhất
 3
 UEC_103
 Đếm cặp điểm

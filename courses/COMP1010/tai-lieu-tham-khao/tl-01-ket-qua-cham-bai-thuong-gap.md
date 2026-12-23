@@ -39,24 +39,24 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 - Trình biên dịch không thểbiên dịch mã nguồn thành chương trình thực thi được do có lỗi cú
 pháp hoặc lỗi ngôn ngữ.
-- Mo t so  trươ ng hơ p thươ ng ga p:
-+ Sư  du ng cu  pha p chì co  ơ  C++11 trở lên, nhưng chấm bằng C++.
-+ Thiếu dấu chấm phẩy “;”. 
-+ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư  so , ma  kho ng #include.
+- Mo t so trươ ng hơ p thươ ng ga p:
++ Sư du ng cu pha p chì co ơ C++11 trở lên, nhưng chấm bằng C++.
++ Thiếu dấu chấm phẩy “;”.
++ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư so, ma kho ng #include.
 + Du ng sai tên hàm, thie u ha m main.
-+ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du  int x = “5”.
-+ Truy ca p bie n chưa được khai báo. Vì du  int a[n], nhưng chưa khai ba o n.  
-+ Go i ha m sai tham số. Vì du  pow(5), trong khi ha m pow ca n 2 tham so .
++ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du int x = “5”.
++ Truy ca p bie n chưa được khai báo. Vì du int a[n], nhưng chưa khai ba o n.
++ Go i ha m sai tham số. Vì du pow(5), trong khi ha m pow ca n 2 tham so.
 - Trình biên dịch không thểbiên dịch mã nguồn thành chương trình thực thi được do có lỗi cú
 pháp hoặc lỗi ngôn ngữ.
 - Một sốtrường hợp thường gặp:
-+ Sư  du ng cu  pha p chì co  ơ  C++11 trở lên, nhưng chấm bằng C++.
-+ Thiếu dấu chấm phẩy “;”. 
-+ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư  so , ma  kho ng #include.
++ Sư du ng cu pha p chì co ơ C++11 trở lên, nhưng chấm bằng C++.
++ Thiếu dấu chấm phẩy “;”.
++ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư so, ma kho ng #include.
 + Du ng sai tên hàm, thie u ha m main.
-+ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du  int x = “5”.
-+ Truy ca p bie n chưa được khai báo. Vì du  int a[n], nhưng chưa khai ba o n.  
-+ Go i ha m sai tham số. Vì du  pow(5), trong khi ha m pow ca n 2 tham so .
++ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du int x = “5”.
++ Truy ca p bie n chưa được khai báo. Vì du int a[n], nhưng chưa khai ba o n.
++ Go i ha m sai tham số. Vì du pow(5), trong khi ha m pow ca n 2 tham so.
 CE (Compiler Error) – Lỗi biên dịch
 
 Lập trình cơ bản, 2026 - 2027
@@ -64,17 +64,17 @@ Nguyễn Ngọc Phú Tỷ
 - Chương trình đã biên dịch thành công, bắt đầu chạy, nhưng gặp lỗi trong quá trình thực thi nên
 bịdừng đột ngột.
 - Một sốtrường hợp thường gặp:
-+ Chia cho 0. 
++ Chia cho 0.
 + Truy ca p ma ng ngoài phạm vi.
-+ Tràn bộ nhớ (heap/stack), khai ba o ma ng qua  lơ n.
-+ Con trỏ null. Vì du  int *p = nullptr, *p = 5;
++ Tràn bộ nhớ (heap/stack), khai ba o ma ng qua lơ n.
++ Con trỏ null. Vì du int *p = nullptr, *p = 5;
 RE (Runtime Error) – Lỗi chạy chương trình
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 - Chương trình chạy quá lâu vượt quá thời gian tối đa cho phép trên một test case.
 - Một sốtrường hợp thường gặp:
-+ Vòng lặp vô hạn. 
++ Vòng lặp vô hạn.
 + Đệ quy không có điều kiện dừng.
 + Không dùng cấu trúc dữ liệu hiệu quả.
 TLE (Time Limit Exceeded) – Quá giới hạn thời gian
@@ -85,6 +85,6 @@ Nguyễn Ngọc Phú Tỷ
 - Một sốtrường hợp thường gặp:
 + Khai báo mảng quá lớn.
 + Du ng cấu trúc dữ liệu không cần thiết.
-+ Lưu toàn bộinput/output va o bo nhơ .
++ Lưu toàn bộinput/output va o bo nhơ.
 + Tạo mảng trong đệ quy.
 MLE (Memory Limit Exceeded) – Quá giới hạn bộ nhớ

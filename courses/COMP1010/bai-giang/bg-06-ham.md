@@ -5,29 +5,29 @@ Nguyễn Ngọc Phú Tỷ
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Hàm là một chương trình con trong chương trình lớn. Nhiệm vụ của hàm cũng giống như chương 
-trình là giải quyết hoàn chỉnh một bài toán (con) nào đó. Do vậy hàm cũng làm việc theo cách 
-chung: nhận hoặc không, một hoặc nhiều đầu vào là các tham đối, xử lý các đầu vào này và cuối 
+Hàm là một chương trình con trong chương trình lớn. Nhiệm vụ của hàm cũng giống như chương
+trình là giải quyết hoàn chỉnh một bài toán (con) nào đó. Do vậy hàm cũng làm việc theo cách
+chung: nhận hoặc không, một hoặc nhiều đầu vào là các tham đối, xử lý các đầu vào này và cuối
 cùng trả lại (hoặc không) một giá trị kết quả nào đó cho những nơi gọi đến nó.
-Khi mo t ha m đa  đươ c vie t hoa n chì nh đe thư c hie n mo t nhie m vu  na o đo  thì ngươ i sư  du ng se 
-không cần quan tâm đến hàm làm việc thếnào ma  chì ca n bie t hàm cần gì (input) va giải
-quyết được việc gì (output) đe sư  du ng va o chương trì nh cu a mì nh.
+Khi mo t ha m đa đươ c vie t hoa n chì nh đe thư c hie n mo t nhie m vu na o đo thì ngươ i sư du ng se
+không cần quan tâm đến hàm làm việc thếnào ma chì ca n bie t hàm cần gì (input) va giải
+quyết được việc gì (output) đe sư du ng va o chương trì nh cu a mì nh.
 Ý nghĩa của hàm
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 <kiểu trả về> <tên hàm>(<danh sách tham số>) {
- 
+
 <khối lệnh trong hàm>;
- 
+
 return <giá trị trả về>;
 }
-Kiểu trảvề: Kie u dư  lie u ma  ha m se tra  ve , vì du  void, int, float, string,...
-Tên hàm: Te n cu a ha m, do ngươ i la p trì nh tư  đa t, theo quy ta c đa t te n đi nh danh.
-Danh sách tham số: Ca c bie n đươ c truye n va o ha m, có thể có nhiều biến ca ch nhau ba ng da u pha y, 
-hoa c không có biến nào (vie t la  void hoa c đe tro ng). 
+Kiểu trảvề: Kie u dư lie u ma ha m se tra ve, vì du void, int, float, string,...
+Tên hàm: Te n cu a ha m, do ngươ i la p trì nh tư đa t, theo quy ta c đa t te n đi nh danh.
+Danh sách tham số: Ca c bie n đươ c truye n va o ha m, có thể có nhiều biến ca ch nhau ba ng da u pha y,
+hoa c không có biến nào (vie t la void hoa c đe tro ng).
 Khối lệnh trong hàm: Ca c ca u le nh đươ c thư c thi khi ha m đươ c go i.
-Lệnh return: Tra  ve ke t qua  cho nơi go i ha m (kie u void kho ng ca n return hoa c return; đe dư ng ha m).
+Lệnh return: Tra ve ke t qua cho nơi go i ha m (kie u void kho ng ca n return hoa c return; đe dư ng ha m).
 Cấu trúc chung của hàm
 
 Lập trình cơ bản, 2026 - 2027
@@ -105,7 +105,7 @@ Output
 9 17
 Gọi hàm: x nhận 3, hàm trả về 9, nên a là 9
 Lệnh return mang giá trị x * x về chỗgọi hàm
-binhPhuong(4) mang giá trị 16, nên 
+binhPhuong(4) mang giá trị 16, nên
 b là 16 + 1 = 17
 Lời gọi hàm mang giá trịmà lệnh return trảvề.
 
@@ -124,7 +124,7 @@ Kiểu trả về
 Tên hàm
 Không có tham số
 Khối lệnh trong hàm
-Hàm không có giá trịtrảvềsẽdùng kiểu trảvềlà void. Khi đó, hàm không cần dùng lệnh return, 
+Hàm không có giá trịtrảvềsẽdùng kiểu trảvềlà void. Khi đó, hàm không cần dùng lệnh return,
 nhưng có thểdùng return; đểdừng hàm sớm nếu cần.
 Hàm không có giá trị trả về
 
@@ -168,14 +168,14 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 void inDauSao(int n) {
   if (n < 1) {
-    cout << "n khong hop le\n";
+    cout << "n không hop le\n";
     return;
   }
   for (int i = 1; i <= n; i++)
     cout << "*";
     cout << endl;
 }
-Hàm không có giá trịtrảvềsẽdùng kiểu trảvềlà void. Khi đó, hàm không cần dùng lệnh return, 
+Hàm không có giá trịtrảvềsẽdùng kiểu trảvềlà void. Khi đó, hàm không cần dùng lệnh return,
 nhưng có thểdùng return; đểdừng hàm sớm nếu cần.
 Dùng lệnh return để dừng hàm
 Hàm không có giá trị trả về
@@ -184,7 +184,7 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 void inDauSao(int n) {
   if (n < 1) {
-    cout << "n khong hop le\n";
+    cout << "n không hop le\n";
     return;
   }
   for (int i = 1; i <= n; i++)
@@ -196,7 +196,7 @@ int main() {
   return 0;
 }
 Output
-n khong hop le
+n không hop le
 Khi gọi hàm Chỉ gọi tên hàm kèm theo danh sách tham số (nếu có).
 Hàm không có giá trị trả về
 
@@ -204,7 +204,7 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 void inDauSao(int n) {
   if (n < 1) {
-    cout << "n khong hop le\n";
+    cout << "n không hop le\n";
     return;
   }
   for (int i = 1; i <= n; i++)
@@ -256,7 +256,7 @@ double tinhThue(double thuNhap, double thueSuat = 0.1) {
   return thuNhap * thueSuat;
 }
 Tham số mặc định
-Hàm có tham sốmặc định là hàm có một hoặc nhiều tham số được gán sẵn giá trịmặc định ở phần 
+Hàm có tham sốmặc định là hàm có một hoặc nhiều tham số được gán sẵn giá trịmặc định ở phần
 khai báo. Khi gọi hàm mà không truyền đối số tương ứng, thì giá trị mặc định đó sẽ được sử dụng.
 Hàm có tham số mặc định
 
@@ -277,9 +277,9 @@ Hàm có tham số mặc định
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Biến cục bộ là biến được khai báo bên trong một khối lệnh (vòng lặp, hàm,...), chỉ được sử dụng 
+Biến cục bộ là biến được khai báo bên trong một khối lệnh (vòng lặp, hàm,...), chỉ được sử dụng
 bên trong phạm vi của khối lệnh đó, bịhủy sau khi khối lệnh kết thúc.
-Biến toàn cục là biến được khai báo ngoài tất cảcác hàm, có thể sử dụng ởmọi nơi trong 
+Biến toàn cục là biến được khai báo ngoài tất cảcác hàm, có thể sử dụng ởmọi nơi trong
 chương trình, tồn tại trong suốt thời gian chạy chương trình.
 Biến cục bộ và biến toàn cục
 
@@ -298,25 +298,25 @@ int main() {
   cout << pow(a, n);
   return 0;
 }
-Biến a và n là biến cục bộ 
+Biến a và n là biến cục bộ
 của hàm main
-Biến a, n và res là biến cục 
+Biến a, n và res là biến cục
 bộ của hàm pow
-Biến i là biến cục bộ của 
+Biến i là biến cục bộ của
 khối lệnh for
 Biến cục bộ và biến toàn cục
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-int pin = 100; 
+int pin = 100;
 void suDungPin(int mucDo) {
   pin -= mucDo;
   cout << "Pin con lai: " << pin << "%\n";
 }
 int main() {
   cout << "Muc pin ban dau: " << pin << "%\n";
-  suDungPin(20); 
-  suDungPin(15); 
+  suDungPin(20);
+  suDungPin(15);
   return 0;
 }
 Output
@@ -328,44 +328,44 @@ Biến cục bộ và biến toàn cục
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-int pin = 100; 
+int pin = 100;
 void suDungPin(int mucDo) {
   pin -= mucDo;
   cout << "Pin con lai: " << pin << "%\n";
 }
 int main() {
   cout << "Muc pin ban dau: " << pin << "%\n";
-  suDungPin(20); 
-  suDungPin(15); 
+  suDungPin(20);
+  suDungPin(15);
   return 0;
 }
 Output
 Muc pin ban dau: 100%
 Pin con lai: 80%
 Pin con lai: 65%
-Có thể gọi biến pin ở mọi nơi 
+Có thể gọi biến pin ở mọi nơi
 trong chương trình
 Biến cục bộ và biến toàn cục
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Biến tham chiếu la  mo t tên khác (bí danh) cu a mo t biến đã tồn tại. No  không tạo ra bản sao, 
+Biến tham chiếu la mo t tên khác (bí danh) cu a mo t biến đã tồn tại. No không tạo ra bản sao,
 ma chung vùng nhớ với biến gốc.
-Cú pháp khai báo biến tham chiếu la : 
+Cú pháp khai báo biến tham chiếu la:
 <kiểu dữ liệu> &<tên biến tham chiếu> = <tên biến cần tham chiếu>;
 int a = 66;
 int r = a;
-r la  bản sao cu a a, thay đo i gia  tri cu a r không la m thay đo i gia  tri cu a a.
+r la bản sao cu a a, thay đo i gia tri cu a r không la m thay đo i gia tri cu a a.
 int a = 66;
 int &r = a;
-r la  tham chiếu cu a a, thay đo i gia  tri cu a r cu ng la m thay đổi gia  tri cu a a.
+r la tham chiếu cu a a, thay đo i gia tri cu a r cu ng la m thay đổi gia tri cu a a.
 Biến tham chiếu
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Biến tham chiếu la  mo t tên khác (bí danh) cu a mo t biến đã tồn tại. No  không tạo ra bản sao, 
+Biến tham chiếu la mo t tên khác (bí danh) cu a mo t biến đã tồn tại. No không tạo ra bản sao,
 ma chung vùng nhớ với biến gốc.
-Cú pháp khai báo biến tham chiếu la : 
+Cú pháp khai báo biến tham chiếu la:
 <kiểu dữ liệu> &<tên biến tham chiếu> = <tên biến cần tham chiếu>;
 int a = 66;
 int r = a;
@@ -381,9 +381,9 @@ Biến tham chiếu
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Truyền tham trị nghì a la  ha m nha n mo t bản sao cu a gia  tri đươ c truyền vào hàm. Thay đổi giá 
+Truyền tham trị nghì a la ha m nha n mo t bản sao cu a gia tri đươ c truyền vào hàm. Thay đổi giá
 trị cu a bie n be n trong ha m không làm thay đổi giá trị của biến truyền vào hàm.
-Truyền tham chiếu nghì a la  ha m nha n mo t tham chiếu đe n bie n truyền vào. Thay đổi giá trị cu a 
+Truyền tham chiếu nghì a la ha m nha n mo t tham chiếu đe n bie n truyền vào. Thay đổi giá trị cu a
 bie n be n trong ha m se làm thay đổi giá trị của biến truyền vào hàm.
 Truyền tham trị và truyền tham chiếu trong hàm
 
@@ -436,7 +436,7 @@ Gọi hàm truyền tham trị
 using namespace std;
 int tinhTongChuSo(int n) {
 int sum = 0;
-while (n != 0) {
+while (n!= 0) {
 sum += n % 10;
 n /= 10;
 }
@@ -451,7 +451,7 @@ return 0;
 Output
 12
 642
-Gọi hàm: chép giá trị 642 của n trong main vào 
+Gọi hàm: chép giá trị 642 của n trong main vào
 tham số n của hàm
 Chỉ n của hàm thay đổi, cuối cùng là 0
 n trong main vẫn là 642
@@ -469,7 +469,7 @@ return false;
 int k = sqrt(n);
 return k * k == n;
 }
-Gán số thực cho biến kiểu int nên k chỉ lấy phần 
+Gán số thực cho biến kiểu int nên k chỉ lấy phần
 nguyên của căn bậc hai
 Trả về true nếu k * k bằng n, ngược lại trảvềfalse
 Hàm kiểm tra thường có kiểu trảvềlà bool, trảvềtrue nếu n thỏa điều kiện, ngược lại trảvềfalse.
@@ -510,7 +510,7 @@ return true;
 }
 Số nhỏ hơn 2 không phải sốnguyên tố
 Gặp một ước của n thì trả về false, hàm dừng ngay
-Hết vòng lặp mà không gặp ước nào thì n là 
+Hết vòng lặp mà không gặp ước nào thì n là
 sốnguyên tố
 Khi gặp lệnh return, hàm kết thúc ngay và trảgiá trịvềnơi gọi hàm, vòng lặp đang chạy cũng dừng
 theo. Vì vậy không cần biến snt như cách viết ởphần câu lệnh lặp.
@@ -536,7 +536,7 @@ return 0;
 }
 Output
 2 3 5 7 11 13 17 19 23 29
-Hàm trả về bool nên có thể đặt thẳng vào 
+Hàm trả về bool nên có thể đặt thẳng vào
 điều kiện của lệnh if
 
 Lập trình cơ bản, 2026 - 2027
@@ -579,14 +579,14 @@ return 0;
 }
 Output
 6 28 496
-Viết hàm một lần, gọi lại nhiều lần với các giá 
+Viết hàm một lần, gọi lại nhiều lần với các giá
 trị n khác nhau
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Hàm tính ước chung lớn nhất
 int uocChungLonNhat(int a, int b) {
-while (b != 0) {
+while (b!= 0) {
 int r = a % b;
 a = b;
 b = r;
@@ -604,7 +604,7 @@ Hàm tính ước chung lớn nhất
 #include <iostream>
 using namespace std;
 int uocChungLonNhat(int a, int b) {
-while (b != 0) {
+while (b!= 0) {
 int r = a % b;
 a = b;
 b = r;
@@ -621,7 +621,7 @@ Output
 6
 12 18
 a và b của hàm bịgán lại
-a và b trong main vẫn là 12 và 18 vì hàm chỉ 
+a và b trong main vẫn là 12 và 18 vì hàm chỉ
 nhận bản sao (truyền tham trị)
 
 Lập trình cơ bản, 2026 - 2027

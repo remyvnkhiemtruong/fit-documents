@@ -5,17 +5,17 @@ Nguyễn Ngọc Phú Tỷ
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Trong C++, nhập xuất dữ liệu được thực hiện bằng đối tượng cin và cout trong thư viện iostream. 
-cin dùng toán tử “>>” để nhập dữ liệu, cout dùng toán tử “<<” để xuất dữ liệu. 
+Trong C++, nhập xuất dữ liệu được thực hiện bằng đối tượng cin và cout trong thư viện iostream.
+cin dùng toán tử “>>” để nhập dữ liệu, cout dùng toán tử “<<” để xuất dữ liệu.
 #include <iostream>
 using namespace std;
-int main() { 
+int main() {
   int a, b;
   cin >> a >> b;
   cout << a + b;
   return 0;
 }
-Thư viện iostream dùng để nhập xuất 
+Thư viện iostream dùng để nhập xuất
 Dùng cin để nhập vào a và b từ bàn phím
 Dùng cout để xuất giá trị a + b ra màn hình
 Nhập xuất cơ bản
@@ -45,7 +45,7 @@ int main() {
 Output
 Xin chao,
 Sinh vien K52.
-Du ng đo i tươ ng endl trong thư vie n iostream đe xuống dòng. 
+Du ng đo i tươ ng endl trong thư vie n iostream đe xuống dòng.
 Nhập xuất cơ bản
 
 Lập trình cơ bản, 2026 - 2027
@@ -60,12 +60,12 @@ int main() {
 Output
 Xin chao,
 Sinh vien K52.
-Du ng ký tự'\n' đe xuống dòng. 
+Du ng ký tự'\n' đe xuống dòng.
 Nhập xuất cơ bản
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-Ký tự điều khiển là những ký tựđặc biệt không hiển thịtrực tiếp, nhưng lại có tác dụng định 
+Ký tự điều khiển là những ký tựđặc biệt không hiển thịtrực tiếp, nhưng lại có tác dụng định
 dạng (như xuống dòng, tab,...) trong văn bản đầu ra. Bảng dưới đây ví dụ một số ký tự điều khiển.
 Ký hiệu
 Tác dụng
@@ -82,13 +82,13 @@ In ra dấu ' trong chuỗi
 \"
 In ra dấu " trong chuỗi
 \?
-In ra dấu ? trong chuỗi
+In ra dấu? trong chuỗi
 Ký tự điều khiển
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Trong C++, thư viện toán học chuẩn là <cmath> (trước đây là <math.h> trong ngôn ngữ C).
-Đe sư  du ng, ca n khai báo thư viện ba ng ca ch #include <cmath>. Dươ i đa y la  mo t so  hàm toán 
+Đe sư du ng, ca n khai báo thư viện ba ng ca ch #include <cmath>. Dươ i đa y la mo t so hàm toán
 học thông dụng đươ c định nghĩa sẵn trong thư vie n.
 Hàm
 Ý nghĩa
@@ -97,7 +97,7 @@ sqrt(x)
 Hàm tính căn bật hai của x
 sqrt(6) = 2.44949
 pow(x, y)
-Hàm tính xy 
+Hàm tính xy
 pow(2, 3) = 8
 abs(x)
 Hàm tính giá trị tuyệt đối của x
@@ -153,8 +153,8 @@ Thư viện toán học
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Trong C++, thư viện định dạng đầu ra chuẩn là <iomanip>. Thư viện này cung cấp nhiều thao tác
-giúp điều khiển cách dữliệu được in ra màn hình. 
-Đe sư  du ng, ca n khai báo thư viện ba ng ca ch #include <iomanip>. Dươ i đa y la  mo t so  ha m cơ 
+giúp điều khiển cách dữliệu được in ra màn hình.
+Đe sư du ng, ca n khai báo thư viện ba ng ca ch #include <iomanip>. Dươ i đa y la mo t so ha m cơ
 ba n đươ c định nghĩa sẵn trong thư vie n.
 Hàm
 Ý nghĩa
@@ -188,15 +188,15 @@ Nguyễn Ngọc Phú Tỷ
 using namespace std;
 int main() {
   cout << setfill('0');
-  
+
   int id = 3;
   cout << "52.01.103.";
   cout << setw(3) << id << endl;
-  
+
   id = 45;
   cout << "52.01.104.";
   cout << setw(3) << id << endl;
-  
+
   return 0;
 }
 Output
@@ -257,7 +257,7 @@ Output
 h, m, s là giờ, phút, giây, x là số giây cộng thêm
 Hai dấu ':' được đọc vào biến c rồi bỏqua
 Qua 24 giờ thì quay lại từ00:00:00
-h / 10 là chữ số hàng chục, h % 10 là chữ số 
+h / 10 là chữ số hàng chục, h % 10 là chữ số
 hàng đơn vị, nên 9 được in thành 09
 
 Lập trình cơ bản, 2026 - 2027

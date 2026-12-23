@@ -7,8 +7,8 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Mảng là một tập hợp các phần tửcó cùng kiểu dữliệu, được lưu trữliên tiếp trong bộnhớvà
 được truy cập bằng chỉsố.
-Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>]; 
-Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>]; 
+Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>];
+Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>];
 int a[10];
 Khai báo mảng a kiểu int có 10 phần tử
 Chỉ số
@@ -30,10 +30,10 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Mảng là một tập hợp các phần tửcó cùng kiểu dữliệu, được lưu trữliên tiếp trong bộnhớvà
 được truy cập bằng chỉsố.
-Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>]; 
-Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>]; 
+Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>];
+Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>];
 int a[] = {3, 4, 5};
-Khai báo mảng a kiểu int có 3 phần tử là 3, 4 và 5 
+Khai báo mảng a kiểu int có 3 phần tử là 3, 4 và 5
 Chỉ số
 0
 1
@@ -48,10 +48,10 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Mảng là một tập hợp các phần tửcó cùng kiểu dữliệu, được lưu trữliên tiếp trong bộnhớvà
 được truy cập bằng chỉsố.
-Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>]; 
-Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>]; 
+Khai báo mảng một chiều: <kiểu dữ liệu> <tên mảng>[<số phần tử>];
+Khai báo mảng hai chiều: <kiểu dữ liệu> <tên mảng>[<số hàng>][<số cột>];
 int a[10] = {3, 4, 5};
-mảng a có 10 phần tử,  3 phần tử đầu tiên là 3, 4 và 5
+mảng a có 10 phần tử, 3 phần tử đầu tiên là 3, 4 và 5
 Chỉ số
 0
 1
@@ -132,8 +132,8 @@ a
 0
 0
 0
-Truy cập mảng một chiều: <tên mảng>[<chỉ số>] 
-Truy cập mảng hai chiều: <tên mảng>[<chỉ số hàng>][<chỉ số cột>] 
+Truy cập mảng một chiều: <tên mảng>[<chỉ số>]
+Truy cập mảng hai chiều: <tên mảng>[<chỉ số hàng>][<chỉ số cột>]
 Truy cập phần tử trong mảng
 
 Lập trình cơ bản, 2026 - 2027
@@ -170,8 +170,8 @@ a
 0
 0
 0
-Truy cập mảng một chiều: <tên mảng>[<chỉ số>] 
-Truy cập mảng hai chiều: <tên mảng>[<chỉ số hàng>][<chỉ số cột>] 
+Truy cập mảng một chiều: <tên mảng>[<chỉ số>]
+Truy cập mảng hai chiều: <tên mảng>[<chỉ số hàng>][<chỉ số cột>]
 Truy cập phần tử trong mảng
 
 Lập trình cơ bản, 2026 - 2027
@@ -180,8 +180,8 @@ Mảng ký tự dùng để lưu dãy ký tự giống như kiểu string. Mản
 lưu liền nhau trong bộnhớ, kết thúc bằng ký tựđặc biệt '\0' (null character) đểbáo hiệu hết
 chuỗi.
 char c[10];
-Khai báo mảng c lưu được 9 ký tự từ c[0] đến c[8], c[9] là vị trí 
-dành cho ký tự '\0' 
+Khai báo mảng c lưu được 9 ký tự từ c[0] đến c[8], c[9] là vị trí
+dành cho ký tự '\0'
 Mảng ký tự
 
 Lập trình cơ bản, 2026 - 2027
@@ -273,7 +273,7 @@ int main() {
   }
   return 0;
 }
-Nhập số lượng phần tử 
+Nhập số lượng phần tử
 Khai báo mảng
 Nhập giá trị cho từng phần tử
 Xuất giá trị từng phần tử ra màn hình
@@ -332,7 +332,7 @@ Nguyễn Ngọc Phú Tỷ
 using namespace std;
 int main() {
   int a[100], n = 0;
-  
+
   while (cin >> a[n]) {
     n += 1;
   }
@@ -358,8 +358,8 @@ Nguyễn Ngọc Phú Tỷ
 using namespace std;
 int main() {
   int x, a[100], n = 0;
-  
-  while (cin >> x && x != -1) {
+
+  while (cin >> x && x!= -1) {
     a[n] = x;
     n += 1;
   }
@@ -369,7 +369,7 @@ int main() {
   return 0;
 }
 Output
-1 2 3 4 5 6 7 
+1 2 3 4 5 6 7
 Input
 1 2 3 4 5 6 7 -1 8 9 10
 Ví dụ nhập xuất mảng không biết trước số lượng phần tử
@@ -412,7 +412,7 @@ void nhanHai(int a[], int n) {
 int main() {
   int a[] = {3, 7, 4, 1, 5};
   int n = sizeof(a) / sizeof(int);
-  
+
   nhanHai(a, n);
   for (int i = 0; i < n; i++)
     cout << a[i] << ' ';
@@ -422,7 +422,7 @@ Output
 6 14 8 2 10
 Khi truyền mảng, bất kỳthay đổi nào trên mảng
 trong hàm cũng ảnh hưởng đến mảng gốc.
-Tổng số byte của mảng chia cho số byte của 1 
+Tổng số byte của mảng chia cho số byte của 1
 phần tử kết quả là số phần tử của mảng.
 Sử dụng mảng làm tham số trong hàm
 
@@ -430,10 +430,10 @@ Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
 Kỹthuật dùng mảng phụlà một kỹthuật thường được dùng trong các bài toán vềmảng, đếm,
 tìm kiếm, kiểm tra trùng, v.v.
-Mảng phụ la mo t mảng khác đươ c du ng hỗtrợxửlý mảng chính. Ma ng phu thươ ng du ng đe :
-- Đe m so  la n xua t hie n.
-- Đa nh da u pha n tư  đa  xua t hie n.
-- Lưu tra ng tha i: đa tha m, đa xư ly , v.v.
+Mảng phụ la mo t mảng khác đươ c du ng hỗtrợxửlý mảng chính. Ma ng phu thươ ng du ng đe:
+- Đe m so la n xua t hie n.
+- Đa nh da u pha n tư đa xua t hie n.
+- Lưu tra ng tha i: đa tha m, đa xư ly, v.v.
 Kỹ thuật dùng mảng phụ
 
 Lập trình cơ bản, 2026 - 2027
@@ -991,8 +991,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Duyệt từng phần tử a[i].
@@ -1035,8 +1035,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[0] là 3
@@ -1079,8 +1079,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[1] là 1
@@ -1123,8 +1123,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[2] là 3
@@ -1167,8 +1167,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[3] là 5
@@ -1211,8 +1211,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[4] là 1
@@ -1255,8 +1255,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 a[5] là 3
@@ -1299,8 +1299,8 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
@@ -1342,13 +1342,13 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
 cnt[1]
-1 : 2 lan
+1: 2 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027
@@ -1386,13 +1386,13 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
 cnt[2]
-1 : 2 lan
+1: 2 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027
@@ -1430,14 +1430,14 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
 cnt[3]
-1 : 2 lan
-3 : 3 lan
+1: 2 lan
+3: 3 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027
@@ -1475,14 +1475,14 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
 cnt[4]
-1 : 2 lan
-3 : 3 lan
+1: 2 lan
+3: 3 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027
@@ -1520,15 +1520,15 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
 cnt[5]
-1 : 2 lan
-3 : 3 lan
-5 : 1 lan
+1: 2 lan
+3: 3 lan
+5: 1 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027
@@ -1566,14 +1566,14 @@ for (int i = 0; i < n; i++)
 cnt[a[i]]++;
 for (int i = 0; i < m; i++) {
 if (cnt[i] > 0) {
-cout << i << " : ";
-cout << cnt[i] << " lan\n"; 
+cout << i << ": ";
+cout << cnt[i] << " lan\n";
 }
 }
 Bài toán: Cho mảng a[], hãy đếm sốlần mỗi phần tửxuất hiện và in theo thứtựtăng dần giá trị?
-1 : 2 lan
-3 : 3 lan
-5 : 1 lan
+1: 2 lan
+3: 3 lan
+5: 1 lan
 Dạng bài mảng đếm
 
 Lập trình cơ bản, 2026 - 2027

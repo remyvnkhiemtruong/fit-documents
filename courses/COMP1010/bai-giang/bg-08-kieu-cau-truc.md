@@ -5,19 +5,19 @@ Nguyễn Ngọc Phú Tỷ
 
 Lập trình cơ bản, 2026 - 2027
 Nguyễn Ngọc Phú Tỷ
-struct là một kiểu dữliệu tựđịnh nghĩa trong C++, được sửdụng đểnhóm nhiều thành phần 
+struct là một kiểu dữliệu tựđịnh nghĩa trong C++, được sửdụng đểnhóm nhiều thành phần
 với nhau thành một đơn vịduy nhất.
 Kiểu struct hữu ích đểbiểu diễn các đối tượng hay kiểu dữliệu phức tạp ví dụnhư phân số, số
 phức, tọa độOxy, sách, sinh viên,…
-Cú pháp khai báo struct la : 
+Cú pháp khai báo struct la:
 struct <tên struct> {
- 
+
 <kiểu dữ liệu 1> <thành phần 1>;
- 
+
 <kiểu dữ liệu 2> <thành phần 2>;
- 
+
 ...
- 
+
 <kiểu dữ liệu n> <thành phần n>;
 };
 Kiểu cấu trúc
@@ -43,7 +43,7 @@ struct PhanSo {
 };
 struct Matran {
   int dong, cot;
-  int data[50][50]; 
+  int data[50][50];
 };
 struct Node {
   int data;
@@ -161,7 +161,7 @@ void PhanSo::rutGon() {
   mau /= ucln;
 }
 Khai báo hàm bên trong struct
-Định nghĩa hàm đã khai báo bên ngoài struct 
+Định nghĩa hàm đã khai báo bên ngoài struct
 Thành phần hàm trong kiểu cấu trúc
 
 Lập trình cơ bản, 2026 - 2027
@@ -182,7 +182,7 @@ void PhanSo::rutGon() {
   tu /= ucln;
   mau /= ucln;
 }
-Toán tử phạm vi “::” để chỉ ra rằng hàm 
+Toán tử phạm vi “::” để chỉ ra rằng hàm
 rutGon() thuộc về struct PhanSo
 Thành phần hàm trong kiểu cấu trúc
 
@@ -234,7 +234,7 @@ Input
 Output
 1/2 3/4 2/3
 Mỗi phần tử của mảng a là một phân số
-a[i] là phân số thứ i, a[i].tu là tử số của 
+a[i] là phân số thứ i, a[i].tu là tử số của
 phân sốđó
 
 Lập trình cơ bản, 2026 - 2027
@@ -273,7 +273,7 @@ return 0;
 Output
 3/4
 Mảng gồm 3 phân số 1/2, 3/4, 2/3
-Phân số ở vị trí viTri nhỏ hơn a[i] thì nhớ 
+Phân số ở vị trí viTri nhỏ hơn a[i] thì nhớ
 vịtrí i
 
 Lập trình cơ bản, 2026 - 2027
