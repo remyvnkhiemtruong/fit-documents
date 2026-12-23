@@ -1,60 +1,43 @@
 # Chương 1: Giới thiệu Lập trình cơ bản
 
-Hướng dẫn: Nguyễn Ngọc Phú Tỷ
+- **Môn học:** Lập trình cơ bản (2026 – 2027)
+- **Hướng dẫn:** Nguyễn Ngọc Phú Tỷ — Khoa CNTT, Trường Đại học Sư phạm Thành phố Hồ Chí Minh
+- **SĐT / Zalo:** 0364147912
+- **Email:** tynnp.dhsp@gmail.com
 
-Nguyễn Ngọc Phú Tỷ
-Lập trình cơ bản, 2026 - 2027
+## Nội dung môn học
 
-Người hướng dẫn
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Nguyễn Ngọc Phú Tỷ
-Khoa CNTT – Trường Đại học Sư phạm Thành phố Hồ Chí Minh
-SĐT / Zalo: 0364147912
-Email: tynnp.dhsp@gmail.com
+| Buổi | Nội dung |
+| :--- | :--- |
+| Buổi 1 | Nhập xuất và các khái niệm cơ bản |
+| Buổi 2 | Câu lệnh rẽ nhánh, câu lệnh lặp |
+| Buổi 3 | Hàm |
+| Buổi 4 | Mảng |
+| Buổi 5 | Kiểu cấu trúc |
+| Buổi 6 | Giải đề thi |
 
-Nội dung
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Buổi 1. Nhập xuất và các khái niệm cơ bản
-Buổi 2. Câu lệnh rẽ nhánh, câu lệnh lặp
-Buổi 3. Hàm
-Buổi 4. Mảng
-Buổi 5. Kiểu cấu trúc
-Buổi 6. Giải đề thi
+## Học liệu tham khảo
 
-Học liệu tham khảo
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-YouTube Lập trình C++ cơ bản 2023 - Gà Lại Lập Trình
+- **Video bài giảng:**
+  - YouTube: *Lập trình C++ cơ bản 2023 - Gà Lại Lập Trình*
+  - Danh sách phát: *Ôn tập LTCB 2025-2026*
+- **Hệ thống luyện tập trực tuyến:**
+  - VNOI: <https://oj.vnoi.info/>
+  - Codeforces: <https://codeforces.com/>
+- **Kho bài giải tham khảo:**
+  - GitHub: <https://github.com/tynnpdhsp/cp-practice>
 
-Học liệu tham khảo
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Danh sách phát Ôn tập LTCB 2025-2026
+## Môi trường viết code
 
-Học liệu tham khảo
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-https://oj.vnoi.info/
+### Cài đặt trên máy tính (IDE / Editor)
 
-Học liệu tham khảo
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-https://codeforces.com/
+- Dev-C++
+- Visual Studio
+- Visual Studio Code
+- Code::Blocks
 
-Kho bài giải tham khảo
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-https://github.com/tynnpdhsp/cp-practice
+### Trình biên dịch trực tuyến
 
-Môi trường viết code
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Dev-C++
-Visual Studio
-Visual Studio Code
-https://onecompiler.com/cpp
-https://test.upcoder.xyz
-Code::Blocks
-https://www.onlinegdb.com
+- OneCompiler: <https://onecompiler.com/cpp>
+- UPCODER Test: <https://test.upcoder.xyz>
+- OnlineGDB: <https://www.onlinegdb.com>

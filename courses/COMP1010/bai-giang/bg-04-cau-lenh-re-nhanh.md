@@ -1,296 +1,194 @@
 # Chương 4: Câu lệnh rẽ nhánh
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+## Lệnh `if`
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Đie u kie n
-Kho i le nh
-Đu ng
-Sai
+### Lệnh `if` dạng khuyết
+
+```cpp
 if (<Điều kiện>) {
-  // Khối lệnh
+    // Khối lệnh
 }
-Điều kiện la mo t biểu thức co gia tri kie u bool (true/false).
-Ne u đie u kie n đúng (true), thì thư c hie n Khối lệnh trong if.
-Lệnh if dạng khuyết
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-x < 0
-x = -x
-Đu ng
-Sai
+- `Điều kiện` là một biểu thức có giá trị kiểu `bool` (`true`/`false`).
+- Nếu điều kiện đúng (`true`), thì thực hiện `Khối lệnh` trong `if`.
+
+**Ví dụ:**
+
+```cpp
 if (x < 0) {
-  x = -x;
+    x = -x;
 }
-x = -5
-le nh if
-x có giá trị là 5
-x = 6
-le nh if
-x có giá trị là 6
-Lệnh if dạng khuyết
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Đie u kie n
-Kho i le nh 1
-Kho i le nh 2
-Đu ng
-Sai
+- Với `x = -5`: sau lệnh `if`, `x` có giá trị là `5`.
+- Với `x = 6`: sau lệnh `if`, `x` có giá trị là `6`.
+
+### Lệnh `if` dạng đủ
+
+```cpp
 if (<Điều kiện>) {
-  // Khối lệnh 1
+    // Khối lệnh 1
 } else {
-  // Khối lệnh 2
+    // Khối lệnh 2
 }
-Điều kiện la mo t biểu thức co gia tri kie u bool (true/false).
-Ne u đie u kie n đúng (true), thì thư c hie n Khối lệnh 1 trong if.
-Ne u sai (false), thì thư c hie n Khối lệnh 2 trong else.
-Lệnh if dạng đủ
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Đu ng
-Sai
+- `Điều kiện` là một biểu thức có giá trị kiểu `bool` (`true`/`false`).
+- Nếu điều kiện đúng (`true`), thì thực hiện `Khối lệnh 1` trong `if`.
+- Nếu sai (`false`), thì thực hiện `Khối lệnh 2` trong `else`.
+
+**Ví dụ:**
+
+```cpp
 if (a > b) {
-  max = a;
+    max = a;
 } else {
-  max = b;
+    max = b;
 }
-a > b
-max = a
-max = b
-a = 6
-b = 3
-le nh if
-max có giá trị là 6
-a = 2
-b = 7
-le nh if
-max có giá trị là 7
-Lệnh if dạng đủ
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Đie u kie n 1
-Kho i le nh 1
-Đu ng
-Sai
-Đie u kie n 2
-Kho i le nh 2
-Đu ng
-Kho i le nh 3
-Sai
+- Với `a = 6, b = 3`: sau lệnh `if`, `max` có giá trị là `6`.
+- Với `a = 2, b = 7`: sau lệnh `if`, `max` có giá trị là `7`.
+
+### Lệnh `if` dạng lồng nhau
+
+```cpp
 if (<Điều kiện 1>) {
-  // Khối lệnh 1
+    // Khối lệnh 1
 } else if (<Điều kiện 2>) {
-  // Khối lệnh 2
+    // Khối lệnh 2
 } else {
-  // Khối lệnh 3
+    // Khối lệnh 3
 }
-Lệnh if dạng lồng nhau
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-a > b
-cout <<...
-Đu ng
-Sai
-a < b
-cout <<...
-Đu ng
-cout <<...
-Sai
+**Ví dụ:**
+
+```cpp
 if (a > b) {
-  cout << "a lon hon b";
+    cout << "a lon hon b";
 } else if (a < b) {
-  cout << "a be hon b";
+    cout << "a be hon b";
 } else {
-  cout << "a bang b";
+    cout << "a bang b";
 }
-Lệnh if dạng lồng nhau
+```
 
-Sai
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Bie u thư c
-Case 1
-Kho i le nh 1
-Đu ng
-Case 2
-Case n
-Default
-Kho i le nh 2
-Đu ng
-Kho i le nh n
-Đu ng
-Kho i le nh
-Sai
-Sai
-Le nh break
-Le nh break
-Le nh break
-Lệnh switch-case
+## Lệnh `switch-case` và lệnh `break`
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Lệnh break dùng đểthoát khỏi một cấu trúc điều khiển như:
-- Ca u le nh switch-case.
-- Vo ng la p for, while, do-while,...
-Khi gặp lệnh break, chương trì nh se thoát khỏi le nh switch hoa c vo ng la p gần nhất.
-Output
-Quyen sua
-Quyen xem
+### Lệnh `switch-case`
+
+Lệnh `switch-case` đánh giá giá trị của `<biểu thức>`, đối chiếu lần lượt với các nhánh `Case 1`, `Case 2`, ..., `Case n` để thực hiện khối lệnh tương ứng; nếu không khớp nhánh nào thì thực hiện khối lệnh trong `Default`. Mỗi nhánh thường kết thúc bằng lệnh `break` để thoát khỏi cấu trúc `switch`.
+
+### Lệnh `break`
+
+Lệnh `break` dùng để thoát khỏi một cấu trúc điều khiển như:
+- Câu lệnh `switch-case`.
+- Vòng lặp `for`, `while`, `do-while`,...
+
+Khi gặp lệnh `break`, chương trình sẽ thoát khỏi lệnh `switch` hoặc vòng lặp gần nhất.
+
+**Ví dụ 1 (không dùng `break` — các nhánh phía dưới tiếp tục chạy):**
+
+```cpp
 int level = 2;
 switch (level) {
-  case 3:
-    cout << "Quyen xoa\n";
-  case 2:
-    cout << "Quyen sua\n";
-  case 1:
-    cout << "Quyen xem\n";
+    case 3:
+        cout << "Quyen xoa\n";
+    case 2:
+        cout << "Quyen sua\n";
+    case 1:
+        cout << "Quyen xem\n";
 }
-Lệnh break
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Lệnh break dùng đểthoát khỏi một cấu trúc điều khiển như:
-- Ca u le nh switch-case.
-- Vo ng la p for, while, do-while,...
-Khi gặp lệnh break, chương trì nh se thoát khỏi le nh switch hoa c vo ng la p gần nhất.
+Output:
+```text
+Quyen sua
+Quyen xem
+```
+
+**Ví dụ 2 (dùng `break` ở từng `case`):**
+
+```cpp
 int x = 2;
 switch (x) {
-  case 1:
-    cout << "So mot\n"; break;
-  case 2:
-    cout << "So hai\n"; break;
-  case 3:
-    cout << "So ba\n"; break;
-  default:
-    cout << "Khong biet\n";
+    case 1:
+        cout << "So mot\n";
+        break;
+    case 2:
+        cout << "So hai\n";
+        break;
+    case 3:
+        cout << "So ba\n";
+        break;
+    default:
+        cout << "Khong biet\n";
 }
-Output
+```
+
+Output:
+```text
 So hai
-Lệnh break
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Sai
-Đie u kie n
-Bie u thư c 2
-Bie u thư c 1
-Đu ng
-<điều kiện>? <biểu thức 1>: <biểu thức 2>;
-Ne u đie u kie n đúng thì ke t qua la biểu thức 1
-Ne u đie u kie n sai thì ke t qua la biểu thức 2
-Toán tử ba ngôi
+## Toán tử ba ngôi
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Sai
-a > b
-b
-a
-Đu ng
-int max = a > b? a: b;
-a = 6
-b = 3
-max có giá trị là 6
-max = a > b? a: b;
-Toán tử ba ngôi
+```cpp
+<điều kiện> ? <biểu thức 1> : <biểu thức 2>;
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Sốchính phương là sốtựnhiên có căn bậc hai là một sốtựnhiên. Hay nói cách khác, sốchính
-phương là sốtựnhiên có thểbiểu diễn dưới dạng bình phương của một sốnguyên.
-Kiểm tra số chính phương:
-- Tì nh ca n ba c hai k = sqrt(n).
-- La y pha n nguye n cu a k.
-- Kie m tra la i ne u k * k == n thì n la so chì nh phương.
-Số chính phương
+- Nếu điều kiện đúng thì kết quả là `<biểu thức 1>`.
+- Nếu điều kiện sai thì kết quả là `<biểu thức 2>`.
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+**Ví dụ:**
+
+```cpp
+int max = a > b ? a : b;
+```
+
+- Với `a = 6, b = 3`, `max` có giá trị là `6`.
+
+## Ví dụ: Kiểm tra số chính phương
+
+**Số chính phương** là số tự nhiên có căn bậc hai là một số tự nhiên. Hay nói cách khác, số chính phương là số tự nhiên có thể biểu diễn dưới dạng bình phương của một số nguyên.
+
+**Cách kiểm tra số chính phương:**
+- Tính căn bậc hai `k = sqrt(n)`.
+- Lấy phần nguyên của `k`.
+- Kiểm tra lại nếu `k * k == n` thì `n` là số chính phương.
+
+```cpp
 int k = sqrt(n);
 if (k * k == n) {
-  cout << "n la so chinh phuong";
+    cout << "n la so chinh phuong";
 } else {
-  cout << "n không phai so chinh phuong";
+    cout << "n không phai so chinh phuong";
 }
-Số chính phương
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-STT
-Mã bài
-Tên bài
-1
-UEC_021
-Kiểm tra số chẵn hay lẻ
-2
-UEC_022
-Kiểm tra ký tự chữ cái
-3
-UEC_023
-Kiểm tra sốchính phương
-4
-UEC_024
-Trò chơi kéo búa bao
-5
-UEC_025
-Tìm thứ trong tuần
-6
-UEC_026
-Máy tính cơ bản
-7
-UEC_027
-Chữ số hàng trăm
-8
-UEC_028
-Tìm số lớn và nhỏ nhất
-9
-UEC_029
-Kiểm tra năm nhuận
-10
-UEC_030
-Giá vé xem phim
-Bài tập trên trang UPCODER
+## Bài tập trên trang UPCODER
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-STT
-Mã bài
-Tên bài
-11
-UEC_031
-Cộng thêm thời gian
-12
-UEC_032
-Kiểm tra tam giác
-13
-UEC_033
-Ngày của tháng
-14
-UEC_034
-Kiểm tra ngày hợp lệ
-15
-UEC_035
-Xếp loại môn học
-16
-UEC_036
-Tính tiền karaoke
-17
-UEC_037
-Tính tiền điện
-18
-UEC_038
-Thập Can Thập Nhị Chi
-19
-UEC_039
-In tài liệu
-20
-UEC_040
-Giải phương trình bậc nhất
-Bài tập trên trang UPCODER
+| STT | Mã bài | Tên bài |
+| :--- | :--- | :--- |
+| 1 | `UEC_021` | Kiểm tra số chẵn hay lẻ |
+| 2 | `UEC_022` | Kiểm tra ký tự chữ cái |
+| 3 | `UEC_023` | Kiểm tra số chính phương |
+| 4 | `UEC_024` | Trò chơi kéo búa bao |
+| 5 | `UEC_025` | Tìm thứ trong tuần |
+| 6 | `UEC_026` | Máy tính cơ bản |
+| 7 | `UEC_027` | Chữ số hàng trăm |
+| 8 | `UEC_028` | Tìm số lớn và nhỏ nhất |
+| 9 | `UEC_029` | Kiểm tra năm nhuận |
+| 10 | `UEC_030` | Giá vé xem phim |
+| 11 | `UEC_031` | Cộng thêm thời gian |
+| 12 | `UEC_032` | Kiểm tra tam giác |
+| 13 | `UEC_033` | Ngày của tháng |
+| 14 | `UEC_034` | Kiểm tra ngày hợp lệ |
+| 15 | `UEC_035` | Xếp loại môn học |
+| 16 | `UEC_036` | Tính tiền karaoke |
+| 17 | `UEC_037` | Tính tiền điện |
+| 18 | `UEC_038` | Thập Can Thập Nhị Chi |
+| 19 | `UEC_039` | In tài liệu |
+| 20 | `UEC_040` | Giải phương trình bậc nhất |

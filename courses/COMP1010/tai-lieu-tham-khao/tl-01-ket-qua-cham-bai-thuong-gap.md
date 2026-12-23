@@ -1,90 +1,67 @@
 # Các kết quả chấm bài thường gặp
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+*Môn học: Lập trình cơ bản (2026 - 2027) — Giảng viên: Nguyễn Ngọc Phú Tỷ*
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Viết tắt
-Ý nghĩa
-Giải thích
-AC
-Accepted
-Kết quả đúng hoàn toàn
-WA
-Wrong Answer
-Sai kết quả
-CE
-Compiler Error
-Lỗi biên dịch
-RE
-Runtime Error
-Lỗi chạy chương trình
-TLE
-Time Limit Exceeded
-Quá giới hạn thời gian
-MLE
-Memory Limit Exceeded
-Quá giới hạn bộ nhớ
-Kết quả chấm bài thường gặp
+## 1. Tổng hợp các trạng thái chấm bài
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-- Chương trình đã biên dịch thành công và chạy xong, nhưng kết quảoutput không đúng.
-- Sai định dạng output (thiếu khoảng trắng, xuống dòng không đúng, viết sai chữhoa/thường,...).
-- Logic tính toán chưa đúng, hoa c xư ly sai ca c trường hợp biên.
-WA (Wrong Answer) – Sai kết quả
+| Viết tắt | Ý nghĩa | Giải thích |
+| :---: | :--- | :--- |
+| **AC** | Accepted | Kết quả đúng hoàn toàn |
+| **WA** | Wrong Answer | Sai kết quả |
+| **CE** | Compiler Error | Lỗi biên dịch |
+| **RE** | Runtime Error | Lỗi chạy chương trình |
+| **TLE** | Time Limit Exceeded | Quá giới hạn thời gian |
+| **MLE** | Memory Limit Exceeded | Quá giới hạn bộ nhớ |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-- Trình biên dịch không thểbiên dịch mã nguồn thành chương trình thực thi được do có lỗi cú
-pháp hoặc lỗi ngôn ngữ.
-- Mo t so trươ ng hơ p thươ ng ga p:
-+ Sư du ng cu pha p chì co ơ C++11 trở lên, nhưng chấm bằng C++.
-+ Thiếu dấu chấm phẩy “;”.
-+ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư so, ma kho ng #include.
-+ Du ng sai tên hàm, thie u ha m main.
-+ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du int x = “5”.
-+ Truy ca p bie n chưa được khai báo. Vì du int a[n], nhưng chưa khai ba o n.
-+ Go i ha m sai tham số. Vì du pow(5), trong khi ha m pow ca n 2 tham so.
-- Trình biên dịch không thểbiên dịch mã nguồn thành chương trình thực thi được do có lỗi cú
-pháp hoặc lỗi ngôn ngữ.
-- Một sốtrường hợp thường gặp:
-+ Sư du ng cu pha p chì co ơ C++11 trở lên, nhưng chấm bằng C++.
-+ Thiếu dấu chấm phẩy “;”.
-+ Thiếu #include. Du ng ca c ha m cu a thư vie n toa n ho c, la y chì nh xa c chư so, ma kho ng #include.
-+ Du ng sai tên hàm, thie u ha m main.
-+ Khai báo sai kiểu dữ liệu, trươ ng hơ p kho ng e p kie u đươ c. vì du int x = “5”.
-+ Truy ca p bie n chưa được khai báo. Vì du int a[n], nhưng chưa khai ba o n.
-+ Go i ha m sai tham số. Vì du pow(5), trong khi ha m pow ca n 2 tham so.
-CE (Compiler Error) – Lỗi biên dịch
+## 2. Chi tiết từng lỗi thường gặp
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-- Chương trình đã biên dịch thành công, bắt đầu chạy, nhưng gặp lỗi trong quá trình thực thi nên
-bịdừng đột ngột.
-- Một sốtrường hợp thường gặp:
-+ Chia cho 0.
-+ Truy ca p ma ng ngoài phạm vi.
-+ Tràn bộ nhớ (heap/stack), khai ba o ma ng qua lơ n.
-+ Con trỏ null. Vì du int *p = nullptr, *p = 5;
-RE (Runtime Error) – Lỗi chạy chương trình
+### WA (Wrong Answer) – Sai kết quả
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-- Chương trình chạy quá lâu vượt quá thời gian tối đa cho phép trên một test case.
-- Một sốtrường hợp thường gặp:
-+ Vòng lặp vô hạn.
-+ Đệ quy không có điều kiện dừng.
-+ Không dùng cấu trúc dữ liệu hiệu quả.
-TLE (Time Limit Exceeded) – Quá giới hạn thời gian
+- Chương trình đã biên dịch thành công và chạy xong, nhưng kết quả output không đúng.
+- Sai định dạng output (thiếu khoảng trắng, xuống dòng không đúng, viết sai chữ hoa/thường,...).
+- Logic tính toán chưa đúng, hoặc xử lý sai các trường hợp biên.
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-- Chương trình sửdụng vượt quá lượng bộnhớRAM được cho phép trong quá trình chạy.
-- Một sốtrường hợp thường gặp:
-+ Khai báo mảng quá lớn.
-+ Du ng cấu trúc dữ liệu không cần thiết.
-+ Lưu toàn bộinput/output va o bo nhơ.
-+ Tạo mảng trong đệ quy.
-MLE (Memory Limit Exceeded) – Quá giới hạn bộ nhớ
+### CE (Compiler Error) – Lỗi biên dịch
+
+- Trình biên dịch không thể biên dịch mã nguồn thành chương trình thực thi được do có lỗi cú pháp hoặc lỗi ngôn ngữ.
+- Một số trường hợp thường gặp:
+  - Sử dụng cú pháp chỉ có ở C++11 trở lên, nhưng chấm bằng chuẩn C++ cũ hơn.
+  - Thiếu dấu chấm phẩy `;`.
+  - Thiếu `#include` (ví dụ: dùng các hàm của thư viện toán học hoặc định dạng số chữ số chính xác mà không `#include`).
+  - Dùng sai tên hàm, thiếu hàm `main`.
+  - Khai báo sai kiểu dữ liệu, trường hợp không ép kiểu được, ví dụ:
+    ```cpp
+    int x = "5";
+    ```
+  - Truy cập biến chưa được khai báo, ví dụ `int a[n];` nhưng chưa khai báo `n`.
+  - Gọi hàm sai tham số, ví dụ `pow(5)` trong khi hàm `pow` cần 2 tham số.
+
+### RE (Runtime Error) – Lỗi chạy chương trình
+
+- Chương trình đã biên dịch thành công, bắt đầu chạy, nhưng gặp lỗi trong quá trình thực thi nên bị dừng đột ngột.
+- Một số trường hợp thường gặp:
+  - Chia cho `0`.
+  - Truy cập mảng ngoài phạm vi.
+  - Tràn bộ nhớ (heap/stack), khai báo mảng quá lớn.
+  - Con trỏ null, ví dụ:
+    ```cpp
+    int *p = nullptr;
+    *p = 5;
+    ```
+
+### TLE (Time Limit Exceeded) – Quá giới hạn thời gian
+
+- Chương trình chạy quá lâu, vượt quá thời gian tối đa cho phép trên một test case.
+- Một số trường hợp thường gặp:
+  - Vòng lặp vô hạn.
+  - Đệ quy không có điều kiện dừng.
+  - Không dùng cấu trúc dữ liệu hiệu quả.
+
+### MLE (Memory Limit Exceeded) – Quá giới hạn bộ nhớ
+
+- Chương trình sử dụng vượt quá lượng bộ nhớ RAM được cho phép trong quá trình chạy.
+- Một số trường hợp thường gặp:
+  - Khai báo mảng quá lớn.
+  - Dùng cấu trúc dữ liệu không cần thiết.
+  - Lưu toàn bộ input/output vào bộ nhớ.
+  - Tạo mảng trong đệ quy.

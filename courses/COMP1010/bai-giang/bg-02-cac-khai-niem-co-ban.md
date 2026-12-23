@@ -1,505 +1,271 @@
 # Chương 2: Các khái niệm cơ bản
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+## Kiểu dữ liệu cơ bản
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa
-Kiểu dữ liệu
-Kích thước
-Miền giá trị
-Số nguyên
-int
-4 bytes
-–231 đến 231 – 1
-Số nguyên
-long long
-8 bytes
-–263 đến 263 – 1
-Số thực
-chính xác ~ 6-7 chữ số thập phân
-float
-4 bytes
-≈ ±1.2 × 10–38 đến ±3.4 × 1038
-Số thực
-chính xác ~ 15-16 chữ số thập phân
-double
-8 bytes
-≈ ±2.2 × 10–308 đến ±1.8 × 10308
-Ký tự
-char
-1 byte
-–128 đến 127
-Logic
-bool
-1 byte
-false (0) hoặc true (1)
-Kiểu dữ liệu cơ bản
+| Ý nghĩa | Kiểu dữ liệu | Kích thước | Miền giá trị |
+| :--- | :--- | :--- | :--- |
+| Số nguyên | `int` | 4 bytes | $-2^{31}$ đến $2^{31} - 1$ |
+| Số nguyên | `long long` | 8 bytes | $-2^{63}$ đến $2^{63} - 1$ |
+| Số thực (chính xác ~ 6–7 chữ số thập phân) | `float` | 4 bytes | $\approx \pm 1.2 \times 10^{-38}$ đến $\pm 3.4 \times 10^{38}$ |
+| Số thực (chính xác ~ 15–16 chữ số thập phân) | `double` | 8 bytes | $\approx \pm 2.2 \times 10^{-308}$ đến $\pm 1.8 \times 10^{308}$ |
+| Ký tự | `char` | 1 byte | $-128$ đến $127$ |
+| Logic | `bool` | 1 byte | `false` (`0`) hoặc `true` (`1`) |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa
-Toán tử
-Ví dụ (a = 10, b = 3)
-Kết quả
-Cộng
-+
-a + b
-13
-Trừ
-–
-a – b
-7
-Nhân
-*
-a * b
-30
-Chia
-/
-a / b
-3
-Chia lấy dư
-%
-a % b
-1
-Toán tử số học
+## Các loại toán tử
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa
-Toán tử
-Ví dụ (a = 10)
-Kết quả (a)
-Gán
-=
-a = 5
-5
-Cộng rồi gán
-+=
-a += 2
-12
-Trừ rồi gán
-–=
-a -= 1
-9
-Nhân rồi gán
-*=
-a *= 3
-30
-Chia rồi gán
-/=
-a /= 2
-5
-Chia lấy dư rồi gán
-%=
-a %= 4
-2
-Phép toán a += b tương đương a = a + b.
-Toán tử gán
+### Toán tử số học
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa so sánh
-Toán tử
-Ví dụ (a = 5, b = 7)
-Kết quả
-Bằng
-==
-a == b
-false
-Khác
-!=
-a!= b
-true
-Lớn hơn
->
-a > b
-false
-Nhỏ hơn
-<
-a < b
-true
-Lớn hơn hoặc bằng
->=
-a >= b
-false
-Nhỏ hơn hoặc bằng
-<=
-a <= b
-true
-Toán tử quan hệ
+| Ý nghĩa | Toán tử | Ví dụ (`a = 10, b = 3`) | Kết quả |
+| :--- | :--- | :--- | :--- |
+| Cộng | `+` | `a + b` | `13` |
+| Trừ | `-` | `a - b` | `7` |
+| Nhân | `*` | `a * b` | `30` |
+| Chia | `/` | `a / b` | `3` |
+| Chia lấy dư | `%` | `a % b` | `1` |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa
-Toán tử
-Ví dụ (a = true, b = false)
-Kết quả
-Và
-&&
-a && b
-false
-Hoặc
-||
-a || b
-true
-Phủ định
-!
-a && !b
-true
-Toán tử logic
+### Toán tử gán
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ý nghĩa
-Toán tử
-Ví dụ (a = 5)
-Kết quả
-Tăng trước
-++(tên biến)
-b = ++a
-a = 6, b = 6
-Giảm trước
-––(tên biến)
-b = ––a
-a = 4, b = 4
-Tăng sau
-(tên biến)++
-b = a++
-a = 6, b = 5
-Giảm sau
-(tên biến)––
-b = a––
-a = 4, b = 5
-Toán tử nằm trước biến được gọi là dạng tiền số, nằm sau biến được gọi là dạng hậu tố.
-Da ng tiền tố ta ng/gia m gia tri cu a bie n trước khi dùng cho bie u thư c.
-Da ng hậu tố ta ng/gia m gia tri cu a bie n sau khi dùng cho bie u thư c.
-Toán tử tăng/giảm
+| Ý nghĩa | Toán tử | Ví dụ (`a = 10`) | Kết quả (`a`) |
+| :--- | :--- | :--- | :--- |
+| Gán | `=` | `a = 5` | `5` |
+| Cộng rồi gán | `+=` | `a += 2` | `12` |
+| Trừ rồi gán | `-=` | `a -= 1` | `9` |
+| Nhân rồi gán | `*=` | `a *= 3` | `30` |
+| Chia rồi gán | `/=` | `a /= 2` | `5` |
+| Chia lấy dư rồi gán | `%=` | `a %= 4` | `2` |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Từ khóa là các từ được ngôn ngữ lập trình quy định sẵn và sử dụng vào một mục đích cụthể
-trong quá trình viết chương trình. Từ khóa được tạo nên bởi bộ ký tự, các từ khóa đa phần xuất
-phát từ tiếng Anh. Dưới đây là bảng một số từ khóa cơ bản trong C++.
-auto
-delete
-friend
-private
-break
-do
-if
-protected
-case
-double
-inline
-public
-char
-else
-int
-return
-const
-float
-long
-short
-continue
-for
-new
-sizeof
-static
-switch
-void
-while
-Từ khóa
+> **Lưu ý:** Phép toán `a += b` tương đương với `a = a + b` (tương tự cho các toán tử gán kết hợp khác).
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Định danh du ng đe phân biệt các thành phần khác nhau trong mo t chương trì nh. Đi nh danh co
-the la tên hằng, tên biến, tên mảng, tên hàm, tên con trỏ, tên cấu trúc,... đươ c đa t theo quy tắc:
-- Ky tư đầu tiên cu a đi nh danh pha i la một chữ cái hoa c ký tự gạch dưới “_”.
-- Đi nh danh chỉ chứa ký tự số, ký tự chữ cái La Tinh hoa c ký tự gạch dưới.
-- Kho ng đươ c tru ng vơ i từ khóa.
-- Chie u da i tối đa la 1024 ký tự.
-C++ có phân biệt chư hoa va chư thươ ng.
-Định danh
+### Toán tử quan hệ
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Khi viết chương trình, đểlưu trữ các giá trị cần xử lý ta phải sử dụng đến biến. Giá trị cần lưu trữ
-ở đây bao gồm các giá trị đầu vào và các giá trị trung gian trong quá trình tính toán.
-Vie c khai báo biến trong C++ la qua trì nh đặt tên va xác định kiểu dữliệu cho bie n đo.
-Cú pháp khai báo biến la: <kiểu dữ liệu> <tên biến>;
-Ví dụ khai báo biến
-Ý nghĩa
-int tuoi;
-Khai báo biến số nguyên tên tuoi, chưa gán giá trị.
-int namSinh = 2005;
-Khai báo biến số nguyên tên namSinh gán giá trị khởi tạo là 2005.
-int a, b, c;
-Khai báo 3 biến số nguyên tên a, b và c, chưa gán giá trị.
-int p = 1, q = 2;
-Khai báo biến số nguyên p có giá trị là 1 và q có giá trị là 2.
-Khi biến chưa được gán giá trị, no se co gia tri không xác định hay co n go i la giá trịrác.
-Biến
+| Ý nghĩa so sánh | Toán tử | Ví dụ (`a = 5, b = 7`) | Kết quả |
+| :--- | :--- | :--- | :--- |
+| Bằng | `==` | `a == b` | `false` |
+| Khác | `!=` | `a != b` | `true` |
+| Lớn hơn | `>` | `a > b` | `false` |
+| Nhỏ hơn | `<` | `a < b` | `true` |
+| Lớn hơn hoặc bằng | `>=` | `a >= b` | `false` |
+| Nhỏ hơn hoặc bằng | `<=` | `a <= b` | `true` |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Khi viết chương trình, đôi khi chúng ta cần sử dụng một giá trị nào đó không thay đổi trong toàn
-bộ chương trình, khi đó ta cần sử dụng hằng số.
-Cú pháp khai báo hằng la: const <kiểu dữ liệu> <tên hằng> = <giá trị khởi tạo>;
-Ví dụ khai báo hằng
-Ý nghĩa
-const double PI = 3.141592653589793;
-Khai báo hằng số PI tương ứng với giá trị π.
-const double E = 2.718281828459045;
-Khai báo hằng số E tương ứng cơ số log tự nhiên.
-Khi ta thay đổi (gán lại) gia tri cho mo t hằng số trong C++, trình biên dịch sẽbáo lỗi vì ha ng la không
-thể thay đổi sau khi đa khai ba o.
-Hằng
+### Toán tử logic
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ép kiểu dữ liệu la qua trì nh chuyển giá trị tư kiểu dữliệu này sang kiểu dữliệu khác. Thươ ng
-du ng đe đảm bảo kết quả phép toán hoa c lưu trữ đu ng kie u dư lie u mong muo n.
-Co hai loại ép kiểu:
-- Ép kiểu ngầm định: C++ tự động chuyển sang kie u dư lie u ca n thie t.
-- Ép kiểu tường minh: Ta chủ động chuyển đo i kie u dư lie u.
-Ép kiểu dữ liệu
+| Ý nghĩa | Toán tử | Ví dụ (`a = true, b = false`) | Kết quả |
+| :--- | :--- | :--- | :--- |
+| Và | `&&` | `a && b` | `false` |
+| Hoặc | `||` | `a || b` | `true` |
+| Phủ định | `!` | `a && !b` | `true` |
 
+### Toán tử tăng/giảm
+
+| Ý nghĩa | Toán tử | Ví dụ (`a = 5`) | Kết quả |
+| :--- | :--- | :--- | :--- |
+| Tăng trước | `++(tên biến)` | `b = ++a` | `a = 6, b = 6` |
+| Giảm trước | `--(tên biến)` | `b = --a` | `a = 4, b = 4` |
+| Tăng sau | `(tên biến)++` | `b = a++` | `a = 6, b = 5` |
+| Giảm sau | `(tên biến)--` | `b = a--` | `a = 4, b = 5` |
+
+- Toán tử nằm trước biến được gọi là dạng **tiền tố**, nằm sau biến được gọi là dạng **hậu tố**.
+- Dạng **tiền tố** tăng/giảm giá trị của biến **trước** khi dùng cho biểu thức.
+- Dạng **hậu tố** tăng/giảm giá trị của biến **sau** khi dùng cho biểu thức.
+
+## Từ khóa và định danh
+
+### Từ khóa
+
+**Từ khóa** là các từ được ngôn ngữ lập trình quy định sẵn và sử dụng vào một mục đích cụ thể trong quá trình viết chương trình. Từ khóa được tạo nên bởi bộ ký tự, các từ khóa đa phần xuất phát từ tiếng Anh. Dưới đây là bảng một số từ khóa cơ bản trong C++:
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| `auto` | `delete` | `friend` | `private` |
+| `break` | `do` | `if` | `protected` |
+| `case` | `double` | `inline` | `public` |
+| `char` | `else` | `int` | `return` |
+| `const` | `float` | `long` | `short` |
+| `continue` | `for` | `new` | `sizeof` |
+| `static` | `switch` | `void` | `while` |
+
+### Định danh
+
+**Định danh** dùng để phân biệt các thành phần khác nhau trong một chương trình. Định danh có thể là tên hằng, tên biến, tên mảng, tên hàm, tên con trỏ, tên cấu trúc,... được đặt theo quy tắc:
+
+- Ký tự đầu tiên của định danh phải là một chữ cái hoặc ký tự gạch dưới `_`.
+- Định danh chỉ chứa ký tự số, ký tự chữ cái La Tinh hoặc ký tự gạch dưới.
+- Không được trùng với từ khóa.
+- Chiều dài tối đa là 1024 ký tự.
+- C++ có **phân biệt chữ hoa và chữ thường**.
+
+## Biến và hằng
+
+### Biến
+
+Khi viết chương trình, để lưu trữ các giá trị cần xử lý ta phải sử dụng đến **biến**. Giá trị cần lưu trữ ở đây bao gồm các giá trị đầu vào và các giá trị trung gian trong quá trình tính toán.
+
+Việc khai báo biến trong C++ là quá trình đặt tên và xác định kiểu dữ liệu cho biến đó.
+
+- **Cú pháp khai báo biến:** `<kiểu dữ liệu> <tên biến>;`
+
+| Ví dụ khai báo biến | Ý nghĩa |
+| :--- | :--- |
+| `int tuoi;` | Khai báo biến số nguyên tên `tuoi`, chưa gán giá trị. |
+| `int namSinh = 2005;` | Khai báo biến số nguyên tên `namSinh` gán giá trị khởi tạo là `2005`. |
+| `int a, b, c;` | Khai báo 3 biến số nguyên tên `a`, `b` và `c`, chưa gán giá trị. |
+| `int p = 1, q = 2;` | Khai báo biến số nguyên `p` có giá trị là `1` và `q` có giá trị là `2`. |
+
+> **Lưu ý:** Khi biến chưa được gán giá trị, nó sẽ có giá trị không xác định hay còn gọi là **giá trị rác**.
+
+### Hằng
+
+Khi viết chương trình, đôi khi chúng ta cần sử dụng một giá trị nào đó không thay đổi trong toàn bộ chương trình, khi đó ta cần sử dụng **hằng số**.
+
+- **Cú pháp khai báo hằng:** `const <kiểu dữ liệu> <tên hằng> = <giá trị khởi tạo>;`
+
+| Ví dụ khai báo hằng | Ý nghĩa |
+| :--- | :--- |
+| `const double PI = 3.141592653589793;` | Khai báo hằng số `PI` tương ứng với giá trị $\pi$. |
+| `const double E = 2.718281828459045;` | Khai báo hằng số `E` tương ứng cơ số log tự nhiên. |
+
+> **Lưu ý:** Khi ta thay đổi (gán lại) giá trị cho một hằng số trong C++, trình biên dịch sẽ báo lỗi vì hằng là không thể thay đổi sau khi đã khai báo.
+
+## Ép kiểu dữ liệu
+
+**Ép kiểu dữ liệu** là quá trình chuyển giá trị từ kiểu dữ liệu này sang kiểu dữ liệu khác. Thường dùng để đảm bảo kết quả phép toán hoặc lưu trữ đúng kiểu dữ liệu mong muốn.
+
+Có hai loại ép kiểu:
+- **Ép kiểu ngầm định:** C++ tự động chuyển sang kiểu dữ liệu cần thiết.
+- **Ép kiểu tường minh:** Ta chủ động chuyển đổi kiểu dữ liệu.
+
+### Ép kiểu số thực và số nguyên
+
+Khi gán một giá trị kiểu `double` cho biến có kiểu `int`, C++ sẽ ép kiểu ngầm định từ `double` sang `int`, khiến phần thập phân bị mất:
+
+```cpp
 double sum = 3.59;
-int gpa = sum;
-gpa có giá trị là 3
-Khi ga n mo t gia tri kie u double cho bie n co kie u int, C++ se ép kiểu ngầm định tư double sang int.
-Khie n phần thập phân bị mất.
-double sum = 3.59;
-double gpa = sum;
-gpa có giá trị là 3.59
-Ép kiểu dữ liệu
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+int gpa = sum;      // gpa có giá trị là 3
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+```cpp
+double sum = 3.59;
+double gpa = sum;   // gpa có giá trị là 3.59
+```
+
+Kết quả của phép chia một số nguyên cho một số nguyên là một số nguyên. Muốn nhận được kết quả số thực thì trong biểu thức phải có ít nhất một số thực:
+
+```cpp
 int a = 5;
 int b = 2;
 double c;
-c = a / b
-c có giá trị là 2
-Ke t qua cu a phép chia mo t số nguyên cho một số nguyên la mo t sốnguyên. Muo n nha n đươ c kết quả
-số thực thì trong bie u thư c pha i co ì t nha t mo t số thực.
+c = a / b;          // c có giá trị là 2
+```
+
+Các cách để nhận được kết quả số thực (`2.5`):
+
+```cpp
 double a = 5;
 int b = 2;
 double c;
-c = a / b
-c có giá trị là 2.5
+c = a / b;          // c có giá trị là 2.5
+```
+
+```cpp
 int a = 5;
 int b = 2;
 double c;
-c = (double) a / b
-c có giá trị là 2.5
+c = (double)a / b;  // c có giá trị là 2.5
+```
+
+```cpp
 int a = 5;
 int b = 2;
 double c;
-c = 1.0 * a / b
-c có giá trị là 2.5
-Ép kiểu dữ liệu
+c = 1.0 * a / b;    // c có giá trị là 2.5
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Kiểu char dùng để lưu trữ các ký tựđơn lẻ. Ký tự bao gồm các ký tự chữ cái, ký tự chữ số và các
-ký tự đặc biệt (tất cả có 256 ký tự). Ký tự phải được đặt trong cặp dấu nháy đơn.
-Gia tri tương ư ng cu a ca c ky tư đươ c bie u die n trong ma y tì nh da ng mã ASCII (American Standard
-Code for Information Interchange).
-Decimal
-Char
-48
-0
-49
-1
-...
-...
-57
-9
-Decimal
-Char
-65
-A
-66
-B
-...
-...
-90
-Z
-Decimal
-Char
-97
-a
-98
-b
-...
-...
-122
-z
-Ép kiểu dữ liệu
+### Kiểu `char` và bảng mã ASCII
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Ép kiểu dữ liệu
+Kiểu `char` dùng để lưu trữ các ký tự đơn lẻ. Ký tự bao gồm các ký tự chữ cái, ký tự chữ số và các ký tự đặc biệt (tất cả có 256 ký tự). Ký tự phải được đặt trong cặp dấu nháy đơn `' '`.
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Decimal
-Char
-48
-0
-49
-1
-...
-...
-57
-9
-Decimal
-Char
-65
-A
-66
-B
-...
-...
-90
-Z
-Decimal
-Char
-97
-a
-98
-b
-...
-...
-122
-z
-char c = 97;
-c có giá trị là 'a'
-int a = 'A';
-a có giá trị là 65
-Ép kiểu dữ liệu
+Giá trị tương ứng của các ký tự được biểu diễn trong máy tính dạng **mã ASCII** (*American Standard Code for Information Interchange*).
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Decimal
-Char
-48
-0
-49
-1
-...
-...
-57
-9
-Decimal
-Char
-65
-A
-66
-B
-...
-...
-90
-Z
-Decimal
-Char
-97
-a
-98
-b
-...
-...
-122
-z
-c = 'e'
-c -= 32;
-c có giá trị là 'E'
-c = 'U'
-c += 32;
-c có giá trị là 'u'
-c = '3'
-c -= 48;
-(int) c có giá trị là 3
-Biến đổi ký tự
+| Nhóm ký tự | Decimal | Char |
+| :--- | :--- | :--- |
+| Chữ số (`0` – `9`) | `48`, `49`, ..., `57` | `'0'`, `'1'`, ..., `'9'` |
+| Chữ hoa (`A` – `Z`) | `65`, `66`, ..., `90` | `'A'`, `'B'`, ..., `'Z'` |
+| Chữ thường (`a` – `z`) | `97`, `98`, ..., `122` | `'a'`, `'b'`, ..., `'z'` |
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-c = 'e'
-c -= 32;
-c = 'U'
-c += 32;
-c = '3'
-c -= 48;
-- Để chuyển một ký tựchữsố ('0' đến '9') thành giá trịsốnguyên tương ứng (0 đến 9), ta lấy
-ký tự đó trừ cho ký tự '0', hay trừ đi 48.
-- Đe chuye n ky tư chữhoa tha nh chữthường, ta cộng thêm 32 va o ky tư đo.
-- Đe chuye n ky tư chữthường tha nh chữhoa, ta trừ đi 32 va o ky tư đo.
-c có giá trị là 'E'
-c có giá trị là 'u'
-(int) c có giá trị là 3
-Biến đổi ký tự
+Ví dụ chuyển đổi giữa `char` và `int`:
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Giá trị gốc
-Giá trị sau khi ép sang kiểu bool
-0
-false
-0.0
-false
-NULL
-false
-Bất kỳ giá trị khác 0
-true
-Khi chuye n mo t giá trị bất kỳ sang kie u bool, bất kỳgiá trịnào khác 0 đe u se bi e p sang gia tri
-true, ngược lại se la false. Ca kie u dư lie u so nguye n, so thư c, con tro, ky tư, v.v. đe u co the e p sang
-kie u bool.
-Ép kiểu dữ liệu
+```cpp
+char c = 97;        // c có giá trị là 'a'
+int a = 'A';        // a có giá trị là 65
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+### Biến đổi ký tự
+
+- Để chuyển một ký tự chữ số (`'0'` đến `'9'`) thành giá trị số nguyên tương ứng (`0` đến `9`), ta lấy ký tự đó trừ cho ký tự `'0'`, hay trừ đi `48`.
+- Để chuyển ký tự chữ hoa thành chữ thường, ta cộng thêm `32` vào ký tự đó.
+- Để chuyển ký tự chữ thường thành chữ hoa, ta trừ đi `32` vào ký tự đó.
+
+```cpp
+char c = 'e';
+c -= 32;            // c có giá trị là 'E'
+
+c = 'U';
+c += 32;            // c có giá trị là 'u'
+
+c = '3';
+c -= 48;            // (int)c có giá trị là 3
+```
+
+### Ép kiểu sang `bool`
+
+Khi chuyển một giá trị bất kỳ sang kiểu `bool`, bất kỳ giá trị nào khác `0` đều sẽ bị ép sang giá trị `true`, ngược lại sẽ là `false`. Cả kiểu dữ liệu số nguyên, số thực, con trỏ, ký tự, v.v. đều có thể ép sang kiểu `bool`.
+
+| Giá trị gốc | Giá trị sau khi ép sang kiểu `bool` |
+| :--- | :--- |
+| `0` | `false` |
+| `0.0` | `false` |
+| `NULL` | `false` |
+| Bất kỳ giá trị khác `0` | `true` |
+
+## Cấu trúc chương trình C++
+
+```cpp
+// Phần khai báo
 #include <iostream>
 using namespace std;
-int main() {
-// Lệnh chương trình
-return 0;
-}
-Phần khai báo
-Phần thân chương trình
-Mo i chương trì nh co the co nhie u ha m, tuy nhie n chì có một và chỉmột hàm main().
-Ha m main() la nơi ma chương trì nh C++ bắt đầu chạy.
-Cấu trúc chương trình
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
-Mỗi câu lệnh trong C++ nhằm thực hiện một mục đích cụ thể nào đó do C++ quy định. Câu lệnh
-được tạo nên bởi các từ khóa. Một câu lệnh có thể được viết trên một hoặc nhiều dòng. Mỗi câu
-lệnh kết thúc bằng dấu chấm phẩy “;”.
-Khối lệnh là một nhóm các câu lệnh được gom lại với nhau bằng cặp dấu ngoặc nhọn “{ }”, giúp
-nhiều câu lệnh hoạt động như một đơn vịduy nhất, đặc biệt dùng trong cấu trúc rẽnhánh, vòng
-lặp, hàm, v.v.
-Trong C++ co hai ca ch đe chú thích, go m chu thì ch tre n một dòng va chu thì ch tre n nhiều dòng:
-- Chu thì ch tre n một dòng ba t đa u tư ca p da u xo “//” cho đe n cuo i do ng.
-- Chu thì ch tre n nhiều dòng ba t đa u “/*” va ke t thu c ba ng “*/”.
-Câu lệnh và chú thích
+// Phần thân chương trình
+int main() {
+    // Lệnh chương trình
+    return 0;
+}
+```
 
-Lập trình cơ bản, 2026 - 2027
-Nguyễn Ngọc Phú Tỷ
+- Mỗi chương trình có thể có nhiều hàm, tuy nhiên chỉ có **một và chỉ một** hàm `main()`.
+- Hàm `main()` là nơi mà chương trình C++ bắt đầu chạy.
+
+## Câu lệnh và chú thích
+
+- **Câu lệnh:** Mỗi câu lệnh trong C++ nhằm thực hiện một mục đích cụ thể nào đó do C++ quy định. Câu lệnh được tạo nên bởi các từ khóa. Một câu lệnh có thể được viết trên một hoặc nhiều dòng. Mỗi câu lệnh kết thúc bằng dấu chấm phẩy `;`.
+- **Khối lệnh:** Là một nhóm các câu lệnh được gom lại với nhau bằng cặp dấu ngoặc nhọn `{ }`, giúp nhiều câu lệnh hoạt động như một đơn vị duy nhất, đặc biệt dùng trong cấu trúc rẽ nhánh, vòng lặp, hàm, v.v.
+- **Chú thích:** Trong C++ có hai cách để chú thích:
+  - **Chú thích trên một dòng:** bắt đầu từ cặp dấu xổ `//` cho đến cuối dòng.
+  - **Chú thích trên nhiều dòng:** bắt đầu bằng `/*` và kết thúc bằng `*/`.
+
+```cpp
 int main() {
-  // Dòng chú thích
-  return 0;
+    // Dòng chú thích
+    return 0;
 }
+```
+
+```cpp
 int main() {
-  /*
-  Dòng chú thích 1
-  Dòng chú thích 2
-...
-  */
-  return 0;
+    /*
+    Dòng chú thích 1
+    Dòng chú thích 2
+    ...
+    */
+    return 0;
 }
-Câu lệnh và chú thích
+```
