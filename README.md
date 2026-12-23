@@ -2,6 +2,7 @@
 
 ![Majors](https://img.shields.io/badge/Ngành_đào_tạo-3-blue)
 ![Courses](https://img.shields.io/badge/Học_phần-148-brightgreen)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 ![PRs Welcome](https://img.shields.io/badge/Đóng_góp-PRs_Welcome-orange)
 
 **FIT Documents** là kho lưu trữ mở tổng hợp tài liệu học tập (đề cương chi tiết, bài giảng, bài tập, đề thi, giáo trình tham khảo) dành cho sinh viên thuộc **3 ngành đào tạo**:
@@ -138,6 +139,6 @@ Mọi đóng góp từ sinh viên, cựu sinh viên và giảng viên đều đ�
 
 ## 7. Lưu ý sử dụng & bản quyền
 
-- Toàn bộ tài liệu trong kho lưu trữ này được chia sẻ nhằm **mục đích học tập và tham khảo phi thương mại**.
+- Toàn bộ tài liệu trong kho lưu trữ này được chia sẻ theo giấy phép **[CC BY-NC-SA 4.0](./LICENSE)** nhằm **mục đích học tập và tham khảo phi thương mại**.
 - Vui lòng tôn trọng bản quyền của tác giả, giảng viên và nhà xuất bản. Nếu có tài liệu nào vi phạm bản quyền hoặc cần gỡ bỏ theo yêu cầu của giảng viên/tác giả, vui lòng tạo **Issue** để quản trị viên xử lý kịp thời.
 - Khuyến khích sinh viên sử dụng bài tập mẫu và đề thi cũ để ôn luyện, hiểu bản chất vấn đề thay vì sao chép thụ động.
