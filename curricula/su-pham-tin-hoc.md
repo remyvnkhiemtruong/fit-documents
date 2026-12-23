@@ -13,7 +13,6 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 | 5 | [`POLI1903`](../courses/POLI1903/) | Pháp luật đại cương | 2 | Bắt buộc |
 | 6 | [`POLI2001`](../courses/POLI2001/) | Triết học Mác - Lênin | 3 | Bắt buộc |
 | 7 | [`PSYC1001`](../courses/PSYC1001/) | Tâm lý học đại cương | 2 | Bắt buộc |
-| 8 | [`PHYL2401`](../courses/PHYL2401/) | Giáo dục thể chất 1 (Thể dục - Điền kinh) | 1 | Tự chọn |
 
 ## Học kỳ 2
 
@@ -25,11 +24,9 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 | 4 | [`POLI2003`](../courses/POLI2003/) | Chủ nghĩa xã hội khoa học | 2 | Bắt buộc |
 | 5 | [`PSYC2802`](../courses/PSYC2802/) | Tâm lý học giáo dục | 4 | Bắt buộc |
 | 6 | [`COMP1810`](../courses/COMP1810/) | Trí tuệ nhân tạo trong giáo dục | 2 | Tự chọn |
-| 7 | [`DOMS0`](../courses/DOMS0/) | Giáo dục đời sống | 2 | Tự chọn |
-| 8 | [`EDUC2801`](../courses/EDUC2801/) | Phương pháp học tập hiệu quả | 2 | Tự chọn |
-| 9 | [`PHYL2`](../courses/PHYL2/) | Giáo dục Thể chất 2 | 1 | Tự chọn |
-| 10 | [`PSYC1493`](../courses/PSYC1493/) | Kỹ năng thích ứng và giải quyết vấn đề | 2 | Tự chọn |
-| 11 | [`PSYC2801`](../courses/PSYC2801/) | Kỹ năng làm việc nhóm và tư duy sáng tạo | 2 | Tự chọn |
+| 7 | [`EDUC2801`](../courses/EDUC2801/) | Phương pháp học tập hiệu quả | 2 | Tự chọn |
+| 8 | [`PSYC1493`](../courses/PSYC1493/) | Kỹ năng thích ứng và giải quyết vấn đề | 2 | Tự chọn |
+| 9 | [`PSYC2801`](../courses/PSYC2801/) | Kỹ năng làm việc nhóm và tư duy sáng tạo | 2 | Tự chọn |
 
 ## Học kỳ 3
 
@@ -40,7 +37,6 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 | 3 | [`COMP1701`](../courses/COMP1701/) | Lý thuyết đồ thị và ứng dụng | 3 | Bắt buộc |
 | 4 | [`EDUC2802`](../courses/EDUC2802/) | Giáo dục học | 4 | Bắt buộc |
 | 5 | [`POLI2005`](../courses/POLI2005/) | Tư tưởng Hồ Chí Minh | 2 | Bắt buộc |
-| 6 | [`PHYL3`](../courses/PHYL3/) | Giáo dục Thể chất 3 | 1 | Tự chọn |
 
 ## Học kỳ 4
 

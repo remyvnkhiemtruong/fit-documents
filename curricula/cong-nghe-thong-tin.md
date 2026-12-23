@@ -13,7 +13,6 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 | 5 | [`POLI1903`](../courses/POLI1903/) | Pháp luật đại cương | 2 | Bắt buộc | 20 | 20 |  | POLI |
 | 6 | [`POLI2001`](../courses/POLI2001/) | Triết học Mác - Lênin | 3 | Bắt buộc | 60 |  |  | POLI |
 | 7 | [`PSYC1001`](../courses/PSYC1001/) | Tâm lý học đại cương | 2 | Bắt buộc | 20 | 20 |  | PSYC |
-| 8 | [`PHYL2401`](../courses/PHYL2401/) | Giáo dục thể chất 1 (Thể dục - Điền kinh)(*) | 1 | Tự chọn | 2 | 26 |  | PHYL |
 
 ## Học kỳ 2
 
@@ -21,13 +20,11 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 |---:|---|---|---:|---|---:|---:|---|---|
 | 1 | [`COMP1013`](../courses/COMP1013/) | Lập trình nâng cao | 3 | Bắt buộc | 60 |  | [COMP1010](../courses/COMP1010/) | COMP |
 | 2 | [`COMP1017`](../courses/COMP1017/) | Lập trình hướng đối tượng | 3 | Bắt buộc | 60 |  | [COMP1010](../courses/COMP1010/) | COMP |
-| 3 | [`PHYL2`](../courses/PHYL2/) | Giáo dục Thể chất 2(*) | 1 | Bắt buộc | 2 | 26 |  | PHYL |
-| 4 | [`POLI2002`](../courses/POLI2002/) | Kinh tế chính trị học Mác - Lênin | 2 | Bắt buộc | 20 |  | [POLI2001](../courses/POLI2001/) | POLI |
-| 5 | [`POLI2003`](../courses/POLI2003/) | Chủ nghĩa xã hội khoa học | 2 | Bắt buộc | 40 |  | [POLI2001](../courses/POLI2001/) | POLI |
-| 6 | [`DOMS0`](../courses/DOMS0/) | Giáo dục đời sống | 2 | Tự chọn | 50 |  |  | DOMS |
-| 7 | [`EDUC2801`](../courses/EDUC2801/) | Phương pháp học tập hiệu quả | 2 | Tự chọn | 20 | 10 |  | EDUC |
-| 8 | [`PSYC1493`](../courses/PSYC1493/) | Kỹ năng thích ứng và giải quyết vấn đề | 2 | Tự chọn | 20 | 10 |  | PSYC |
-| 9 | [`PSYC2801`](../courses/PSYC2801/) | Kỹ năng làm việc nhóm và tư duy sáng tạo | 2 | Tự chọn | 20 | 10 |  | PSYC |
+| 3 | [`POLI2002`](../courses/POLI2002/) | Kinh tế chính trị học Mác - Lênin | 2 | Bắt buộc | 20 |  | [POLI2001](../courses/POLI2001/) | POLI |
+| 4 | [`POLI2003`](../courses/POLI2003/) | Chủ nghĩa xã hội khoa học | 2 | Bắt buộc | 40 |  | [POLI2001](../courses/POLI2001/) | POLI |
+| 5 | [`EDUC2801`](../courses/EDUC2801/) | Phương pháp học tập hiệu quả | 2 | Tự chọn | 20 | 10 |  | EDUC |
+| 6 | [`PSYC1493`](../courses/PSYC1493/) | Kỹ năng thích ứng và giải quyết vấn đề | 2 | Tự chọn | 20 | 10 |  | PSYC |
+| 7 | [`PSYC2801`](../courses/PSYC2801/) | Kỹ năng làm việc nhóm và tư duy sáng tạo | 2 | Tự chọn | 20 | 10 |  | PSYC |
 
 ## Học kỳ 3
 
@@ -38,8 +35,7 @@ Danh sách toàn bộ học phần theo từng học kỳ. Nhấn vào mã học
 | 3 | [`COMP1018`](../courses/COMP1018/) | Cơ sở dữ liệu | 3 | Bắt buộc | 60 |  | [COMP1010](../courses/COMP1010/) | COMP |
 | 4 | [`COMP1501`](../courses/COMP1501/) | Xác suất thống kê và ứng dụng | 3 | Bắt buộc | 45 |  |  | COMP |
 | 5 | [`COMP1701`](../courses/COMP1701/) | Lý thuyết đồ thị và ứng dụng | 3 | Bắt buộc | 45 |  |  | COMP |
-| 6 | [`PHYL3`](../courses/PHYL3/) | Giáo dục Thể chất 3(*) | 1 | Bắt buộc | 2 | 26 |  | PHYL |
-| 7 | [`POLI2005`](../courses/POLI2005/) | Tư tưởng Hồ Chí Minh | 2 | Bắt buộc | 40 |  | [POLI2003](../courses/POLI2003/) | POLI |
+| 6 | [`POLI2005`](../courses/POLI2005/) | Tư tưởng Hồ Chí Minh | 2 | Bắt buộc | 40 |  | [POLI2003](../courses/POLI2003/) | POLI |
 
 ## Học kỳ 4
 

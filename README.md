@@ -2,11 +2,11 @@
 
 Kho lưu trữ tài liệu học tập (đề cương, bài giảng, bài tập, đề thi, tài liệu tham khảo) cho các học phần thuộc 3 ngành:
 
-1. **[Công nghệ Thông tin (K527480201)](./curricula/cong-nghe-thong-tin.md)** (80 học phần)
-2. **[Sư phạm Tin học](./curricula/su-pham-tin-hoc.md)** (55 học phần)
-3. **[Công nghệ Giáo dục](./curricula/cong-nghe-giao-duc.md)** (67 học phần)
+1. **[Công nghệ Thông tin (K527480201)](./curricula/cong-nghe-thong-tin.md)** (76 học phần)
+2. **[Sư phạm Tin học](./curricula/su-pham-tin-hoc.md)** (51 học phần)
+3. **[Công nghệ Giáo dục](./curricula/cong-nghe-giao-duc.md)** (63 học phần)
 
-Tổng cộng: **152 học phần duy nhất** (các học phần học chung giữa nhiều ngành được gom vào cùng một thư mục để tránh trùng lặp).
+Tổng cộng: **148 học phần duy nhất** (các học phần học chung giữa nhiều ngành được gom vào cùng một thư mục để tránh trùng lặp).
 
 ## Cấu trúc thư mục
 
