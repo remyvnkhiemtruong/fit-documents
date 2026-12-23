@@ -473,26 +473,26 @@ else
 
 | STT | Mã bài | Tên bài |
 | :--- | :--- | :--- |
-| 1 | `UEC_041` | Tổng chẵn lẻ |
-| 2 | `UEC_042` | Tính lũy thừa |
-| 3 | `UEC_043` | Bảng cửu chương |
-| 4 | `UEC_044` | Đếm số và tổng số |
-| 5 | `UEC_045` | Đổi cơ số 10 sang 2 |
-| 6 | `UEC_046` | Tìm số đảo ngược |
-| 7 | `UEC_047` | Kiểm tra số đối xứng |
-| 8 | `UEC_048` | Xây dựng số |
-| 9 | `UEC_049` | Tìm chữ số |
-| 10 | `UEC_050` | Tính dân số |
-| 11 | `UEC_051` | Ước chung lớn nhất |
-| 12 | `UEC_052` | Bội chung nhỏ nhất |
-| 13 | `UEC_053` | Ước số nguyên |
-| 14 | `UEC_054` | Dãy số Fibonacci |
-| 15 | `UEC_055` | Kiểm tra số hoàn hảo |
-| 16 | `UEC_056` | Kiểm tra số nguyên tố |
-| 17 | `UEC_057` | Kiểm tra cặp số bạn bè |
-| 18 | `UEC_058` | Kiểm tra cặp số nguyên tố cùng nhau |
-| 19 | `UEC_059` | Kiểm tra số Armstrong |
-| 20 | `UEC_060` | Phân tích thừa số nguyên tố |
+| 1 | `[UEC_041](https://test.upcoder.xyz/index.php/problems/submit/4466/4096e63f146955bf7fd349f51b67568c/T%E1%BB%95ng_ch%E1%BA%B5n_l%E1%BA%BB)` | Tổng chẵn lẻ |
+| 2 | `[UEC_042](https://test.upcoder.xyz/index.php/problems/submit/4467/d3a1465f7df11ca760f631ac4e417f55/T%C3%ADnh_l%C5%A9y_th%E1%BB%ABa)` | Tính lũy thừa |
+| 3 | `[UEC_043](https://test.upcoder.xyz/index.php/problems/submit/4468/0293eb16431e99ab07ff36ea247a9c38/B%E1%BA%A3ng_c%E1%BB%ADu_ch%C6%B0%C6%A1ng)` | Bảng cửu chương |
+| 4 | `[UEC_044](https://test.upcoder.xyz/index.php/problems/submit/4469/1675e5b024cc8e3797ad1123d7b2df7d/%C4%90%E1%BA%BFm_s%E1%BB%91_v%C3%A0_t%E1%BB%95ng_s%E1%BB%91)` | Đếm số và tổng số |
+| 5 | `[UEC_045](https://test.upcoder.xyz/index.php/problems/submit/4470/cca1bc126b1c61b03f0613ce64cf2efd/%C4%90%E1%BB%95i_c%C6%A1_s%E1%BB%91_10_sang_2)` | Đổi cơ số 10 sang 2 |
+| 6 | `[UEC_046](https://test.upcoder.xyz/index.php/problems/submit/4471/f91e79c6108a99e52ae9de6b56080736/T%C3%ACm_s%E1%BB%91_%C4%91%E1%BA%A3o_ng%C6%B0%E1%BB%A3c)` | Tìm số đảo ngược |
+| 7 | `[UEC_047](https://test.upcoder.xyz/index.php/problems/submit/4473/c57ce685211a5acd8a0e5f4ba999a41f/Ki%E1%BB%83m_tra_s%E1%BB%91_%C4%91%E1%BB%91i_x%E1%BB%A9ng)` | Kiểm tra số đối xứng |
+| 8 | `[UEC_048](https://test.upcoder.xyz/index.php/problems/submit/4474/1c6d0ddb4fc47e0cbc338eaa687390f2/X%C3%A2y_d%E1%BB%B1ng_s%E1%BB%91)` | Xây dựng số |
+| 9 | `[UEC_049](https://test.upcoder.xyz/index.php/problems/submit/4475/f0d7c3a00fc64869e5c92bb0bae9b9a7/T%C3%ACm_ch%E1%BB%AF_s%E1%BB%91)` | Tìm chữ số |
+| 10 | `[UEC_050](https://test.upcoder.xyz/index.php/problems/submit/4477/09df9eed1e37095e0ceb523f1b5117f1/T%C3%ADnh_d%C3%A2n_s%E1%BB%91)` | Tính dân số |
+| 11 | `[UEC_051](https://test.upcoder.xyz/index.php/problems/submit/4478/a8aeca3b44df8226c1a02f8d82c9f3b1/%C6%AF%E1%BB%9Bc_chung_l%E1%BB%9Bn_nh%E1%BA%A5t)` | Ước chung lớn nhất |
+| 12 | `[UEC_052](https://test.upcoder.xyz/index.php/problems/submit/4479/c895d688e7afa52302cb1a4005ea0f24/B%E1%BB%99i_chung_nh%E1%BB%8F_nh%E1%BA%A5t)` | Bội chung nhỏ nhất |
+| 13 | `[UEC_053](https://test.upcoder.xyz/index.php/problems/submit/4480/7f3c658d32cebb5eb721a1b492692d18/%C6%AF%E1%BB%9Bc_s%E1%BB%91_nguy%C3%AAn)` | Ước số nguyên |
+| 14 | `[UEC_054](https://test.upcoder.xyz/index.php/problems/submit/4482/f3f24c92c4b46b94470767f3b812ba64/D%C3%A3y_s%E1%BB%91_Fibonacci)` | Dãy số Fibonacci |
+| 15 | `[UEC_055](https://test.upcoder.xyz/index.php/problems/submit/4483/e105a47489aac4761314e31ca6009824/Ki%E1%BB%83m_tra_s%E1%BB%91_ho%C3%A0n_h%E1%BA%A3o)` | Kiểm tra số hoàn hảo |
+| 16 | `[UEC_056](https://test.upcoder.xyz/index.php/problems/submit/4484/4c5bcdeb868c188e3f0fafaf5ac3ca53/Ki%E1%BB%83m_tra_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91)` | Kiểm tra số nguyên tố |
+| 17 | `[UEC_057](https://test.upcoder.xyz/index.php/problems/submit/4485/56dc7d8975a079b6894bb3d0412a2084/Ki%E1%BB%83m_tra_c%E1%BA%B7p_s%E1%BB%91_b%E1%BA%A1n_b%C3%A8)` | Kiểm tra cặp số bạn bè |
+| 18 | `[UEC_058](https://test.upcoder.xyz/index.php/problems/submit/4486/a45115a45c250dc04c3cf681e069d1da/Ki%E1%BB%83m_tra_c%E1%BA%B7p_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91_c%C3%B9ng_nhau)` | Kiểm tra cặp số nguyên tố cùng nhau |
+| 19 | `[UEC_059](https://test.upcoder.xyz/index.php/problems/submit/4487/aa8fbf3abf97efe0025503aee29e1569/Ki%E1%BB%83m_tra_s%E1%BB%91_Armstrong)` | Kiểm tra số Armstrong |
+| 20 | `[UEC_060](https://test.upcoder.xyz/index.php/problems/submit/4488/4f108dc87797e9a99ac06531912362b6/Ph%C3%A2n_t%C3%ADch_th%E1%BB%ABa_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91)` | Phân tích thừa số nguyên tố |
 
 ---
 
