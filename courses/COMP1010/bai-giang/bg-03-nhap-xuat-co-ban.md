@@ -225,26 +225,26 @@ Output:
 
 | STT | Mã bài | Tên bài |
 | :--- | :--- | :--- |
-| 1 | `[UEC_001](https://test.upcoder.xyz/index.php/problems/submit/4419/cd3777d4763ad23f322375d5af1036b4/Hello_World)` | Hello World |
-| 2 | `[UEC_002](https://test.upcoder.xyz/index.php/problems/submit/4420/26234d216e50ccf3eaf7452afbf44b5e/Xin_ch%C3%A0o)` | Xin chào |
-| 3 | `[UEC_003](https://test.upcoder.xyz/index.php/problems/submit/4424/b8c95c9b8e8780d008aa36e765a5daf6/Ph%C3%A9p_t%C3%ADnh_c%C6%A1_b%E1%BA%A3n)` | Phép tính cơ bản |
-| 4 | `[UEC_004](https://test.upcoder.xyz/index.php/problems/submit/4425/962c588035526d3ced68528020462924/Nh%E1%BA%ADp_xu%E1%BA%A5t_k%C3%BD_t%E1%BB%B1_)` | Nhập xuất ký tự |
-| 5 | `[UEC_005](https://test.upcoder.xyz/index.php/problems/submit/4426/2645921aeeda2beb8855959339df7c2e/Ho%C3%A1n_%C4%91%E1%BB%95i_gi%C3%A1_tr%E1%BB%8B)` | Hoán đổi giá trị |
-| 6 | `[UEC_006](https://test.upcoder.xyz/index.php/problems/submit/4427/7a9d82f166b9a1dff0a5d50012b574eb/%C4%90%E1%BB%95i_%C4%91%C6%A1n_v%E1%BB%8B_ti%E1%BB%81n_t%E1%BB%87)` | Đổi đơn vị tiền tệ |
-| 7 | `[UEC_007](https://test.upcoder.xyz/index.php/problems/submit/4429/9bc2f6505380c93b21de9dcc91736ab1/%C4%90%E1%BB%95i_%C4%91%C6%A1n_v%E1%BB%8B_nhi%E1%BB%87t_%C4%91%E1%BB%99)` | Đổi đơn vị nhiệt độ |
-| 8 | `[UEC_008](https://test.upcoder.xyz/index.php/problems/submit/4430/eba57cc4acbba371efd7814ef7ac3c67/%C4%90%E1%BB%95i_t%E1%BB%AB_%C4%91%E1%BB%99_sang_radian)` | Đổi từ độ sang radian |
-| 9 | `[UEC_009](https://test.upcoder.xyz/index.php/problems/submit/4431/ff468015e09c60d51695485705059987/Ki%E1%BB%83m_tra_chi%E1%BB%81u_cao)` | Kiểm tra chiều cao |
-| 10 | `[UEC_010](https://test.upcoder.xyz/index.php/problems/submit/4432/0d9b61df5318742e1c784633cc1ac400/T%C3%ADnh_%C4%91i%E1%BB%83m_trung_b%C3%ACnh)` | Tính điểm trung bình |
-| 11 | `[UEC_011](https://test.upcoder.xyz/index.php/problems/submit/4433/82f9a288ad198eeba68210b5a124be09/In_ng%C6%B0%E1%BB%A3c_s%E1%BB%91)` | In ngược số |
-| 12 | `[UEC_012](https://test.upcoder.xyz/index.php/problems/submit/4434/1da9ff35329fc397e7187268d1838d34/T%C3%ADnh_t%E1%BB%95ng_ch%E1%BB%AF_s%E1%BB%91)` | Tính tổng chữ số |
-| 13 | `[UEC_013](https://test.upcoder.xyz/index.php/problems/submit/4435/eb60b2d6d1533167f1d094af362876ce/%C4%90%E1%BB%8Bnh_d%E1%BA%A1ng_th%E1%BB%9Di_gian)` | Định dạng thời gian |
-| 14 | `[UEC_014](https://test.upcoder.xyz/index.php/problems/submit/4436/db96b2433ec863476a076cbdf4315a97/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_vu%C3%B4ng)` | Chu vi và diện tích hình vuông |
-| 15 | `[UEC_015](https://test.upcoder.xyz/index.php/problems/submit/4437/832d01497eaa9f18bc831bae5f36d2ba/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_ch%E1%BB%AF_nh%E1%BA%ADt)` | Chu vi và diện tích hình chữ nhật |
-| 16 | `[UEC_016](https://test.upcoder.xyz/index.php/problems/submit/4438/bbf1515e22d5f202226f6730dcf2d44c/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_tam_gi%C3%A1c)` | Chu vi và diện tích hình tam giác |
-| 17 | `[UEC_017](https://test.upcoder.xyz/index.php/problems/submit/4439/7cc471fe442588f3df80a9aa8c66198c/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_tr%C3%B2n)` | Chu vi và diện tích hình tròn |
-| 18 | `[UEC_018](https://test.upcoder.xyz/index.php/problems/submit/4440/7401b64c99c232a190dc63d2e99ba2ee/T%C3%ADnh_%C4%91%E1%BB%99ng_n%C4%83ng)` | Tính động năng |
-| 19 | `[UEC_019](https://test.upcoder.xyz/index.php/problems/submit/4441/d71897a7ad6c58226cc06f8bd8d96a9e/T%C3%ADnh_tr%E1%BB%8Dng_l%C6%B0%E1%BB%A3ng)` | Tính trọng lượng |
-| 20 | `[UEC_020](https://test.upcoder.xyz/index.php/problems/submit/4442/07e985d658d58f2719982d6cdd46f0ad/T%C3%ADnh_nhi%E1%BB%87t_%C4%91%E1%BB%99)` | Tính nhiệt độ |
+| 1 | [UEC_001](https://test.upcoder.xyz/index.php/problems/submit/4419/cd3777d4763ad23f322375d5af1036b4/Hello_World) | Hello World |
+| 2 | [UEC_002](https://test.upcoder.xyz/index.php/problems/submit/4420/26234d216e50ccf3eaf7452afbf44b5e/Xin_ch%C3%A0o) | Xin chào |
+| 3 | [UEC_003](https://test.upcoder.xyz/index.php/problems/submit/4424/b8c95c9b8e8780d008aa36e765a5daf6/Ph%C3%A9p_t%C3%ADnh_c%C6%A1_b%E1%BA%A3n) | Phép tính cơ bản |
+| 4 | [UEC_004](https://test.upcoder.xyz/index.php/problems/submit/4425/962c588035526d3ced68528020462924/Nh%E1%BA%ADp_xu%E1%BA%A5t_k%C3%BD_t%E1%BB%B1_) | Nhập xuất ký tự |
+| 5 | [UEC_005](https://test.upcoder.xyz/index.php/problems/submit/4426/2645921aeeda2beb8855959339df7c2e/Ho%C3%A1n_%C4%91%E1%BB%95i_gi%C3%A1_tr%E1%BB%8B) | Hoán đổi giá trị |
+| 6 | [UEC_006](https://test.upcoder.xyz/index.php/problems/submit/4427/7a9d82f166b9a1dff0a5d50012b574eb/%C4%90%E1%BB%95i_%C4%91%C6%A1n_v%E1%BB%8B_ti%E1%BB%81n_t%E1%BB%87) | Đổi đơn vị tiền tệ |
+| 7 | [UEC_007](https://test.upcoder.xyz/index.php/problems/submit/4429/9bc2f6505380c93b21de9dcc91736ab1/%C4%90%E1%BB%95i_%C4%91%C6%A1n_v%E1%BB%8B_nhi%E1%BB%87t_%C4%91%E1%BB%99) | Đổi đơn vị nhiệt độ |
+| 8 | [UEC_008](https://test.upcoder.xyz/index.php/problems/submit/4430/eba57cc4acbba371efd7814ef7ac3c67/%C4%90%E1%BB%95i_t%E1%BB%AB_%C4%91%E1%BB%99_sang_radian) | Đổi từ độ sang radian |
+| 9 | [UEC_009](https://test.upcoder.xyz/index.php/problems/submit/4431/ff468015e09c60d51695485705059987/Ki%E1%BB%83m_tra_chi%E1%BB%81u_cao) | Kiểm tra chiều cao |
+| 10 | [UEC_010](https://test.upcoder.xyz/index.php/problems/submit/4432/0d9b61df5318742e1c784633cc1ac400/T%C3%ADnh_%C4%91i%E1%BB%83m_trung_b%C3%ACnh) | Tính điểm trung bình |
+| 11 | [UEC_011](https://test.upcoder.xyz/index.php/problems/submit/4433/82f9a288ad198eeba68210b5a124be09/In_ng%C6%B0%E1%BB%A3c_s%E1%BB%91) | In ngược số |
+| 12 | [UEC_012](https://test.upcoder.xyz/index.php/problems/submit/4434/1da9ff35329fc397e7187268d1838d34/T%C3%ADnh_t%E1%BB%95ng_ch%E1%BB%AF_s%E1%BB%91) | Tính tổng chữ số |
+| 13 | [UEC_013](https://test.upcoder.xyz/index.php/problems/submit/4435/eb60b2d6d1533167f1d094af362876ce/%C4%90%E1%BB%8Bnh_d%E1%BA%A1ng_th%E1%BB%9Di_gian) | Định dạng thời gian |
+| 14 | [UEC_014](https://test.upcoder.xyz/index.php/problems/submit/4436/db96b2433ec863476a076cbdf4315a97/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_vu%C3%B4ng) | Chu vi và diện tích hình vuông |
+| 15 | [UEC_015](https://test.upcoder.xyz/index.php/problems/submit/4437/832d01497eaa9f18bc831bae5f36d2ba/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_ch%E1%BB%AF_nh%E1%BA%ADt) | Chu vi và diện tích hình chữ nhật |
+| 16 | [UEC_016](https://test.upcoder.xyz/index.php/problems/submit/4438/bbf1515e22d5f202226f6730dcf2d44c/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_tam_gi%C3%A1c) | Chu vi và diện tích hình tam giác |
+| 17 | [UEC_017](https://test.upcoder.xyz/index.php/problems/submit/4439/7cc471fe442588f3df80a9aa8c66198c/Chu_vi_v%C3%A0_di%E1%BB%87n_t%C3%ADch_h%C3%ACnh_tr%C3%B2n) | Chu vi và diện tích hình tròn |
+| 18 | [UEC_018](https://test.upcoder.xyz/index.php/problems/submit/4440/7401b64c99c232a190dc63d2e99ba2ee/T%C3%ADnh_%C4%91%E1%BB%99ng_n%C4%83ng) | Tính động năng |
+| 19 | [UEC_019](https://test.upcoder.xyz/index.php/problems/submit/4441/d71897a7ad6c58226cc06f8bd8d96a9e/T%C3%ADnh_tr%E1%BB%8Dng_l%C6%B0%E1%BB%A3ng) | Tính trọng lượng |
+| 20 | [UEC_020](https://test.upcoder.xyz/index.php/problems/submit/4442/07e985d658d58f2719982d6cdd46f0ad/T%C3%ADnh_nhi%E1%BB%87t_%C4%91%E1%BB%99) | Tính nhiệt độ |
 
 ---
 

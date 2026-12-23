@@ -428,26 +428,26 @@ for (int i = 0; i < m; i++) {
 
 | STT | Mã bài | Tên bài |
 | :---: | :--- | :--- |
-| 1 | `[UEC_071](https://test.upcoder.xyz/index.php/problems/submit/4503/7cf8cd02d265195851c9fad68f60166e/Nh%E1%BA%ADp_xu%E1%BA%A5t_m%E1%BA%A3ng)` | Nhập xuất mảng |
-| 2 | `[UEC_072](https://test.upcoder.xyz/index.php/problems/submit/4504/7cf300ac806bd4ff5ff2a40bf0fb7620/Ph%E1%BA%A7n_t%E1%BB%AD_l%E1%BB%9Bn_nh%E1%BA%A5t_v%C3%A0_nh%E1%BB%8F_nh%E1%BA%A5t)` | Phần tử lớn nhất và nhỏ nhất |
-| 3 | `[UEC_073](https://test.upcoder.xyz/index.php/problems/submit/4505/42a31061e9320ab5c828df2b61440b34/Thay_%C4%91%E1%BB%95i_s%E1%BB%91_ch%E1%BA%B5n_trong_m%E1%BA%A3ng)` | Thay đổi số chẵn trong mảng |
-| 4 | `[UEC_074](https://test.upcoder.xyz/index.php/problems/submit/4506/56436073208852d13fbc099c6d31d0f0/T%E1%BB%95ng_ph%E1%BA%A7n_t%E1%BB%AD_l%C3%A0_s%E1%BB%91_l%E1%BA%BB)` | Tổng phần tử là số lẻ |
-| 5 | `[UEC_075](https://test.upcoder.xyz/index.php/problems/submit/4507/e667f9cbc9efb20f86333061c5f8ac85/%C4%90%C6%B0%E1%BB%9Dng_ch%C3%A9o_ch%C3%ADnh_ph%E1%BB%A5)` | Đường chéo chính phụ |
-| 6 | `[UEC_076](https://test.upcoder.xyz/index.php/problems/submit/4508/beb5f56beb92ed573a52be88707617a4/T%C3%ADnh_trung_b%C3%ACnh_m%E1%BA%A3ng)` | Tính trung bình mảng |
-| 7 | `[UEC_077](https://test.upcoder.xyz/index.php/problems/submit/4509/8b534225d2c798549c13e45f6d4b2628/M%E1%BA%A3ng_s%E1%BB%91_%C4%91%E1%BA%B7c_bi%E1%BB%87t)` | Mảng số đặc biệt |
-| 8 | `[UEC_078](https://test.upcoder.xyz/index.php/problems/submit/4510/0989f3fd1c6e35dfc71b04b3a3f6ed83/T%C3%ACm_ph%E1%BA%A7n_t%E1%BB%AD_b%E1%BA%B1ng_v%E1%BB%9Bi_x)` | Tìm phần tử bằng với x |
-| 9 | `[UEC_079](https://test.upcoder.xyz/index.php/problems/submit/4511/7f4a2377ae31926448738ee51ba32e6e/T%C3%ACm_ch%E1%BB%89_s%E1%BB%91_%C4%91%E1%BA%A7u_ti%C3%AAn)` | Tìm chỉ số đầu tiên |
-| 10 | `[UEC_080](https://test.upcoder.xyz/index.php/problems/submit/4512/0562bd8c24f3d2b1add273e207191504/T%C3%ACm_ch%E1%BB%89_s%E1%BB%91_cu%E1%BB%91i_c%C3%B9ng)` | Tìm chỉ số cuối cùng |
-| 11 | `[UEC_081](https://test.upcoder.xyz/index.php/problems/submit/4513/a4f572cd0213aed4068f62e94a551c85/Ki%E1%BB%83m_tra_m%E1%BA%A3ng_t%C4%83ng_d%E1%BA%A7n)` | Kiểm tra mảng tăng dần |
-| 12 | `[UEC_082](https://test.upcoder.xyz/index.php/problems/submit/4514/281a5b464bb8cdbcff7964a47d599e48/Ki%E1%BB%83m_tra_m%E1%BA%A3ng_%C4%91%E1%BB%91i_x%E1%BB%A9ng)` | Kiểm tra mảng đối xứng |
-| 13 | `[UEC_083](https://test.upcoder.xyz/index.php/problems/submit/4515/55017e59f70bc6e056b9cda005f16c33/%C4%90%E1%BA%BFm_t%E1%BA%A7n_s%E1%BB%91_xu%E1%BA%A5t_hi%E1%BB%87n)` | Đếm tần số xuất hiện |
-| 14 | `[UEC_084](https://test.upcoder.xyz/index.php/problems/submit/4516/73051a03a952e8b6ce59b724fff00baf/In_ph%E1%BA%A7n_t%E1%BB%AD_kh%C3%B4ng_tr%C3%B9ng_l%E1%BA%B7p)` | In phần tử không trùng lặp |
-| 15 | `[UEC_085](https://test.upcoder.xyz/index.php/problems/submit/4517/1d2101702fbfde9fea9b98062b13ec6e/%C4%90%E1%BA%BFm_c%E1%BA%B7p_ph%E1%BA%A7n_t%E1%BB%AD_c%C3%B3_t%E1%BB%95ng_b%E1%BA%B1ng_x)` | Đếm cặp phần tử có tổng bằng x |
-| 16 | `[UEC_086](https://test.upcoder.xyz/index.php/problems/submit/4518/af0b3e095346ae23bf1d3b6a82c98ea7/G%E1%BB%99p_hai_m%E1%BA%A3ng)` | Gộp hai mảng |
-| 17 | `[UEC_087](https://test.upcoder.xyz/index.php/problems/submit/4519/5d33842f431baed7eab2a739d18aea0e/T%E1%BB%95ng_hai_m%E1%BA%A3ng)` | Tổng hai mảng |
-| 18 | `[UEC_088](https://test.upcoder.xyz/index.php/problems/submit/4520/103d4bd17a3d3edf892bc3111ef15355/M%E1%BA%A3ng_xoay_v%C3%B2ng)` | Mảng xoay vòng |
-| 19 | `[UEC_089](https://test.upcoder.xyz/index.php/problems/submit/4521/9f481898d1ed5c4ea693fa47ee9662cf/Ch%C3%A8n_ph%E1%BA%A7n_t%E1%BB%AD_%E1%BB%9F_v%E1%BB%8B_tr%C3%AD_k)` | Chèn phần tử ở vị trí k |
-| 20 | `[UEC_090](https://test.upcoder.xyz/index.php/problems/submit/4522/6a4fba2e1cba1a24391cc224958fe6a0/X%C3%B3a_ph%E1%BA%A7n_t%E1%BB%AD_%E1%BB%9F_v%E1%BB%8B_tr%C3%AD_k)` | Xóa phần tử ở vị trí k |
+| 1 | [UEC_071](https://test.upcoder.xyz/index.php/problems/submit/4503/7cf8cd02d265195851c9fad68f60166e/Nh%E1%BA%ADp_xu%E1%BA%A5t_m%E1%BA%A3ng) | Nhập xuất mảng |
+| 2 | [UEC_072](https://test.upcoder.xyz/index.php/problems/submit/4504/7cf300ac806bd4ff5ff2a40bf0fb7620/Ph%E1%BA%A7n_t%E1%BB%AD_l%E1%BB%9Bn_nh%E1%BA%A5t_v%C3%A0_nh%E1%BB%8F_nh%E1%BA%A5t) | Phần tử lớn nhất và nhỏ nhất |
+| 3 | [UEC_073](https://test.upcoder.xyz/index.php/problems/submit/4505/42a31061e9320ab5c828df2b61440b34/Thay_%C4%91%E1%BB%95i_s%E1%BB%91_ch%E1%BA%B5n_trong_m%E1%BA%A3ng) | Thay đổi số chẵn trong mảng |
+| 4 | [UEC_074](https://test.upcoder.xyz/index.php/problems/submit/4506/56436073208852d13fbc099c6d31d0f0/T%E1%BB%95ng_ph%E1%BA%A7n_t%E1%BB%AD_l%C3%A0_s%E1%BB%91_l%E1%BA%BB) | Tổng phần tử là số lẻ |
+| 5 | [UEC_075](https://test.upcoder.xyz/index.php/problems/submit/4507/e667f9cbc9efb20f86333061c5f8ac85/%C4%90%C6%B0%E1%BB%9Dng_ch%C3%A9o_ch%C3%ADnh_ph%E1%BB%A5) | Đường chéo chính phụ |
+| 6 | [UEC_076](https://test.upcoder.xyz/index.php/problems/submit/4508/beb5f56beb92ed573a52be88707617a4/T%C3%ADnh_trung_b%C3%ACnh_m%E1%BA%A3ng) | Tính trung bình mảng |
+| 7 | [UEC_077](https://test.upcoder.xyz/index.php/problems/submit/4509/8b534225d2c798549c13e45f6d4b2628/M%E1%BA%A3ng_s%E1%BB%91_%C4%91%E1%BA%B7c_bi%E1%BB%87t) | Mảng số đặc biệt |
+| 8 | [UEC_078](https://test.upcoder.xyz/index.php/problems/submit/4510/0989f3fd1c6e35dfc71b04b3a3f6ed83/T%C3%ACm_ph%E1%BA%A7n_t%E1%BB%AD_b%E1%BA%B1ng_v%E1%BB%9Bi_x) | Tìm phần tử bằng với x |
+| 9 | [UEC_079](https://test.upcoder.xyz/index.php/problems/submit/4511/7f4a2377ae31926448738ee51ba32e6e/T%C3%ACm_ch%E1%BB%89_s%E1%BB%91_%C4%91%E1%BA%A7u_ti%C3%AAn) | Tìm chỉ số đầu tiên |
+| 10 | [UEC_080](https://test.upcoder.xyz/index.php/problems/submit/4512/0562bd8c24f3d2b1add273e207191504/T%C3%ACm_ch%E1%BB%89_s%E1%BB%91_cu%E1%BB%91i_c%C3%B9ng) | Tìm chỉ số cuối cùng |
+| 11 | [UEC_081](https://test.upcoder.xyz/index.php/problems/submit/4513/a4f572cd0213aed4068f62e94a551c85/Ki%E1%BB%83m_tra_m%E1%BA%A3ng_t%C4%83ng_d%E1%BA%A7n) | Kiểm tra mảng tăng dần |
+| 12 | [UEC_082](https://test.upcoder.xyz/index.php/problems/submit/4514/281a5b464bb8cdbcff7964a47d599e48/Ki%E1%BB%83m_tra_m%E1%BA%A3ng_%C4%91%E1%BB%91i_x%E1%BB%A9ng) | Kiểm tra mảng đối xứng |
+| 13 | [UEC_083](https://test.upcoder.xyz/index.php/problems/submit/4515/55017e59f70bc6e056b9cda005f16c33/%C4%90%E1%BA%BFm_t%E1%BA%A7n_s%E1%BB%91_xu%E1%BA%A5t_hi%E1%BB%87n) | Đếm tần số xuất hiện |
+| 14 | [UEC_084](https://test.upcoder.xyz/index.php/problems/submit/4516/73051a03a952e8b6ce59b724fff00baf/In_ph%E1%BA%A7n_t%E1%BB%AD_kh%C3%B4ng_tr%C3%B9ng_l%E1%BA%B7p) | In phần tử không trùng lặp |
+| 15 | [UEC_085](https://test.upcoder.xyz/index.php/problems/submit/4517/1d2101702fbfde9fea9b98062b13ec6e/%C4%90%E1%BA%BFm_c%E1%BA%B7p_ph%E1%BA%A7n_t%E1%BB%AD_c%C3%B3_t%E1%BB%95ng_b%E1%BA%B1ng_x) | Đếm cặp phần tử có tổng bằng x |
+| 16 | [UEC_086](https://test.upcoder.xyz/index.php/problems/submit/4518/af0b3e095346ae23bf1d3b6a82c98ea7/G%E1%BB%99p_hai_m%E1%BA%A3ng) | Gộp hai mảng |
+| 17 | [UEC_087](https://test.upcoder.xyz/index.php/problems/submit/4519/5d33842f431baed7eab2a739d18aea0e/T%E1%BB%95ng_hai_m%E1%BA%A3ng) | Tổng hai mảng |
+| 18 | [UEC_088](https://test.upcoder.xyz/index.php/problems/submit/4520/103d4bd17a3d3edf892bc3111ef15355/M%E1%BA%A3ng_xoay_v%C3%B2ng) | Mảng xoay vòng |
+| 19 | [UEC_089](https://test.upcoder.xyz/index.php/problems/submit/4521/9f481898d1ed5c4ea693fa47ee9662cf/Ch%C3%A8n_ph%E1%BA%A7n_t%E1%BB%AD_%E1%BB%9F_v%E1%BB%8B_tr%C3%AD_k) | Chèn phần tử ở vị trí k |
+| 20 | [UEC_090](https://test.upcoder.xyz/index.php/problems/submit/4522/6a4fba2e1cba1a24391cc224958fe6a0/X%C3%B3a_ph%E1%BA%A7n_t%E1%BB%AD_%E1%BB%9F_v%E1%BB%8B_tr%C3%AD_k) | Xóa phần tử ở vị trí k |
 
 ---
 

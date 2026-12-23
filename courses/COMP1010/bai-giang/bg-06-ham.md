@@ -581,16 +581,16 @@ int main() {
 
 | STT | Mã bài | Tên bài |
 | :---: | :--- | :--- |
-| 1 | `[UEC_061](https://test.upcoder.xyz/index.php/problems/submit/4490/61ab83a101460c61f28dd87bb681d19e/S%E1%BB%91_l%E1%BB%9Bn_nh%E1%BA%A5t)` | Số lớn nhất |
-| 2 | `[UEC_062](https://test.upcoder.xyz/index.php/problems/submit/4490/61ab83a101460c61f28dd87bb681d19e/S%E1%BB%91_l%E1%BB%9Bn_nh%E1%BA%A5t)` | Ước chung và bội chung |
-| 3 | `[UEC_063](https://test.upcoder.xyz/index.php/problems/submit/4493/dc245bab6a0d8c187eceb4978f4470b6/T%C3%ADnh_t%E1%BB%95ng_ch%E1%BB%AF_s%E1%BB%91)` | Tính tổng chữ số |
-| 4 | `[UEC_064](https://test.upcoder.xyz/index.php/problems/submit/4494/f231e726e83b1f44dba8e0c6744a35f5/D%C3%A3y_s%E1%BB%91_nh%E1%BB%8B_ph%C3%A2n)` | Dãy số nhị phân |
-| 5 | `[UEC_065](https://test.upcoder.xyz/index.php/problems/submit/4495/39d8a043da20e72ca849d91eec8c8404/D%C3%A3y_s%E1%BB%91_%C4%91%E1%BA%B7c_bi%E1%BB%87t)` | Dãy số đặc biệt |
-| 6 | `[UEC_066](https://test.upcoder.xyz/index.php/problems/submit/4497/e148a68c79b1f7e271533ed46d712812/T%C3%ACm_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91_th%E1%BB%A9_n)` | Tìm số nguyên tố thứ n |
-| 7 | `[UEC_067](https://test.upcoder.xyz/index.php/problems/submit/4498/76e675c2494d15473911dd4e2dfafaf0/T%C3%ACm_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91_g%E1%BA%A7n_nh%E1%BA%A5t)` | Tìm số nguyên tố gần nhất |
-| 8 | `[UEC_068](https://test.upcoder.xyz/index.php/problems/submit/4499/30accd2fac782cf24f08227b0115c270/T%C3%ADnh_t%E1%BB%95_h%E1%BB%A3p)` | Tính tổ hợp |
-| 9 | `[UEC_069](https://test.upcoder.xyz/index.php/problems/submit/4500/983891a1d68d46b04e3ac1fed58855d4/X%C3%B3a_ch%E1%BB%AF_s%E1%BB%91)` | Xóa chữ số |
-| 10 | `[UEC_070](https://test.upcoder.xyz/index.php/problems/submit/4501/451ad89b017ecd034bc6aa66de3fc4fd/%C4%90%E1%BA%BFm_c%E1%BA%B7p_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91)` | Đếm cặp số nguyên tố |
+| 1 | [UEC_061](https://test.upcoder.xyz/index.php/problems/submit/4490/61ab83a101460c61f28dd87bb681d19e/S%E1%BB%91_l%E1%BB%9Bn_nh%E1%BA%A5t) | Số lớn nhất |
+| 2 | [UEC_062](https://test.upcoder.xyz/index.php/problems/submit/4490/61ab83a101460c61f28dd87bb681d19e/S%E1%BB%91_l%E1%BB%9Bn_nh%E1%BA%A5t) | Ước chung và bội chung |
+| 3 | [UEC_063](https://test.upcoder.xyz/index.php/problems/submit/4493/dc245bab6a0d8c187eceb4978f4470b6/T%C3%ADnh_t%E1%BB%95ng_ch%E1%BB%AF_s%E1%BB%91) | Tính tổng chữ số |
+| 4 | [UEC_064](https://test.upcoder.xyz/index.php/problems/submit/4494/f231e726e83b1f44dba8e0c6744a35f5/D%C3%A3y_s%E1%BB%91_nh%E1%BB%8B_ph%C3%A2n) | Dãy số nhị phân |
+| 5 | [UEC_065](https://test.upcoder.xyz/index.php/problems/submit/4495/39d8a043da20e72ca849d91eec8c8404/D%C3%A3y_s%E1%BB%91_%C4%91%E1%BA%B7c_bi%E1%BB%87t) | Dãy số đặc biệt |
+| 6 | [UEC_066](https://test.upcoder.xyz/index.php/problems/submit/4497/e148a68c79b1f7e271533ed46d712812/T%C3%ACm_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91_th%E1%BB%A9_n) | Tìm số nguyên tố thứ n |
+| 7 | [UEC_067](https://test.upcoder.xyz/index.php/problems/submit/4498/76e675c2494d15473911dd4e2dfafaf0/T%C3%ACm_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91_g%E1%BA%A7n_nh%E1%BA%A5t) | Tìm số nguyên tố gần nhất |
+| 8 | [UEC_068](https://test.upcoder.xyz/index.php/problems/submit/4499/30accd2fac782cf24f08227b0115c270/T%C3%ADnh_t%E1%BB%95_h%E1%BB%A3p) | Tính tổ hợp |
+| 9 | [UEC_069](https://test.upcoder.xyz/index.php/problems/submit/4500/983891a1d68d46b04e3ac1fed58855d4/X%C3%B3a_ch%E1%BB%AF_s%E1%BB%91) | Xóa chữ số |
+| 10 | [UEC_070](https://test.upcoder.xyz/index.php/problems/submit/4501/451ad89b017ecd034bc6aa66de3fc4fd/%C4%90%E1%BA%BFm_c%E1%BA%B7p_s%E1%BB%91_nguy%C3%AAn_t%E1%BB%91) | Đếm cặp số nguyên tố |
 
 ---
 
