@@ -258,3 +258,9 @@ int main() {
 | 8 | `UEC_098` | Tìm điểm xa gốc tọa độ nhất |
 | 9 | `UEC_099` | Tìm hai điểm xa nhau nhất |
 | 10 | `UEC_100` | Kiểm tra ba điểm tọa độ |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Cấu trúc**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#cấu-trúc)

@@ -448,3 +448,9 @@ for (int i = 0; i < m; i++) {
 | 18 | `UEC_088` | Mảng xoay vòng |
 | 19 | `UEC_089` | Chèn phần tử ở vị trí k |
 | 20 | `UEC_090` | Xóa phần tử ở vị trí k |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Mảng**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#mảng)

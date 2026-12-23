@@ -245,3 +245,9 @@ Output:
 | 18 | `UEC_018` | Tính động năng |
 | 19 | `UEC_019` | Tính trọng lượng |
 | 20 | `UEC_020` | Tính nhiệt độ |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Nhập xuất và các khái niệm cơ bản**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#nhập-xuất-và-các-khái-niệm-cơ-bản)

@@ -192,3 +192,9 @@ if (k * k == n) {
 | 18 | `UEC_038` | Thập Can Thập Nhị Chi |
 | 19 | `UEC_039` | In tài liệu |
 | 20 | `UEC_040` | Giải phương trình bậc nhất |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Câu lệnh rẽ nhánh**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#câu-lệnh-rẽ-nhánh)

@@ -591,3 +591,9 @@ int main() {
 | 8 | `UEC_068` | Tính tổ hợp |
 | 9 | `UEC_069` | Xóa chữ số |
 | 10 | `UEC_070` | Đếm cặp số nguyên tố |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Hàm**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#hàm)

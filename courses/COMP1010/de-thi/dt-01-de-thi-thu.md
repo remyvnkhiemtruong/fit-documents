@@ -50,3 +50,13 @@
 ---
 
 > **CHÚC CÁC BẠN THI TỐT!**
+
+---
+
+## Danh sách Đề thi thử luyện tập (1–5)
+
+- [Đề thi thử 1](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#đề-thi-thử-1)
+- [Đề thi thử 2](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#đề-thi-thử-2)
+- [Đề thi thử 3](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#đề-thi-thử-3)
+- [Đề thi thử 4](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#đề-thi-thử-4)
+- [Đề thi thử 5](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#đề-thi-thử-5)

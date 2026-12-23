@@ -493,3 +493,9 @@ else
 | 18 | `UEC_058` | Kiểm tra cặp số nguyên tố cùng nhau |
 | 19 | `UEC_059` | Kiểm tra số Armstrong |
 | 20 | `UEC_060` | Phân tích thừa số nguyên tố |
+
+---
+
+## Bài tập luyện tập
+
+- Xem danh sách bài tập luyện tập chuyên đề **Câu lệnh lặp**: [bt-01-danh-sach-bai-tap-luyen-tap.md](../bai-tap/bt-01-danh-sach-bai-tap-luyen-tap.md#câu-lệnh-lặp)

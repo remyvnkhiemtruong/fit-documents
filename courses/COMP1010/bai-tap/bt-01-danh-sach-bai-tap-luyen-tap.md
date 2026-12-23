@@ -1,6 +1,6 @@
 # Danh sách bài tập luyện tập — Lập trình cơ bản (2026–2027)
 
-## Nhập xuất và các khái niệm cơ b
+## Nhập xuất và các khái niệm cơ bản
 
 | STT | Mã bài | Tên bài | Độ khó | Trạng thái | Cách giải | Link code giải | Lưu ý quan trọng | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
