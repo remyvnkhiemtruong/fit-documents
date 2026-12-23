@@ -122,9 +122,16 @@ Mọi đóng góp từ sinh viên, cựu sinh viên và giảng viên đều đ�
 Để kho tài liệu luôn gọn gàng, dễ tìm kiếm và không bị lỗi font trên các hệ điều hành:
 
 - **Định dạng bắt buộc:** **Tất cả tài liệu trong repository phải được viết/chuyển đổi sang Markdown (`.md`)** để dễ đọc trực tiếp trên GitHub, dễ tìm kiếm (full-text search), nhẹ dung lượng và dễ quản lý phiên bản bằng Git.
-- **Đặt tên file không dấu, viết thường, nối bằng dấu gạch ngang (`-`)** và ghi rõ năm học/chương nếu có:
-  - Tốt: `2025-hk1-de-thi-cuoi-ky.md`, `chuong-01-tong-quan.md`, `lab-03-mang-va-chuoi.md`
-  - Hạn chế: `De thi (1) final copy.md`, `bai tap moi nhat.md`
+- **Quy chuẩn đặt tên file thống nhất:** `<tiền-tố>-<số-thứ-tự>-<mô-tả-ngắn>.md` (không dấu, viết thường, nối bằng `-`, **không lặp lại mã/tên môn học** vì đã nằm trong thư mục `courses/<MÃ_HP>/`):
+
+| Thư mục | Tiền tố | Ví dụ chuẩn |
+|---|---|---|
+| `de-cuong/` | `dc-` | `dc-01-de-cuong-chi-tiet.md`, `dc-02-mau-de-cuong-vd1.md` |
+| `bai-giang/` | `bg-` | `bg-01-ly-thuyet.md`, `bg-02-tap-bai-giang.md` |
+| `bai-tap/` | `bt-` | `bt-01-thuc-hanh-mang.md`, `bt-02-do-an-mau.md` |
+| `de-thi/` | `dt-` | `dt-01-trac-nghiem-tong-hop.md`, `dt-02-on-tap-cuoi-chuong.md` |
+| `tai-lieu-tham-khao/` | `tl-` | `tl-01-giao-trinh.md`, `tl-02-cong-thuc-lam-them-gio.md` |
+
 - **Hạn chế file nhị phân (PDF, DOCX, PPTX, ảnh lớn):** Hãy trích xuất/chuyển đổi nội dung sang `.md` trước khi commit. Với hình ảnh minh họa thực sự cần thiết hoặc bộ dữ liệu lớn, ưu tiên dùng sơ đồ Mermaid trong Markdown hoặc lưu liên kết ngoài.
 
 ---
